@@ -1,0 +1,20 @@
+
+{
+  "name": "Southeast Asia Regional Brief",
+  "short_name": "Regional Brief",
+  "description": "Daily regional news briefing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

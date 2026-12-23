@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Regional Brief">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg">
+
+  <title>Regional Brief</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-100 text-slate-900 min-h-screen">
+
+<header class="bg-slate-900 text-white">
+  <div class="max-w-2xl mx-auto px-5 py-7">
+    <p class="text-xs uppercase tracking-widest text-blue-300">
+      Southeast Asia
+    </p>
+
+    <h1 class="text-3xl font-bold mt-2">
+      Regional Brief.
+    </h1>
+
+    <p class="text-sm text-slate-300 mt-2">
+      Your daily regional news briefing.
+    </p>
+  </div>
+</header>
+
+<main class="max-w-2xl mx-auto px-5 py-6">
+
+  <div class="flex justify-between items-center mb-6">
+    <div>
+      <p class="text-xs text-slate-500 uppercase">
+        Last Updated
+      </p>
+      <p id="updated" class="text-sm font-semibold mt-1">
+        Loading...
+      </p>
+    </div>
+
+    <button
+      onclick="loadNews()"
+      id="refresh"
+      class="bg-blue-600 text-white rounded-full px-4 py-2 text-sm">
+      ↻ Refresh
+    </button>
+  </div>
+
+  <div class="flex justify-between mb-4">
+    <h2 class="text-lg font-bold">Latest Headlines</h2>
+    <span id="count" class="text-sm text-slate-500"></span>
+  </div>
+
+  <div id="loading" class="text-center py-10 text-slate-500">
+    Loading latest news...
+  </div>
+
+  <div id="error"
+       class="hidden bg-red-50 text-red-700 p-4 rounded-xl">
+    Unable to load news. Please try again.
+  </div>
+
+  <div id="articles" class="space-y-4"></div>
+
+  <footer class="text-center py-10 text-xs text-slate-400">
+    Regional Brief · Headlines belong to their publishers.
+  </footer>
+
+</main>
+
+<script>
+
+async function loadNews() {
+
+  const loading = document.getElementById("loading");
+  const articles = document.getElementById("articles");
+  const error = document.getElementById("error");
+  const refresh = document.getElementById("refresh");
+
+  loading.classList.remove("hidden");
+  error.classList.add("hidden");
+  articles.replaceChildren();
+
+  refresh.disabled = true;
+
+  try {
+
+    const response = await fetch(
+      "news.json?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("News unavailable");
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.articles)) {
+      throw new Error("Invalid news data");
+    }
+
+    document.getElementById("updated").textContent =
+      data.generated_at
+        ? new Intl.DateTimeFormat("en-SG", {
+            dateStyle: "medium",
+            timeStyle: "short",
+            timeZone: "Asia/Singapore"
+          }).format(new Date(data.generated_at)) + " SGT"
+        : "Unknown";
+
+    document.getElementById("count").textContent =
+      data.articles.length + " articles";
+
+    data.articles.forEach(article => {
+
+      const card = document.createElement("article");
+
+      card.className =
+        "bg-white rounded-2xl border border-slate-200 p-5 shadow-sm";
+
+      const category = document.createElement("span");
+
+      category.className =
+        "text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full";
+
+      category.textContent =
+        article.category || "Regional News";
+
+      const source = document.createElement("span");
+
+      source.className =
+        "text-xs text-slate-500 ml-2";
+
+      source.textContent = article.source || "News";
+
+      const title = document.createElement("h3");
+
+      title.className =
+        "text-lg font-bold mt-4 leading-snug";
+
+      title.textContent = article.title;
+
+      const summary = document.createElement("p");
+
+      summary.className =
+        "text-sm text-slate-600 leading-relaxed mt-3";
+
+      summary.textContent =
+        article.summary || "No summary available.";
+
+      const footer = document.createElement("div");
+
+      footer.className =
+        "flex justify-between items-center border-t mt-4 pt-3";
+
+      const date = document.createElement("span");
+
+      date.className = "text-xs text-slate-400";
+
+      if (article.published) {
+        const parsed = new Date(article.published);
+
+        date.textContent = Number.isNaN(parsed.getTime())
+          ? ""
+          : parsed.toLocaleDateString("en-SG", {
+              day: "numeric",
+              month: "short",
+              timeZone: "Asia/Singapore"
+            });
+      }
+
+      const link = document.createElement("a");
+
+      link.className =
+        "text-sm font-semibold text-blue-600";
+
+      try {
+        const url = new URL(article.link);
+
+        if (!["http:", "https:"].includes(url.protocol)) {
+          throw new Error("Invalid URL");
+        }
+
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Read article ↗";
+
+      } catch {
+        link.textContent = "Link unavailable";
+        link.className = "text-sm text-slate-400";
+      }
+
+      footer.append(date, link);
+
+      card.append(category, source, title, summary, footer);
+
+      articles.appendChild(card);
+
+    });
+
+    if (data.articles.length === 0) {
+      articles.textContent = "No articles available.";
+    }
+
+  } catch (err) {
+
+    console.error(err);
+    error.classList.remove("hidden");
+
+  } finally {
+
+    loading.classList.add("hidden");
+    refresh.disabled = false;
+
+  }
+}
+
+loadNews();
+
+</script>
+
+</body>
+</html>
