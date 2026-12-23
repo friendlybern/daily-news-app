@@ -1,15 +1,46 @@
-
 {
-  "generated_at": "2026-12-23T23:00:00+00:00",
-  "total_articles": 1,
+  "generated_at": "2026-12-23T08:50:43.421440+00:00",
+  "total_articles": 5,
   "articles": [
     {
-      "title": "Welcome to Regional Brief",
-      "summary": "Your daily regional news briefing will appear here after the first successful RSS update.",
-      "link": "https://www.channelnewsasia.com/",
-      "source": "CNA",
+      "title": "Some Thais ‘went voluntarily’ to fight for Russia: Foreign Minister",
+      "summary": "Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine.",
+      "link": "https://www.channelnewsasia.com/asia/some-thais-went-voluntarily-fight-russia-foreign-minister-6733881",
+      "source": "CNA Asia",
       "category": "Southeast Asia",
-      "published": "2026-12-23T22:00:00+00:00"
+      "published": "2026-12-23T08:45:55+00:00"
+    },
+    {
+      "title": "Will RTS Link fares persuade commuters to switch from cheaper Causeway options?",
+      "summary": "With RTS Link fares set at S$9 from Singapore and RM9 from Johor Bahru, some Malaysian workers say the cost of a daily return journey would strain their budgets. Singaporean leisure travellers, however, are keen to try the service.",
+      "link": "https://www.channelnewsasia.com/asia/rts-link-johor-ticket-price-causeway-6719706",
+      "source": "CNA Asia",
+      "category": "Southeast Asia",
+      "published": "2026-12-23T08:24:00+00:00"
+    },
+    {
+      "title": "Bangladesh ex-minister books flight home despite death sentence",
+      "summary": "Former home minister Asaduzzaman Khan Kamal has booked a flight home from India for Sunday (Dec 27), according to tickets seen and verified by AFP.",
+      "link": "https://www.channelnewsasia.com/asia/bangladesh-ex-minister-books-flight-home-despite-death-sentence-6733781",
+      "source": "CNA Asia",
+      "category": "Southeast Asia",
+      "published": "2026-12-23T07:38:30+00:00"
+    },
+    {
+      "title": "South Korean students set to rally against chief justice's impeachment as judges voice concerns",
+      "summary": "Student groups representing about 30 universities plan to march to parliament in Seoul on Wednesday (Dec 23) evening.",
+      "link": "https://www.channelnewsasia.com/east-asia/chief-justice-jo-hee-de-impeached-south-korea-protests-students-rally-6733706",
+      "source": "CNA Asia",
+      "category": "Southeast Asia",
+      "published": "2026-12-23T07:27:26+00:00"
+    },
+    {
+      "title": "Philippines confirms ex-comedian Sotto as new VP",
+      "summary": "Ex-comedian and veteran legislator Vicente Sotto was one of the 15 senators who voted to convict former Vice President Sara Duterte.",
+      "link": "https://www.channelnewsasia.com/asia/philippines-confirms-ex-comedian-sotto-new-vp-6733731",
+      "source": "CNA Asia",
+      "category": "Southeast Asia",
+      "published": "2026-12-23T07:25:00+00:00"
     }
   ]
 }
