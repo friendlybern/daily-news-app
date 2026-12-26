@@ -1,46 +1,23 @@
 {
-  "generated_at": "2026-12-26T02:46:42.899342+00:00",
-  "total_articles": 5,
+  "generated_at": "2026-12-26T05:34:23.676686+00:00",
+  "total_articles": 1,
+  "filter": {
+    "min_score": 2,
+    "focus": "Southeast Asia military & defense"
+  },
   "articles": [
     {
-      "title": "Commentary: Luxury needs to shrink or die in new China",
-      "summary": "Big Bling has to figure out how to deal with thrifty Chinese customers and muscular local rivals, say Juliana Liu and Andrea Felsted for Bloomberg Opinion.",
-      "link": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846",
+      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "summary": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
+      "link": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641",
       "source": "CNA Asia",
+      "source_type": "news",
       "category": "Southeast Asia",
-      "published": "2026-12-26T00:13:00+00:00"
-    },
-    {
-      "title": "Ancient giants, new ambitions: Inside Thailand’s dinosaur kingdom",
-      "summary": "Fifty years after Thailand’s first dinosaur discovery, a new wave of fossil finds is drawing international scientific attention and raising hopes for economic opportunities in the country’s rural northeast.",
-      "link": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
-      "source": "CNA Asia",
-      "category": "Southeast Asia",
-      "published": "2026-12-25T22:00:00+00:00"
-    },
-    {
-      "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-      "summary": "Bangladesh tightens border and airport security as Sheikh Hasina plans a return from India despite a death sentence and fresh unrest fears.",
-      "link": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071",
-      "source": "CNA Asia",
-      "category": "Southeast Asia",
-      "published": "2026-12-25T21:04:00+00:00"
-    },
-    {
-      "title": "Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1",
-      "summary": "Existing users will automatically receive their unique identification numbers via email, while new users must register their biometric information.",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
-      "source": "CNA Asia",
-      "category": "Southeast Asia",
-      "published": "2026-12-25T08:35:00+00:00"
-    },
-    {
-      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-      "summary": "",
-      "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
-      "source": "CNA Asia",
-      "category": "Southeast Asia",
-      "published": "2026-12-25T06:27:00+00:00"
+      "military_score": 2,
+      "matched_terms": [
+        "defence"
+      ],
+      "published": "2026-12-25T04:03:00+00:00"
     }
   ]
 }
