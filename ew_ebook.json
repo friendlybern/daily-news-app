@@ -1,0 +1,77 @@
+{
+  "title": "The Invisible Battlefield",
+  "subtitle": "A Beginner's Guide to Electronic Warfare",
+  "edition": "1.0",
+  "audience": "Defense news readers, OSINT enthusiasts, and beginners",
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "What Is Electronic Warfare?",
+      "read_time": "3 min",
+      "content": [
+        "Every modern military relies on invisible waves of energy to see, navigate, and communicate. Radar beams find aircraft, radios coordinate troops, and GPS satellites guide precision munitions. All of this lives inside the electromagnetic spectrum (EMS).",
+        "Electronic Warfare (EW) is the art of controlling that invisible spectrum—using it yourself while denying it to an adversary. If a fighter jet is a boxer, radar and radios are its eyes and ears; EW is the flashlight in the opponent's eyes and the static in their headset.",
+        "Unlike kinetic weapons (missiles and bullets), EW operates at the speed of light, leaves no craters, and can often be turned on and off instantly."
+      ],
+      "key_takeaway": "Whoever controls the electromagnetic spectrum sees first, shoots first, and survives longer."
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "The Three Pillars of EW",
+      "read_time": "4 min",
+      "content": [
+        "NATO and most modern militaries divide Electronic Warfare into three distinct jobs:",
+        "1. Electronic Support (ES / ESM) — Listening. These are passive sensors that detect, intercept, and analyze enemy radar or radio emissions without transmitting anything themselves. Think of it as eavesdropping with a directional microphone.",
+        "2. Electronic Attack (EA) — Fighting. This is the active use of electromagnetic energy to degrade, neutralize, or destroy enemy equipment. It includes radar jamming, GPS spoofing, high-power microwaves, and even physical decoys like chaff and flares.",
+        "3. Electronic Protection (EP) — Defending. These are the techniques built into your own radars, radios, and missiles to resist enemy jamming and spoofing—like frequency hopping, directional antennas, and strict emissions control (EMCON)."
+      ],
+      "key_takeaway": "ES listens, EA attacks, and EP protects. Every EW system fits into at least one of these three buckets."
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Jamming vs. Spoofing: How Deception Works",
+      "read_time": "4 min",
+      "content": [
+        "People often use 'jamming' to describe all electronic disruption, but jamming and spoofing are completely different tactics.",
+        "Jamming is brute force: you flood an enemy's receiver with loud noise on the same frequency it uses, drowning out the real signal. Imagine trying to hear a friend whisper while someone blasts an airhorn next to your ear.",
+        "Spoofing is deception: instead of drowning out the signal, you transmit a fake, convincing signal that tricks the receiver. With GPS spoofing, a ship or drone doesn't lose its signal—it quietly receives fake coordinates that make it believe it is miles away from its true location."
+      ],
+      "key_takeaway": "Jamming blinds or deafens a sensor with noise; spoofing lies to it with fake data."
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "EW in the Real World & the Indo-Pacific",
+      "read_time": "3 min",
+      "content": [
+        "Electronic Warfare is no longer just for specialized stealth bombers. On modern battlefields, cheap handheld jammers counter first-person-view (FPV) drones, while long-range systems disrupt satellite navigation across entire regions.",
+        "In Southeast Asia and the broader Indo-Pacific, EW plays a quiet, daily role at sea and in the air. Naval vessels use Electronic Support Measures (ESM) to build a 'library' of radar signatures—identifying an approaching ship or aircraft purely by the shape of its radar pulse, long before it appears over the horizon.",
+        "Air forces also rely on self-protection pods and towed decoys when operating near dense coastal air defense networks."
+      ],
+      "key_takeaway": "In peacetime and gray-zone friction, the most active EW tool in the Indo-Pacific is passive listening (ES) to map radar signatures."
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "The Future: AI & Autonomous Spectrum War",
+      "read_time": "3 min",
+      "content": [
+        "Historically, EW systems relied on pre-programmed threat libraries: engineers collected a radar signal, analyzed it in a lab, and loaded a countermeasure into aircraft weeks later.",
+        "Modern 'cognitive EW' uses machine learning to identify unfamiliar radar signals and invent a jamming response in milliseconds—right in the middle of a mission.",
+        "At the same time, cyber warfare and EW are converging. Instead of just jamming a radar beam, future systems may inject malicious code straight through an antenna."
+      ],
+      "key_takeaway": "The future of EW is cognitive: systems that learn and adapt in real time, faster than human operators."
+    }
+  ],
+  "glossary": [
+    { "term": "Chaff", "definition": "Clouds of tiny aluminum-coated strips dispersed by aircraft or ships to create false radar echoes." },
+    { "term": "ECCM", "definition": "Electronic Counter-Countermeasures (older term for Electronic Protection / EP)." },
+    { "term": "EMCON", "definition": "Emissions Control—the practice of turning off or reducing your own radar and radio transmissions to stay hidden." },
+    { "term": "Flares", "definition": "Pyrotechnic decoys fired to distract heat-seeking (infrared) missiles away from an aircraft." },
+    { "term": "Frequency Hopping", "definition": "A protection technique where a radio rapidly switches frequencies hundreds of times per second to evade jamming." },
+    { "term": "SEAD", "definition": "Suppression of Enemy Air Defenses—using jamming, decoys, and anti-radiation missiles to neutralize radar-guided air defenses." }
+  ]
+}

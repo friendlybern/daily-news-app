@@ -1,0 +1,84 @@
+{
+  "lessons": [
+    {
+      "day": 1,
+      "title": "Why You Can't Just 'Turn Up the Volume' Forever",
+      "duration": "2 min",
+      "category": "Jamming",
+      "body": "When a jammer tries to drown out a radar, distance is everything. Radar signals have to travel to the target AND bounce back (losing power twice), while a jammer only travels one way. That's why an aircraft can often jam a ground radar effectively—until it flies close enough that the radar's own reflection finally punches through the noise. Engineers call that critical point the 'burn-through range.'",
+      "takeaway": "Burn-through range is the distance where a radar finally overpowers a jammer."
+    },
+    {
+      "day": 2,
+      "title": "Passive Radar: Seeing Without Glowing",
+      "duration": "2 min",
+      "category": "Electronic Support",
+      "body": "Turning on a radar is like shining a flashlight in a dark forest: you can see others, but everyone can immediately see you. Passive radar avoids that trap by transmitting nothing at all. Instead, it listens for reflections of everyday signals already in the air—like commercial TV towers, FM radio, or cell networks—bouncing off a stealth aircraft.",
+      "takeaway": "Passive sensors keep you invisible because they never emit a signal of their own."
+    },
+    {
+      "day": 3,
+      "title": "Chaff vs. Flares: Two Different Decoys",
+      "duration": "2 min",
+      "category": "Electronic Attack",
+      "body": "Not all missiles hunt the same way. Flares burn intensely hot to trick infrared (heat-seeking) missiles away from a jet's exhaust. Chaff is a cloud of millions of microscopic metallic fibers that scatter radar waves, creating a giant fake blob for radar-guided missiles to lock onto instead.",
+      "takeaway": "Flares fool heat-seekers; chaff fools radar-guided threats."
+    },
+    {
+      "day": 4,
+      "title": "What Is EMCON (Emissions Control)?",
+      "duration": "2 min",
+      "category": "Electronic Protection",
+      "body": "A warship might have the best stealth shaping in the world, yet still give away its exact position the second a sailor leaves a search radar on or transmits on an unencrypted radio. Emissions Control (EMCON) is simply electronic discipline: staying silent, using tight directional beams, or relying on low-power burst transmissions.",
+      "takeaway": "Silence in the spectrum is often the cheapest form of stealth."
+    },
+    {
+      "day": 5,
+      "title": "GPS Jamming vs. GPS Spoofing",
+      "duration": "2 min",
+      "category": "Navigation Warfare",
+      "body": "GPS signals come from satellites 20,000 km away, so by the time they reach Earth they are remarkably weak—like staring at a 25-watt lightbulb from miles away. Jamming overwhelms that faint signal so your screen shows 'No GPS.' Spoofing is sneakier: it sends a slightly stronger fake signal so your map calmly places you in the wrong country.",
+      "takeaway": "Jamming breaks your GPS; spoofing quietly hijacks where it thinks you are."
+    },
+    {
+      "day": 6,
+      "title": "Frequency Hopping: Moving the Target",
+      "duration": "2 min",
+      "category": "Electronic Protection",
+      "body": "If two soldiers talk on one fixed radio channel, a jammer only needs to blast noise on that single frequency. Frequency-hopping radios jump across hundreds of channels every second in a secret synchronized pattern. By the time a jammer finds the frequency, the conversation has already moved.",
+      "takeaway": "Rapidly switching channels forces a jammer to play an endless game of whack-a-mole."
+    },
+    {
+      "day": 7,
+      "title": "Anti-Radiation Missiles: Homing on the Radar Itself",
+      "duration": "3 min",
+      "category": "SEAD",
+      "body": "An anti-radiation missile doesn't need a camera or its own radar—it rides the enemy radar's beam straight back to the transmitter. That creates a brutal dilemma for air defense crews: keep the radar on to track incoming jets and risk getting hit, or shut it off to survive and leave the sky blind.",
+      "takeaway": "Anti-radiation missiles turn an enemy's radar from an asset into a bullseye."
+    },
+    {
+      "day": 8,
+      "title": "What Is a Threat Library?",
+      "duration": "2 min",
+      "category": "Electronic Support",
+      "body": "Every radar model has a unique 'fingerprint'—its frequency, pulse width, and how often it repeats. Militaries spend decades recording these signals and storing them in digital threat libraries. When a jet's Radar Warning Receiver hears a pulse, it checks the library in a fraction of a second to tell the pilot exactly what kind of radar is looking at them.",
+      "takeaway": "Just like voices, radar emitters have unique fingerprints that identify the platform."
+    },
+    {
+      "day": 9,
+      "title": "Cognitive EW: When the Jammer Learns",
+      "duration": "2 min",
+      "category": "Future EW",
+      "body": "Old jammers only knew how to defeat radars already listed in their threat library. If an enemy switched to a new, unknown radar mode, the jammer was stuck. Cognitive EW uses AI to analyze an unfamiliar signal on the fly, test different jamming waveforms, and watch whether the enemy radar changes behavior—adapting in milliseconds.",
+      "takeaway": "Cognitive EW turns electronic combat into a real-time machine-learning duel."
+    },
+    {
+      "day": 10,
+      "title": "Why Drones Struggle With EW",
+      "duration": "2 min",
+      "category": "Modern Conflict",
+      "body": "Small tactical drones usually depend on two fragile wireless links: a radio link to the human pilot and a satellite link for GPS. Cutting either one forces the drone to lose control, land, or fly blind. That's why modern armies increasingly pair EW jammers with autonomous drones that can still navigate using onboard cameras if their signal is cut.",
+      "takeaway": "EW targets the invisible umbilical cord between a drone and its operator."
+    }
+  ]
+}
