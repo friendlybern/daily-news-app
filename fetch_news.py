@@ -17,7 +17,44 @@ from pathlib import Path
 # =====================================
 
 SOURCES = [
-    # Traditional news feeds
+    # --- Dedicated Defense & Indo-Pacific Feeds ---
+    {
+        "name": "The Diplomat (Security)",
+        "type": "news",
+        "category": "Indo-Pacific Security",
+        "url": "https://thediplomat.com/category/security/feed/",
+        "trusted_defense": True,
+    },
+    {
+        "name": "Naval News",
+        "type": "news",
+        "category": "Naval & Maritime",
+        "url": "https://www.navalnews.com/feed/",
+        "trusted_defense": True,
+    },
+    {
+        "name": "Defense News",
+        "type": "news",
+        "category": "Defense",
+        "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+        "trusted_defense": True,
+    },
+    {
+        "name": "USNI News",
+        "type": "news",
+        "category": "Naval & Maritime",
+        "url": "https://news.usni.org/feed",
+        "trusted_defense": True,
+    },
+    {
+        "name": "Breaking Defense",
+        "type": "news",
+        "category": "Defense",
+        "url": "https://breakingdefense.com/feed/",
+        "trusted_defense": True,
+    },
+
+    # --- Regional & Singapore ---
     {
         "name": "CNA Asia",
         "type": "news",
@@ -30,6 +67,14 @@ SOURCES = [
         "category": "Regional News",
         "url": "https://www.straitstimes.com/asia/rss.xml",
     },
+
+    # --- Malaysia (State Wire + Major Dailies/Portals) ---
+    {
+        "name": "BERNAMA",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.bernama.com/en/rssfeed.php",
+    },
     {
         "name": "The Star",
         "type": "news",
@@ -37,16 +82,116 @@ SOURCES = [
         "url": "https://www.thestar.com.my/rss/News/Regional",
     },
     {
+        "name": "New Straits Times",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.nst.com.my/news",
+    },
+    {
+        "name": "Malay Mail",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.malaymail.com/",
+    },
+    {
+        "name": "The Sun",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://thesun.my/",
+    },
+    {
+        "name": "The Edge Malaysia",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.theedgemarkets.com/",
+    },
+    {
+        "name": "The Borneo Post",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.theborneopost.com/",
+    },
+    {
+        "name": "Malaysiakini",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.malaysiakini.com/",
+    },
+    {
+        "name": "Free Malaysia Today",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.freemalaysiatoday.com/",
+    },
+    {
+        "name": "Berita Harian",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.bharian.com.my/berita/nasional",
+    },
+    {
+        "name": "Harian Metro",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.hmetro.com.my/",
+    },
+    {
+        "name": "Sinar Harian",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.sinarharian.com.my/",
+    },
+    {
+        "name": "Kosmo!",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.kosmo.com.my/",
+    },
+    {
+        "name": "Astro AWANI",
+        "type": "news",
+        "category": "Malaysia",
+        "url": "https://www.astroawani.com/",
+    },
+
+    # --- Indonesia (State Wire + Major Dailies/Portals) ---
+    {
+        "name": "ANTARA News (Latest)",
+        "type": "news",
+        "category": "Indonesia",
+        "url": "https://en.antaranews.com/rss/latest-news.xml",
+    },
+    {
+        "name": "ANTARA News (World)",
+        "type": "news",
+        "category": "Indonesia",
+        "url": "https://en.antaranews.com/rss/world.xml",
+    },
+    {
         "name": "The Jakarta Post",
         "type": "news",
         "category": "Indonesia",
         "url": "https://www.thejakartapost.com/breaking/feed",
     },
-    # Social feeds (replace/add via RSSHub, Mastodon .rss, or your own bridge)
-    # Example Mastodon native RSS: "https://mastodon.social/@some_defense_account.rss"
-    # Example self-hosted RSSHub:  "https://rsshub.app/telegram/channel/some_channel"
+    {
+        "name": "Kompas (Nasional)",
+        "type": "news",
+        "category": "Indonesia",
+        "url": "https://www.kompas.com/getrss/nasional",
+    },
+    {
+        "name": "Kompas (Internasional)",
+        "type": "news",
+        "category": "Indonesia",
+        "url": "https://www.kompas.com/getrss/internasional",
+    },
+    {
+        "name": "GoKompas",
+        "type": "news",
+        "category": "Indonesia",
+        "url": "https://go.kompas.com/",
+    },
 ]
-
 # Optional: inject extra RSS/JSON feeds in GitHub Actions secrets as JSON list
 EXTRA_SOURCES_ENV = os.getenv("EXTRA_MILITARY_SOURCES_JSON", "").strip()
 
