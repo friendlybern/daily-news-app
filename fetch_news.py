@@ -1,6 +1,6 @@
-
 import json
 import logging
+import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -13,39 +13,109 @@ from pathlib import Path
 
 
 # =====================================
-# NEWS SOURCES
+# SOURCES (NEWS + SOCIAL RSS/ATOM)
 # =====================================
 
-FEEDS = [
+SOURCES = [
+    # Traditional news feeds
     {
         "name": "CNA Asia",
+        "type": "news",
         "category": "Southeast Asia",
-        "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+        "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
     },
     {
         "name": "The Straits Times",
+        "type": "news",
         "category": "Regional News",
-        "url": "https://www.straitstimes.com/asia/rss.xml"
+        "url": "https://www.straitstimes.com/asia/rss.xml",
     },
     {
         "name": "The Star",
+        "type": "news",
         "category": "Malaysia and ASEAN",
-        "url": "https://www.thestar.com.my/rss/News/Regional"
+        "url": "https://www.thestar.com.my/rss/News/Regional",
     },
     {
         "name": "The Jakarta Post",
+        "type": "news",
         "category": "Indonesia",
-        "url": "https://www.thejakartapost.com/breaking/feed"
-    }
+        "url": "https://www.thejakartapost.com/breaking/feed",
+    },
+    # Social feeds (replace/add via RSSHub, Mastodon .rss, or your own bridge)
+    # Example Mastodon native RSS: "https://mastodon.social/@some_defense_account.rss"
+    # Example self-hosted RSSHub:  "https://rsshub.app/telegram/channel/some_channel"
 ]
 
-MAX_ARTICLES = 5
+# Optional: inject extra RSS/JSON feeds in GitHub Actions secrets as JSON list
+EXTRA_SOURCES_ENV = os.getenv("EXTRA_MILITARY_SOURCES_JSON", "").strip()
+
+MAX_ARTICLES = 10
+MIN_MILITARY_SCORE = 2
 OUTPUT = Path(__file__).parent / "news.json"
 
 logging.basicConfig(
     level=logging.INFO,
-    format="%(levelname)s: %(message)s"
+    format="%(levelname)s: %(message)s",
 )
+
+
+# =====================================
+# MILITARY FILTER RULES (SEA-FOCUSED)
+# =====================================
+
+STRONG_MILITARY_TERMS = [
+    "military", "armed forces", "defense", "defence", "ministry of defence",
+    "pentagon", "indo-pacific", "asean defence", "admm", "shangri-la",
+    "navy", "naval", "air force", "army", "marines", "coast guard",
+    "submarine", "frigate", "destroyer", "corvette", "aircraft carrier",
+    "fighter jet", "f-35", "f-16", "rafale", "su-30", "drone", "uav", "ucav",
+    "missile", "artillery", "radar", "air defense", "air defence",
+    "joint exercise", "military exercise", "cobra gold", "baliksatan",
+    "keris strike", "super garuda shield", "patrol", "freedom of navigation",
+    "south china sea", "natuna", "spratly", "paracel", "malacca strait",
+    "ceasefire", "insurgency", "militia", "coup", "junta", "tatmadaw",
+    "mindef", "tni", "maf", "afp", "rta", "rmn", "rsn", "aukus",
+]
+
+WEAK_MILITARY_TERMS = [
+    "troops", "soldiers", "fleet", "vessel", "warship", "base", "sanctions",
+    "weapons", "arms deal", "procurement", "radar", "sovereignty", "standoff",
+    "incursion", "border clash", "maritime",
+]
+
+# Reduces false positives from business, sports, weather, or tech stories
+NOISE_PENALTY_TERMS = [
+    "box office", "movie", "film", "premier league", "football", "transfer",
+    "stock market", "ipo", "crypto", "recipe", "weather forecast", "typhoon relief",
+    "strike action", "union strike", "layoffs",
+]
+
+
+def score_military_relevance(title: str, summary: str, source_type: str) -> tuple[int, list[str]]:
+    text = f"{title} {summary}".lower()
+    score = 0
+    matched = []
+
+    for term in STRONG_MILITARY_TERMS:
+        if re.search(rf"\b{re.escape(term)}\b", text):
+            score += 3 if term in title.lower() else 2
+            matched.append(term)
+
+    for term in WEAK_MILITARY_TERMS:
+        if re.search(rf"\b{re.escape(term)}\b", text):
+            score += 1
+            matched.append(term)
+
+    for term in NOISE_PENALTY_TERMS:
+        if term in text:
+            score -= 3
+
+    # Social accounts curated for defense can get a slight boost if not obviously off-topic
+    if source_type == "social" and score > 0:
+        score += 1
+
+    return score, matched[:8]
 
 
 # =====================================
@@ -53,7 +123,6 @@ logging.basicConfig(
 # =====================================
 
 class TextParser(HTMLParser):
-
     def __init__(self):
         super().__init__()
         self.parts = []
@@ -62,44 +131,42 @@ class TextParser(HTMLParser):
         self.parts.append(data)
 
 
-def clean_text(value):
-
+def clean_text(value: str) -> str:
     if not value:
         return ""
-
     parser = TextParser()
     parser.feed(unescape(value))
-
-    return re.sub(
-        r"\s+",
-        " ",
-        " ".join(parser.parts)
-    ).strip()
+    return re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
 
 
 # =====================================
 # PARSE PUBLICATION DATE
 # =====================================
 
-def parse_date(value):
-
+def parse_date(value: str) -> str:
     if not value:
         return ""
-
     try:
-        result = parsedate_to_datetime(value)
+        # Handles RFC 2822 and ISO-8601 strings
+        if value.endswith("Z") or "T" in value:
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        else:
+            dt = parsedate_to_datetime(value)
 
-        if result.tzinfo is None:
-            result = result.replace(
-                tzinfo=timezone.utc
-            )
-
-        return result.astimezone(
-            timezone.utc
-        ).isoformat()
-
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).isoformat()
     except (ValueError, TypeError, OverflowError):
         return ""
+
+
+def sort_key_date(iso_str: str) -> float:
+    if not iso_str:
+        return float("-inf")
+    try:
+        return datetime.fromisoformat(iso_str).timestamp()
+    except ValueError:
+        return float("-inf")
 
 
 # =====================================
@@ -107,179 +174,159 @@ def parse_date(value):
 # =====================================
 
 def child_text(element, names):
-
     for child in element:
-
         tag = child.tag.split("}")[-1].lower()
-
         if tag in names:
-            return child.text or ""
-
+            # Prefer CDATA / nested text if present
+            text = "".join(child.itertext()).strip()
+            if text:
+                return text
     return ""
 
 
 def article_link(element):
-
     for child in element:
-
         tag = child.tag.split("}")[-1].lower()
-
         if tag == "link":
-
             if child.attrib.get("href"):
-                return child.attrib["href"]
-
-            if child.text:
+                return child.attrib["href"].strip()
+            if child.text and child.text.strip():
                 return child.text.strip()
-
     return ""
 
 
 # =====================================
-# FETCH ONE RSS FEED
+# FETCH ONE RSS/ATOM FEED
 # =====================================
 
-def fetch_feed(feed):
-
-    logging.info("Fetching %s", feed["name"])
+def fetch_feed(source: dict) -> list[dict]:
+    logging.info("Fetching %s (%s)", source["name"], source.get("type", "news"))
 
     request = urllib.request.Request(
-        feed["url"],
+        source["url"],
         headers={
-            "User-Agent": "DailyBrief/1.0",
-            "Accept": "application/rss+xml, application/xml"
-        }
+            "User-Agent": "SEADefenseBrief/1.1 (+https://github.com)",
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml",
+        },
     )
 
-    with urllib.request.urlopen(
-        request,
-        timeout=25
-    ) as response:
-
+    with urllib.request.urlopen(request, timeout=25) as response:
         content = response.read()
 
     root = ET.fromstring(content)
+    items = []
 
-    articles = []
-
-    for item in root.iter():
-
-        tag = item.tag.split("}")[-1].lower()
-
+    for elem in root.iter():
+        tag = elem.tag.split("}")[-1].lower()
         if tag not in ("item", "entry"):
             continue
 
-        title = child_text(item, ["title"])
+        raw_title = child_text(elem, ["title"])
+        raw_desc = child_text(elem, ["description", "summary", "encoded", "content"])
+        published_raw = child_text(elem, ["pubdate", "published", "updated", "date"])
+        link = article_link(elem)
 
-        description = child_text(
-            item,
-            ["description", "summary", "encoded", "content"]
-        )
+        title = clean_text(raw_title)
+        summary = clean_text(raw_desc)
 
-        published = child_text(
-            item,
-            ["pubdate", "published", "updated", "date"]
-        )
+        # Social posts often omit <title> and put everything in description
+        if not title and summary:
+            title = summary[:110] + ("..." if len(summary) > 110 else "")
 
-        link = article_link(item)
-
-        title = clean_text(title)
-        summary = clean_text(description)
-
-        if not title or not link:
+        if not link or not link.startswith(("https://", "http://")):
             continue
 
-        # Only accept HTTP/HTTPS links.
-        if not link.startswith(("https://", "http://")):
+        source_type = source.get("type", "news")
+        score, matched_terms = score_military_relevance(title, summary, source_type)
+
+        if score < MIN_MILITARY_SCORE:
             continue
 
-        articles.append({
+        items.append({
             "title": title,
             "summary": summary[:500],
             "link": link,
-            "source": feed["name"],
-            "category": feed["category"],
-            "published": parse_date(published)
+            "source": source["name"],
+            "source_type": source_type,
+            "category": source.get("category", "Defense"),
+            "military_score": score,
+            "matched_terms": matched_terms,
+            "published": parse_date(published_raw),
         })
 
-    logging.info(
-        "%s: %d articles",
-        feed["name"],
-        len(articles)
-    )
-
-    return articles
+    logging.info("%s: %d military items kept", source["name"], len(items))
+    return items
 
 
 # =====================================
 # MAIN
 # =====================================
 
-def main():
-
-    articles = []
-
-    for feed in FEEDS:
-
+def load_sources() -> list[dict]:
+    sources = list(SOURCES)
+    if EXTRA_SOURCES_ENV:
         try:
-            articles.extend(fetch_feed(feed))
+            extra = json.loads(EXTRA_SOURCES_ENV)
+            if isinstance(extra, list):
+                sources.extend(extra)
+        except json.JSONDecodeError as err:
+            logging.warning("Invalid EXTRA_MILITARY_SOURCES_JSON: %s", err)
+    return sources
 
+
+def main():
+    sources = load_sources()
+    collected = []
+
+    for source in sources:
+        try:
+            collected.extend(fetch_feed(source))
         except Exception as error:
+            logging.warning("Source unavailable: %s (%s)", source["name"], error)
 
-            logging.warning(
-                "Feed unavailable: %s (%s)",
-                feed["name"],
-                error
-            )
-
-    # Remove duplicate URLs.
+    # Deduplicate by URL and normalized title
     unique = []
-    seen = set()
+    seen_links = set()
+    seen_titles = set()
 
-    for article in articles:
-
-        if article["link"] in seen:
+    for item in collected:
+        norm_title = re.sub(r"\W+", "", item["title"].lower())[:80]
+        if item["link"] in seen_links or (norm_title and norm_title in seen_titles):
             continue
+        seen_links.add(item["link"])
+        if norm_title:
+            seen_titles.add(norm_title)
+        unique.append(item)
 
-        seen.add(article["link"])
-        unique.append(article)
-
-    # Sort newest first.
+    # Rank by recency first, with military_score as tie-breaker
     unique.sort(
-        key=lambda x: x["published"],
-        reverse=True
+        key=lambda x: (sort_key_date(x["published"]), x["military_score"]),
+        reverse=True,
     )
 
     if not unique:
         raise RuntimeError(
-            "No news retrieved. Existing news.json preserved."
+            "No military items matched. Existing news.json preserved."
         )
 
     latest = unique[:MAX_ARTICLES]
 
     result = {
-        "generated_at": datetime.now(
-            timezone.utc
-        ).isoformat(),
-
+        "generated_at": datetime.now(timezone.utc).isoformat(),
         "total_articles": len(latest),
-
-        "articles": latest
+        "filter": {
+            "min_score": MIN_MILITARY_SCORE,
+            "focus": "Southeast Asia military & defense",
+        },
+        "articles": latest,
     }
 
     OUTPUT.write_text(
-        json.dumps(
-            result,
-            indent=2,
-            ensure_ascii=False
-        ),
-        encoding="utf-8"
+        json.dumps(result, indent=2, ensure_ascii=False),
+        encoding="utf-8",
     )
 
-    logging.info(
-        "Saved %d articles",
-        len(latest)
-    )
+    logging.info("Saved %d military items to %s", len(latest), OUTPUT)
 
 
 if __name__ == "__main__":
