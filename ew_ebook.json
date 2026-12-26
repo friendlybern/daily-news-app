@@ -1,77 +1,309 @@
 {
   "title": "The Invisible Battlefield",
-  "subtitle": "A Beginner's Guide to Electronic Warfare",
-  "edition": "1.0",
-  "audience": "Defense news readers, OSINT enthusiasts, and beginners",
+  "subtitle": "Comprehensive Electronic Warfare Curriculum: RF, EO/IR, ES, EA, EP & Guided Weapons",
+  "edition": "3.0",
+  "audience": "Defense analysts, OSINT readers, engineers, and modern EW learners",
   "chapters": [
     {
-      "id": "ch1",
+      "id": "ch01",
       "number": 1,
-      "title": "What Is Electronic Warfare?",
-      "read_time": "3 min",
+      "title": "RF Fundamentals",
+      "read_time": "6 min",
       "content": [
-        "Every modern military relies on invisible waves of energy to see, navigate, and communicate. Radar beams find aircraft, radios coordinate troops, and GPS satellites guide precision munitions. All of this lives inside the electromagnetic spectrum (EMS).",
-        "Electronic Warfare (EW) is the art of controlling that invisible spectrum—using it yourself while denying it to an adversary. If a fighter jet is a boxer, radar and radios are its eyes and ears; EW is the flashlight in the opponent's eyes and the static in their headset.",
-        "Unlike kinetic weapons (missiles and bullets), EW operates at the speed of light, leaves no craters, and can often be turned on and off instantly."
+        "Radio Frequency (RF) warfare begins with Maxwell's equations in practice: alternating currents create coupled electric and magnetic waves that propagate through space at roughly 300,000 km/s. Every link is governed by frequency (f), wavelength (lambda = c / f), phase, polarization, and power.",
+        "In decibels (dB and dBm), engineers compress huge dynamic ranges into manageable budgets. A transmitter's Effective Isotropic Radiated Power (EIRP) combines output power and antenna gain, while free-space path loss grows with both distance and frequency.",
+        "Propagation depends heavily on band. HF (3–30 MHz) can skip via the ionosphere; VHF/UHF (30 MHz–3 GHz) balance terrain diffraction and tactical links; SHF/microwave bands (3–30 GHz) support high-resolution radar and SATCOM. In tropical maritime theaters, rain fade, sea-state multipath, and atmospheric ducting routinely reshape link budgets."
       ],
-      "key_takeaway": "Whoever controls the electromagnetic spectrum sees first, shoots first, and survives longer."
+      "key_takeaway": "RF budgets balance EIRP, path loss, polarization, and atmospheric propagation—and dB math makes multi-order-of-magnitude trade-offs readable."
     },
     {
-      "id": "ch2",
+      "id": "ch02",
       "number": 2,
-      "title": "The Three Pillars of EW",
-      "read_time": "4 min",
+      "title": "Principles of Radar",
+      "read_time": "6 min",
       "content": [
-        "NATO and most modern militaries divide Electronic Warfare into three distinct jobs:",
-        "1. Electronic Support (ES / ESM) — Listening. These are passive sensors that detect, intercept, and analyze enemy radar or radio emissions without transmitting anything themselves. Think of it as eavesdropping with a directional microphone.",
-        "2. Electronic Attack (EA) — Fighting. This is the active use of electromagnetic energy to degrade, neutralize, or destroy enemy equipment. It includes radar jamming, GPS spoofing, high-power microwaves, and even physical decoys like chaff and flares.",
-        "3. Electronic Protection (EP) — Defending. These are the techniques built into your own radars, radios, and missiles to resist enemy jamming and spoofing—like frequency hopping, directional antennas, and strict emissions control (EMCON)."
+        "Radar (Radio Detection and Ranging) estimates target range from round-trip time delay (R = c * delta_t / 2), bearing from antenna pointing or phase comparison, and radial velocity from Doppler shift.",
+        "The radar range equation shows why detection is hard: transmitted energy spreads out, reflects off a target's Radar Cross Section (RCS), and spreads again on the return path. Because return power scales inversely with R^4 in free space, doubling detection range normally demands 16 times more power-aperture product.",
+        "Key engineering constraints include maximum unambiguous range (set by Pulse Repetition Interval), range resolution (set by bandwidth or pulse compression), and blind speeds caused by Doppler sampling limits."
       ],
-      "key_takeaway": "ES listens, EA attacks, and EP protects. Every EW system fits into at least one of these three buckets."
+      "key_takeaway": "Radar trades range, resolution, and Doppler ambiguity under a punishing R^4 return-power law."
     },
     {
-      "id": "ch3",
+      "id": "ch03",
       "number": 3,
-      "title": "Jamming vs. Spoofing: How Deception Works",
-      "read_time": "4 min",
+      "title": "Radar Basic Techniques",
+      "read_time": "6 min",
       "content": [
-        "People often use 'jamming' to describe all electronic disruption, but jamming and spoofing are completely different tactics.",
-        "Jamming is brute force: you flood an enemy's receiver with loud noise on the same frequency it uses, drowning out the real signal. Imagine trying to hear a friend whisper while someone blasts an airhorn next to your ear.",
-        "Spoofing is deception: instead of drowning out the signal, you transmit a fake, convincing signal that tricks the receiver. With GPS spoofing, a ship or drone doesn't lose its signal—it quietly receives fake coordinates that make it believe it is miles away from its true location."
+        "Modern radars rarely rely on simple unmodulated pulses. Pulse compression—using linear FM chirps or phase codes—gives the range resolution of a short pulse with the energy of a long one.",
+        "Moving Target Indication (MTI) and Pulse-Doppler processing filter out stationary ground or sea clutter so slow or closing threats remain visible. Frequency agility and waveform diversity reduce multipath fading and complicate adversary jamming.",
+        "Low Probability of Intercept (LPI) waveforms spread energy across wide bandwidths, lower peak power, and vary timing so passive interceptors struggle to integrate a clean detection."
       ],
-      "key_takeaway": "Jamming blinds or deafens a sensor with noise; spoofing lies to it with fake data."
+      "key_takeaway": "Pulse compression, Doppler filtering, and waveform agility turn raw RF echoes into tracks while raising the bar for interceptors."
     },
     {
-      "id": "ch4",
+      "id": "ch04",
       "number": 4,
-      "title": "EW in the Real World & the Indo-Pacific",
-      "read_time": "3 min",
+      "title": "Antenna Theory",
+      "read_time": "6 min",
       "content": [
-        "Electronic Warfare is no longer just for specialized stealth bombers. On modern battlefields, cheap handheld jammers counter first-person-view (FPV) drones, while long-range systems disrupt satellite navigation across entire regions.",
-        "In Southeast Asia and the broader Indo-Pacific, EW plays a quiet, daily role at sea and in the air. Naval vessels use Electronic Support Measures (ESM) to build a 'library' of radar signatures—identifying an approaching ship or aircraft purely by the shape of its radar pulse, long before it appears over the horizon.",
-        "Air forces also rely on self-protection pods and towed decoys when operating near dense coastal air defense networks."
+        "Antennas are impedance transformers between guided circuits and free space. Their radiation pattern features a main lobe, side lobes, and a back lobe; directive gain scales with aperture area relative to wavelength squared.",
+        "Polarization (linear, circular, orthogonal) affects both link margins and clutter suppression. Phased arrays—especially Active Electronically Scanned Arrays (AESA)—steer beams electronically in microseconds, form multiple sub-beams, and place nulls toward interferers.",
+        "In EW, side lobes are a double-edged sword: enemy jammers exploit them to enter receivers off-axis, while adaptive arrays use digital beamforming to suppress them."
       ],
-      "key_takeaway": "In peacetime and gray-zone friction, the most active EW tool in the Indo-Pacific is passive listening (ES) to map radar signatures."
+      "key_takeaway": "Aperture size, polarization, and electronic beam/null steering define both sensor reach and vulnerability to off-axis interference."
     },
     {
-      "id": "ch5",
+      "id": "ch05",
       "number": 5,
-      "title": "The Future: AI & Autonomous Spectrum War",
-      "read_time": "3 min",
+      "title": "Radar Types",
+      "read_time": "6 min",
       "content": [
-        "Historically, EW systems relied on pre-programmed threat libraries: engineers collected a radar signal, analyzed it in a lab, and loaded a countermeasure into aircraft weeks later.",
-        "Modern 'cognitive EW' uses machine learning to identify unfamiliar radar signals and invent a jamming response in milliseconds—right in the middle of a mission.",
-        "At the same time, cyber warfare and EW are converging. Instead of just jamming a radar beam, future systems may inject malicious code straight through an antenna."
+        "Search and surveillance radars (air, surface, over-the-horizon) prioritize volume coverage and early warning. Tracking and fire-control radars prioritize angular accuracy, update rates, and target discrimination for weapons engagement.",
+        "Synthetic Aperture Radar (SAR) and Inverse SAR (ISAR) use platform motion or target rotation to synthesize high-resolution imagery through cloud cover and darkness. Bistatic and multistatic radars separate transmitter and receiver to defeat stealth geometry or reduce emitter exposure.",
+        "Passive coherent location (PCL) exploits existing broadcast or cellular illuminators, trading control over waveforms for covertness."
       ],
-      "key_takeaway": "The future of EW is cognitive: systems that learn and adapt in real time, faster than human operators."
+      "key_takeaway": "Radar architectures specialize by mission—from wide-area volume search and SAR imaging to fire-control precision and multistatic covertness."
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Types of Receivers",
+      "read_time": "6 min",
+      "content": [
+        "EW receivers must balance sensitivity, instantaneous bandwidth, dynamic range, and speed. Crystal video receivers are simple and broadband but lack frequency selectivity and suffer in dense environments.",
+        "Superheterodyne receivers down-convert RF to an Intermediate Frequency (IF) for sharp filtering and high sensitivity, while scanning/sweeping receivers cover wide bands at the cost of missing short bursts.",
+        "Instantaneous Frequency Measurement (IFM) receivers capture pulse frequency rapidly, channelized receivers handle simultaneous emitters, and modern Digital Receiver / DRFM front-ends sample wide swaths directly for agile signal processing."
+      ],
+      "key_takeaway": "No single receiver wins everywhere—modern ES/EA suites combine wide-band capture, high dynamic range, and digital processing."
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Electro-Optical: IR & UV Fundamentals",
+      "read_time": "5 min",
+      "content": [
+        "Infrared (IR) covers Near-IR (SWIR/NIR), Mid-Wave IR (MWIR, ~3–5 um), and Long-Wave IR (LWIR, ~8–12 um). MWIR excels at hot plumes and contrasts in humid air; LWIR favors thermal emission from ambient-temperature hulls and terrain.",
+        "Ultraviolet (UV) sensors—especially solar-blind UV (~240–280 nm)—detect combustion transients like missile launches and cannon muzzle flashes because ozone absorbs natural solar UV at ground level.",
+        "Atmospheric transmission windows, aerosols, sea spray, and solar glint strongly shape EO/IR detection ranges."
+      ],
+      "key_takeaway": "IR captures thermal signatures and reflections across distinct bands, while solar-blind UV isolates brief, high-energy combustion events."
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Laser Fundamentals",
+      "read_time": "5 min",
+      "content": [
+        "Lasers produce coherent, monochromatic, highly directional light via stimulated emission. In defense, they serve as rangefinders, target designators, communications links, dazzlers, and directed-energy effectors.",
+        "Key metrics include wavelength, beam divergence, pulse energy/repetition rate, and irradiance on target. Diffraction, turbulence, and cloud/smoke attenuation limit effective range far more sharply than RF.",
+        "Eye safety and seeker-band matching drive operational choices—such as eye-safe wavelengths for training versus high-energy bands for counter-sensor or counter-UAS roles."
+      ],
+      "key_takeaway": "Coherence and tight beam divergence give lasers surgical reach, but weather, jitter, and atmosphere remain major constraints."
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Introduction to ES / ESM",
+      "read_time": "6 min",
+      "content": [
+        "Electronic Support (ES)—traditionally ESM—is the passive discipline of detecting, intercepting, identifying, and geolocating electromagnetic emissions to build situational awareness and threat libraries.",
+        "Operators extract Pulse Descriptor Words (PDWs): RF, pulse width, PRI/stagger/jitter, amplitude, scan type, and time/angle of arrival. De-interleaving separates overlapping emitters in dense maritime or air corridors.",
+        "Accurate Mission Data Files (MDFs) translate raw intercepts into actionable classifications, separating routine commercial traffic from emerging naval or air-defense modes."
+      ],
+      "key_takeaway": "ES turns raw spectrum clutter into classified emitters through disciplined PDW extraction, de-interleaving, and threat-library maintenance."
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Radar Warning Receivers (RWR)",
+      "read_time": "5 min",
+      "content": [
+        "An RWR is a real-time, cockpit- or mission-computer-facing ES sensor focused on survival. It prioritizes threats by lethality, lock/track state, and bearing so crews can maneuver or deploy countermeasures immediately.",
+        "Modern RWRs fuse RF parameters with scan behavior (search vs. acquisition vs. missile guidance) to reduce false alarms and avoid saturating pilots.",
+        "Integration with datalinks and self-protection jammers allows automated or semi-automated responses during pop-up surface-to-air engagements."
+      ],
+      "key_takeaway": "RWRs prioritize immediate lethality and bearing over encyclopedic analysis, feeding rapid defensive cues."
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Missile & Laser Warning Systems (MWS / LWS)",
+      "read_time": "5 min",
+      "content": [
+        "Missile Warning Systems (MWS) detect incoming threats using UV plume sensors, staring IR cameras, or miniature pulse-Doppler radars. Staring IR MWS reduces false alarms from lightning or flares by tracking kinematics across frames.",
+        "Laser Warning Systems (LWS) sense narrowband laser illumination from rangefinders, designators, or beam-riders, providing coarse azimuth/elevation cues.",
+        "Together, MWS and LWS trigger automated flare/chaff dispensing, DIRCM pointing, or evasive break turns."
+      ],
+      "key_takeaway": "MWS and LWS compress engagement timelines by detecting launches or illumination before terminal impact."
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Geolocation & Emitter Location (DF / ELS)",
+      "read_time": "6 min",
+      "content": [
+        "Direction Finding (DF) and Emitter Location Systems (ELS) estimate where a transmitter sits. Amplitude comparison, interferometer phase arrays, and Watson-Watt loops provide Angle of Arrival (AOA) bearings.",
+        "Time Difference of Arrival (TDOA) and Frequency Difference of Arrival (FDOA) use synchronized multi-platform sensors—ships, UAVs, aircraft, or satellites—to intersect hyperboloids and localize emitters even from standoff ranges.",
+        "Geometric dilution of precision (GDOP), baseline spacing, and multipath errors govern real-world accuracy."
+      ],
+      "key_takeaway": "Precise geolocation combines baseline geometry, time/frequency synchronization, and error modeling against multipath."
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "FLIR & IRST Systems",
+      "read_time": "5 min",
+      "content": [
+        "Forward-Looking Infrared (FLIR) provides stabilized imaging for navigation, identification, and targeting. Infrared Search and Track (IRST) scans wide sectors passively to detect thermal targets without emitting RF.",
+        "IRST is valuable against low-RCS aircraft, though weather, cloud decks, and lack of direct target range (requiring triangulation or laser ranging) remain practical limits.",
+        "Multi-spectral turrets often pair MWIR/LWIR cameras, daylight optics, and laser designators inside a single gimbal."
+      ],
+      "key_takeaway": "FLIR and IRST deliver passive detection and imagery, complementing radar in contested or RF-quiet environments."
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "EO/IR Signal Management",
+      "read_time": "5 min",
+      "content": [
+        "EO/IR signal management parallels RF EMCON: minimizing thermal contrast, managing exhaust plume mixing, and limiting unnecessary laser or illuminator emissions.",
+        "Platforms use obscurants, terrain masking, thermal coatings, and disciplined sensor schedules to avoid backlighting against bright sea or sky horizons.",
+        "In cooperative operations, managing optical/IR beacons and IFF cues prevents fratricide without advertising intent."
+      ],
+      "key_takeaway": "Controlling EO/IR emissions and backgrounds denies passive seekers clean contrast long before engagement range."
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Introduction to EA / ECM",
+      "read_time": "5 min",
+      "content": [
+        "Electronic Attack (EA)—historically ECM—uses RF, EO/IR, or directed energy to degrade, deceive, or neutralize adversary sensors, communications, and weapons.",
+        "Effective EA requires rules of engagement and fratricide awareness: jamming an area radar can simultaneously blind friendly datalinks, GNSS receivers, or civil aviation.",
+        "Mission planning balances standoff power, escort geometry, and timing so effects support maneuver rather than creating self-inflicted friction."
+      ],
+      "key_takeaway": "EA is a synchronized operational effect—not just raw wattage—requiring spectrum deconfliction and clear ROE."
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "RF Jamming",
+      "read_time": "6 min",
+      "content": [
+        "RF jamming spans denial (barrage, spot, and swept noise) and deception (DRFM-based false targets, Range Gate Pull-Off, Velocity Gate Pull-Off, and angle deception).",
+        "Jam-to-Signal (J/S) ratio, antenna polarization match, and burn-through range determine whether a radar stays blinded as platforms close.",
+        "Communications jamming targets control links, nets, or datalinks—increasingly tailored to tactical UAS command frequencies and waveforms."
+      ],
+      "key_takeaway": "RF jamming succeeds by matching the victim's physics and timing—using deception where efficiency matters and noise where bandwidth permits."
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Active RF Decoys",
+      "read_time": "5 min",
+      "content": [
+        "Active RF decoys—towed, expendable, off-board, or UAV-mounted—radiate amplified or manipulated replicas of a platform's radar signature to seduce seekers away from the real asset.",
+        "Fiber-optic towed decoys protect aircraft against terminal radar missiles, while shipboard/air-launched decoys complicate multi-axis targeting and force expenditure of high-value interceptors.",
+        "Credibility requires matching Doppler, angle, and timing cues so modern trackers do not reject the decoy as an obvious outlier."
+      ],
+      "key_takeaway": "Active decoys shift the targeting problem from raw power to kinematic and signature credibility."
+    },
+    {
+      "id": "ch18",
+      "number": 18,
+      "title": "IR Countermeasures (DIRCM & Flares)",
+      "read_time": "5 min",
+      "content": [
+        "Expendable flares create competing thermal sources to pull legacy and imaging seekers off target, though modern seekers use dual-band ratios, kinematics, andfov discrimination to reject simple flares.",
+        "Directional Infrared Countermeasures (DIRCM) cue a turret from MWS bearings and direct modulated laser energy into the seeker to dazzle, saturate, or disrupt tracking.",
+        "Timing, ejection velocity, and maneuver geometry heavily influence whether a decoy seduces or merely illuminates the platform."
+      ],
+      "key_takeaway": "Modern IR defense pairs smarter flare kinematics with cued DIRCM lasers to defeat imaging and multi-band seekers."
+    },
+    {
+      "id": "ch19",
+      "number": 19,
+      "title": "Chaff & Radar Obscurants",
+      "read_time": "5 min",
+      "content": [
+        "Chaff disperses dipoles or metallized fibers cut to resonant wavelengths, creating corridors, blooms, or confusion clouds that mask formations or break tracking gates.",
+        "Effectiveness depends on wind shear, dwell time, radar resolution cell size, and Doppler filtering—modern Pulse-Doppler radars reject stationary chaff unless it matches platform velocity.",
+        "Combined with maneuver and active EA, chaff remains a resilient, low-cost layer in naval and air self-protection."
+      ],
+      "key_takeaway": "Chaff works best as a layered distraction—less effective alone against Doppler-capable trackers, still potent in corridors and saturation."
+    },
+    {
+      "id": "ch20",
+      "number": 20,
+      "title": "Platform Signature Management (Airborne & Maritime)",
+      "read_time": "6 min",
+      "content": [
+        "Signature management reduces observable cues across RF (RCS), IR (skin/plume), visual, and acoustic domains. Shaping, radar-absorbent materials (RAM), edge alignment, and cavity treatment lower monostatic RCS.",
+        "External stores, open bays, or poor maintenance can spike signatures dramatically, turning a low-observable platform into an easy ESM/radar cue.",
+        "In practice, signature control is paired with routing, standoff profiles, and EMCON to preserve survivability."
+      ],
+      "key_takeaway": "Low observability is a system discipline—small configuration or maintenance lapses can erase costly shaping gains."
+    },
+    {
+      "id": "ch21",
+      "number": 21,
+      "title": "Introduction to EP / ECCM",
+      "read_time": "5 min",
+      "content": [
+        "Electronic Protection (EP)—formerly ECCM—keeps friendly radars, radios, datalinks, and navigation receivers effective under hostile EA and environmental interference.",
+        "Core mechanisms include spread spectrum (FHSS, DSSS), AESA frequency/beam agility, sidelobe blanking/cancellation, burn-through modes, and encrypted/authenticated waveforms.",
+        "EP also relies on doctrine: disciplined EMCON, redundant paths, and operator training to recognize jamming rather than misdiagnosing hardware faults."
+      ],
+      "key_takeaway": "EP blends waveform/antenna resilience with disciplined spectrum habits so mission threads survive contested links."
+    },
+    {
+      "id": "ch22",
+      "number": 22,
+      "title": "Guided Weapon (GW) Guidance & EW",
+      "read_time": "6 min",
+      "content": [
+        "Guided munitions progress through midcourse and terminal phases using inertial navigation (INS), GNSS updates, command/datalink guidance, active/semi-active RF seekers, IR/imaging seekers, or laser homing.",
+        "EW targets the weakest phase: denying midcourse GNSS/datalinks to degrade accuracy, or applying terminal deception/decoys to force miss distance.",
+        "Counter-EW seekers respond with home-on-jam modes, multi-mode fusion, scene-matching/ATR, and hardened inertial backups."
+      ],
+      "key_takeaway": "Defeating a guided weapon means breaking its midcourse or terminal guidance chain—while modern seekers fuse sensors to survive single-band denial."
+    },
+    {
+      "id": "ch23",
+      "number": 23,
+      "title": "Future EW: CEMA, Cognitive Spectrum & Autonomy",
+      "read_time": "6 min",
+      "content": [
+        "Electronic warfare is converging with cyber and space operations under Cyber-Electromagnetic Activities (CEMA) and joint all-domain command. Software-defined payloads let platforms swap waveforms and roles rapidly.",
+        "Cognitive EW uses machine learning to classify unfamiliar emitters and synthesize countermeasures in real time, while adversaries counter with LPI/AI-agile waveforms and autonomous, GNSS-denied navigation.",
+        "Resilience increasingly depends on distributed sensing, contested-SATCOM alternatives, and rapid mission-data updates."
+      ],
+      "key_takeaway": "Future EW is software-defined, multi-domain, and adaptive—rewarding fast spectrum agility and resilient autonomy."
     }
   ],
   "glossary": [
-    { "term": "Chaff", "definition": "Clouds of tiny aluminum-coated strips dispersed by aircraft or ships to create false radar echoes." },
-    { "term": "ECCM", "definition": "Electronic Counter-Countermeasures (older term for Electronic Protection / EP)." },
-    { "term": "EMCON", "definition": "Emissions Control—the practice of turning off or reducing your own radar and radio transmissions to stay hidden." },
-    { "term": "Flares", "definition": "Pyrotechnic decoys fired to distract heat-seeking (infrared) missiles away from an aircraft." },
-    { "term": "Frequency Hopping", "definition": "A protection technique where a radio rapidly switches frequencies hundreds of times per second to evade jamming." },
-    { "term": "SEAD", "definition": "Suppression of Enemy Air Defenses—using jamming, decoys, and anti-radiation missiles to neutralize radar-guided air defenses." }
+    { "term": "AESA", "definition": "Active Electronically Scanned Array—a phased-array radar/EW aperture with solid-state transmit/receive modules for rapid electronic beam and null steering." },
+    { "term": "AOA / DF", "definition": "Angle of Arrival / Direction Finding—estimating the bearing to an emitter via amplitude, phase, or interferometric comparison." },
+    { "term": "Burn-Through Range", "definition": "The range at which a radar's target return overcomes a jammer's noise power to re-establish tracking." },
+    { "term": "CEMA", "definition": "Cyber-Electromagnetic Activities—integrated operations across cyber, electronic warfare, and spectrum management." },
+    { "term": "Chaff", "definition": "Radar-reflecting dipoles or fibers dispersed to create clutter, corridors, or confusion echoes." },
+    { "term": "Cognitive EW", "definition": "Adaptive, ML-assisted spectrum systems that characterize unknown signals and synthesize responses dynamically." },
+    { "term": "DIRCM", "definition": "Directional Infrared Countermeasures—cued laser systems that disrupt or dazzle missile IR seekers." },
+    { "term": "DRFM", "definition": "Digital Radio Frequency Memory—high-speed RF capture and replay hardware used for coherent deception jamming." },
+    { "term": "DSSS / FHSS", "definition": "Direct-Sequence and Frequency-Hopping Spread Spectrum—EP modulation methods that resist jamming and interception." },
+    { "term": "EA / ECM", "definition": "Electronic Attack (legacy ECM)—active use of RF, EO/IR, or directed energy to deny, degrade, or deceive." },
+    { "term": "EP / ECCM", "definition": "Electronic Protection (legacy ECCM)—measures preserving friendly sensor, link, and navigation performance under attack." },
+    { "term": "ES / ESM", "definition": "Electronic Support (legacy ESM)—passive intercept, classification, and geolocation of electromagnetic emissions." },
+    { "term": "FLIR / IRST", "definition": "Forward-Looking Infrared / Infrared Search and Track—passive thermal imaging and wide-area detection sensors." },
+    { "term": "IFM", "definition": "Instantaneous Frequency Measurement—rapid wide-band receiver architecture for capturing short RF pulses." },
+    { "term": "LPI", "definition": "Low Probability of Intercept—waveform and power-management techniques that reduce detectability by ES receivers." },
+    { "term": "MDF", "definition": "Mission Data File—threat libraries and parameter tables loaded into EW systems for emitter identification." },
+    { "term": "MWS / LWS", "definition": "Missile Warning System / Laser Warning System—sensors that cue countermeasures against launches or laser illumination." },
+    { "term": "PDW", "definition": "Pulse Descriptor Word—digital pulse attributes (RF, PW, PRI, amplitude, TOA/AOA) used for de-interleaving and ID." },
+    { "term": "RCS", "definition": "Radar Cross Section—measure of how strongly an object scatters radar energy back toward the receiver." },
+    { "term": "RGPO / VGPO", "definition": "Range Gate Pull-Off / Velocity Gate Pull-Off—deception techniques that drag a radar's range or Doppler lock off target." },
+    { "term": "RWR", "definition": "Radar Warning Receiver—passive cockpit/platform alert system for threatening radar emissions." },
+    { "term": "SAR / ISAR", "definition": "Synthetic / Inverse Synthetic Aperture Radar—high-resolution imaging techniques leveraging relative motion." },
+    { "term": "TDOA / FDOA", "definition": "Time / Frequency Difference of Arrival—multi-platform geolocation methods using signal arrival timing or Doppler shifts." }
   ]
 }
