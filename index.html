@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,7 +28,7 @@
 <header class="bg-slate-900 text-white">
   <div class="max-w-2xl mx-auto px-5 py-7">
     <p class="text-xs uppercase tracking-widest text-blue-300">
-      Southeast Asia
+      Southeast Asia · Defense &amp; EW
     </p>
 
     <h1 class="text-3xl font-bold mt-2">
@@ -37,57 +36,185 @@
     </h1>
 
     <p class="text-sm text-slate-300 mt-2">
-      Your daily regional news briefing.
+      Regional defense headlines, 3-minute daily lessons, and EW primer.
     </p>
+
+    <nav class="flex gap-2 mt-5" aria-label="Sections">
+      <button
+        id="tab-news"
+        onclick="switchTab('news')"
+        class="px-4 py-1.5 rounded-full text-sm font-semibold bg-blue-600 text-white">
+        News
+      </button>
+      <button
+        id="tab-lesson"
+        onclick="switchTab('lesson')"
+        class="px-4 py-1.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-300 hover:text-white">
+        Lesson (3m)
+      </button>
+      <button
+        id="tab-ebook"
+        onclick="switchTab('ebook')"
+        class="px-4 py-1.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-300 hover:text-white">
+        EW Ebook
+      </button>
+    </nav>
   </div>
 </header>
 
 <main class="max-w-2xl mx-auto px-5 py-6">
 
-  <div class="flex justify-between items-center mb-6">
-    <div>
-      <p class="text-xs text-slate-500 uppercase">
-        Last Updated
-      </p>
-      <p id="updated" class="text-sm font-semibold mt-1">
-        Loading...
-      </p>
+  <!-- NEWS SECTION -->
+  <section id="section-news">
+    <div class="flex justify-between items-center mb-6">
+      <div>
+        <p class="text-xs text-slate-500 uppercase">
+          Last Updated
+        </p>
+        <p id="updated" class="text-sm font-semibold mt-1">
+          Loading...
+        </p>
+      </div>
+
+      <button
+        onclick="loadNews()"
+        id="refresh"
+        class="bg-blue-600 text-white rounded-full px-4 py-2 text-sm">
+        &#8635; Refresh
+      </button>
     </div>
 
-    <button
-      onclick="loadNews()"
-      id="refresh"
-      class="bg-blue-600 text-white rounded-full px-4 py-2 text-sm">
-      ↻ Refresh
-    </button>
-  </div>
+    <div class="flex justify-between mb-4">
+      <h2 class="text-lg font-bold">Latest Headlines</h2>
+      <span id="count" class="text-sm text-slate-500"></span>
+    </div>
 
-  <div class="flex justify-between mb-4">
-    <h2 class="text-lg font-bold">Latest Headlines</h2>
-    <span id="count" class="text-sm text-slate-500"></span>
-  </div>
+    <div id="loading" class="text-center py-10 text-slate-500">
+      Loading latest news...
+    </div>
 
-  <div id="loading" class="text-center py-10 text-slate-500">
-    Loading latest news...
-  </div>
+    <div id="error"
+         class="hidden bg-red-50 text-red-700 p-4 rounded-xl">
+      Unable to load news. Please try again.
+    </div>
 
-  <div id="error"
-       class="hidden bg-red-50 text-red-700 p-4 rounded-xl">
-    Unable to load news. Please try again.
-  </div>
+    <div id="articles" class="space-y-4"></div>
+  </section>
 
-  <div id="articles" class="space-y-4"></div>
+  <!-- LESSON OF THE DAY SECTION -->
+  <section id="section-lesson" class="hidden">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-lg font-bold">Lesson of the Day</h2>
+      <button
+        onclick="cycleLesson()"
+        class="text-sm font-semibold text-blue-600 hover:underline">
+        Next lesson &rarr;
+      </button>
+    </div>
+
+    <div id="lesson-error"
+         class="hidden bg-red-50 text-red-700 p-4 rounded-xl">
+      Unable to load <code>ew_lessons.json</code>.
+    </div>
+
+    <article
+      id="lesson-card"
+      class="hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+      <div class="flex justify-between items-center text-xs uppercase tracking-wider">
+        <span id="lesson-category" class="font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full"></span>
+        <span id="lesson-duration" class="text-slate-400"></span>
+      </div>
+
+      <h3 id="lesson-title" class="text-xl font-bold mt-4 leading-snug"></h3>
+      <p id="lesson-body" class="text-sm text-slate-600 leading-relaxed mt-3"></p>
+
+      <div class="mt-5 p-4 rounded-xl bg-slate-900 text-slate-100 text-sm">
+        <span class="text-amber-400 font-semibold">Key takeaway: </span>
+        <span id="lesson-takeaway"></span>
+      </div>
+    </article>
+  </section>
+
+  <!-- EW EBOOK SECTION -->
+  <section id="section-ebook" class="hidden">
+    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm mb-5">
+      <p class="text-xs uppercase tracking-widest text-blue-700 font-semibold">
+        Beginner Ebook
+      </p>
+      <h2 id="ebook-title" class="text-2xl font-bold mt-1">
+        Loading ebook...
+      </h2>
+      <p id="ebook-subtitle" class="text-sm text-slate-500 mt-1"></p>
+
+      <div id="ebook-chapters-nav" class="flex flex-wrap gap-2 mt-4"></div>
+    </div>
+
+    <div id="ebook-error"
+         class="hidden bg-red-50 text-red-700 p-4 rounded-xl">
+      Unable to load <code>ew_ebook.json</code>.
+    </div>
+
+    <article
+      id="ebook-reader"
+      class="hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+      <div class="flex justify-between items-center text-xs text-slate-400">
+        <span id="chapter-label" class="uppercase tracking-wider font-semibold text-blue-700"></span>
+        <span id="chapter-read-time"></span>
+      </div>
+      <h3 id="chapter-title" class="text-xl font-bold leading-snug"></h3>
+      <div id="chapter-paragraphs" class="space-y-3 text-sm text-slate-700 leading-relaxed"></div>
+      <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm">
+        <span class="font-semibold text-slate-900">Key takeaway: </span>
+        <span id="chapter-takeaway" class="text-slate-700"></span>
+      </div>
+    </article>
+
+    <div class="mt-5">
+      <button
+        onclick="toggleGlossary()"
+        class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-left flex justify-between items-center shadow-sm">
+        <span>Glossary (EW Terms)</span>
+        <span id="glossary-arrow" class="text-slate-400">+</span>
+      </button>
+      <div
+        id="glossary-list"
+        class="hidden mt-3 bg-white rounded-2xl border border-slate-200 p-5 space-y-3 text-sm">
+      </div>
+    </div>
+  </section>
 
   <footer class="text-center py-10 text-xs text-slate-400">
-    Regional Brief · Headlines belong to their publishers.
+    Regional Brief &middot; Headlines belong to their publishers.
   </footer>
 
 </main>
 
 <script>
+const TABS = ["news", "lesson", "ebook"];
+let lessonsData = [];
+let lessonIndex = 0;
+let ebookData = null;
+let chapterIndex = 0;
+let lessonsLoaded = false;
+let ebookLoaded = false;
+
+function switchTab(tab) {
+  TABS.forEach(name => {
+    const section = document.getElementById("section-" + name);
+    const btn = document.getElementById("tab-" + name);
+    const active = name === tab;
+
+    section.classList.toggle("hidden", !active);
+    btn.className = active
+      ? "px-4 py-1.5 rounded-full text-sm font-semibold bg-blue-600 text-white"
+      : "px-4 py-1.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-300 hover:text-white";
+  });
+
+  if (tab === "lesson" && !lessonsLoaded) loadLessons();
+  if (tab === "ebook" && !ebookLoaded) loadEbook();
+}
 
 async function loadNews() {
-
   const loading = document.getElementById("loading");
   const articles = document.getElementById("articles");
   const error = document.getElementById("error");
@@ -96,11 +223,9 @@ async function loadNews() {
   loading.classList.remove("hidden");
   error.classList.add("hidden");
   articles.replaceChildren();
-
   refresh.disabled = true;
 
   try {
-
     const response = await fetch(
       "news.json?t=" + Date.now(),
       { cache: "no-store" }
@@ -111,7 +236,6 @@ async function loadNews() {
     }
 
     const data = await response.json();
-
     if (!Array.isArray(data.articles)) {
       throw new Error("Invalid news data");
     }
@@ -129,54 +253,46 @@ async function loadNews() {
       data.articles.length + " articles";
 
     data.articles.forEach(article => {
-
       const card = document.createElement("article");
-
       card.className =
         "bg-white rounded-2xl border border-slate-200 p-5 shadow-sm";
 
       const category = document.createElement("span");
-
       category.className =
         "text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full";
-
-      category.textContent =
-        article.category || "Regional News";
+      category.textContent = article.category || "Regional News";
 
       const source = document.createElement("span");
-
-      source.className =
-        "text-xs text-slate-500 ml-2";
-
+      source.className = "text-xs text-slate-500 ml-2";
       source.textContent = article.source || "News";
 
+      if (article.source_type === "social") {
+        const badge = document.createElement("span");
+        badge.className =
+          "text-xs font-medium text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full ml-2";
+        badge.textContent = "Social";
+        card.append(category, source, badge);
+      } else {
+        card.append(category, source);
+      }
+
       const title = document.createElement("h3");
-
-      title.className =
-        "text-lg font-bold mt-4 leading-snug";
-
+      title.className = "text-lg font-bold mt-4 leading-snug";
       title.textContent = article.title;
 
       const summary = document.createElement("p");
-
-      summary.className =
-        "text-sm text-slate-600 leading-relaxed mt-3";
-
-      summary.textContent =
-        article.summary || "No summary available.";
+      summary.className = "text-sm text-slate-600 leading-relaxed mt-3";
+      summary.textContent = article.summary || "No summary available.";
 
       const footer = document.createElement("div");
-
       footer.className =
         "flex justify-between items-center border-t mt-4 pt-3";
 
       const date = document.createElement("span");
-
       date.className = "text-xs text-slate-400";
 
       if (article.published) {
         const parsed = new Date(article.published);
-
         date.textContent = Number.isNaN(parsed.getTime())
           ? ""
           : parsed.toLocaleDateString("en-SG", {
@@ -187,54 +303,180 @@ async function loadNews() {
       }
 
       const link = document.createElement("a");
-
-      link.className =
-        "text-sm font-semibold text-blue-600";
+      link.className = "text-sm font-semibold text-blue-600";
 
       try {
         const url = new URL(article.link);
-
         if (!["http:", "https:"].includes(url.protocol)) {
           throw new Error("Invalid URL");
         }
-
         link.href = url.href;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = "Read article ↗";
-
+        link.textContent = "Read article \u2197";
       } catch {
         link.textContent = "Link unavailable";
         link.className = "text-sm text-slate-400";
       }
 
       footer.append(date, link);
-
-      card.append(category, source, title, summary, footer);
-
+      card.append(title, summary, footer);
       articles.appendChild(card);
-
     });
 
     if (data.articles.length === 0) {
       articles.textContent = "No articles available.";
     }
-
   } catch (err) {
-
     console.error(err);
     error.classList.remove("hidden");
-
   } finally {
-
     loading.classList.add("hidden");
     refresh.disabled = false;
-
   }
 }
 
-loadNews();
+async function loadLessons() {
+  const errEl = document.getElementById("lesson-error");
+  errEl.classList.add("hidden");
 
+  try {
+    const res = await fetch("ew_lessons.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("Lessons unavailable");
+    const data = await res.json();
+    lessonsData = Array.isArray(data.lessons) ? data.lessons : [];
+    if (!lessonsData.length) throw new Error("No lessons found");
+
+    const now = new Date();
+    const start = new Date(now.getFullYear(), 0, 0);
+    const dayOfYear = Math.floor((now - start) / 86400000);
+    lessonIndex = dayOfYear % lessonsData.length;
+
+    lessonsLoaded = true;
+    renderLesson();
+  } catch (err) {
+    console.error(err);
+    errEl.classList.remove("hidden");
+  }
+}
+
+function renderLesson() {
+  const lesson = lessonsData[lessonIndex];
+  if (!lesson) return;
+
+  document.getElementById("lesson-category").textContent = lesson.category || "EW";
+  document.getElementById("lesson-duration").textContent = (lesson.duration || "3 min") + " read";
+  document.getElementById("lesson-title").textContent = lesson.title;
+  document.getElementById("lesson-body").textContent = lesson.body;
+  document.getElementById("lesson-takeaway").textContent = lesson.takeaway || "";
+  document.getElementById("lesson-card").classList.remove("hidden");
+}
+
+function cycleLesson() {
+  if (!lessonsLoaded) {
+    loadLessons();
+    return;
+  }
+  lessonIndex = (lessonIndex + 1) % lessonsData.length;
+  renderLesson();
+}
+
+async function loadEbook() {
+  const errEl = document.getElementById("ebook-error");
+  errEl.classList.add("hidden");
+
+  try {
+    const res = await fetch("ew_ebook.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("Ebook unavailable");
+    ebookData = await res.json();
+
+    document.getElementById("ebook-title").textContent =
+      ebookData.title || "Electronic Warfare Guide";
+    document.getElementById("ebook-subtitle").textContent =
+      ebookData.subtitle || "";
+
+    renderChapterNav();
+    renderChapter();
+    renderGlossary();
+    ebookLoaded = true;
+  } catch (err) {
+    console.error(err);
+    errEl.classList.remove("hidden");
+  }
+}
+
+function renderChapterNav() {
+  const nav = document.getElementById("ebook-chapters-nav");
+  nav.replaceChildren();
+  const chapters = ebookData?.chapters || [];
+
+  chapters.forEach((ch, idx) => {
+    const btn = document.createElement("button");
+    const active = idx === chapterIndex;
+    btn.className = active
+      ? "px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-600 text-white"
+      : "px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200";
+    btn.textContent = "Ch. " + (ch.number || idx + 1);
+    btn.onclick = () => {
+      chapterIndex = idx;
+      renderChapterNav();
+      renderChapter();
+    };
+    nav.appendChild(btn);
+  });
+}
+
+function renderChapter() {
+  const chapters = ebookData?.chapters || [];
+  const ch = chapters[chapterIndex];
+  if (!ch) return;
+
+  document.getElementById("chapter-label").textContent =
+    "Chapter " + (ch.number || chapterIndex + 1);
+  document.getElementById("chapter-read-time").textContent =
+    (ch.read_time || "3 min") + " read";
+  document.getElementById("chapter-title").textContent = ch.title;
+
+  const container = document.getElementById("chapter-paragraphs");
+  container.replaceChildren();
+  (ch.content || []).forEach(text => {
+    const p = document.createElement("p");
+    p.textContent = text;
+    container.appendChild(p);
+  });
+
+  document.getElementById("chapter-takeaway").textContent = ch.key_takeaway || "";
+  document.getElementById("ebook-reader").classList.remove("hidden");
+}
+
+function renderGlossary() {
+  const list = document.getElementById("glossary-list");
+  list.replaceChildren();
+  const items = ebookData?.glossary || [];
+
+  items.forEach(entry => {
+    const row = document.createElement("div");
+    const term = document.createElement("span");
+    term.className = "font-semibold text-slate-900";
+    term.textContent = entry.term + ": ";
+
+    const def = document.createElement("span");
+    def.className = "text-slate-600";
+    def.textContent = entry.definition;
+
+    row.append(term, def);
+    list.appendChild(row);
+  });
+}
+
+function toggleGlossary() {
+  const list = document.getElementById("glossary-list");
+  const arrow = document.getElementById("glossary-arrow");
+  const isHidden = list.classList.toggle("hidden");
+  arrow.textContent = isHidden ? "+" : "-";
+}
+
+loadNews();
 </script>
 
 </body>
