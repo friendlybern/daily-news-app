@@ -1,11 +1,56 @@
 {
-  "generated_at": "2026-12-26T05:58:12.102015+00:00",
-  "total_articles": 1,
+  "generated_at": "2026-12-26T07:20:36.781166+00:00",
+  "total_articles": 10,
   "filter": {
     "min_score": 2,
     "focus": "Southeast Asia military & defense"
   },
   "articles": [
+    {
+      "title": "USNI News 2026 Dateline Tracker",
+      "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026. At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was weighing moving ships through the Strait of Hormuz and Caudle’s ideas for new ship formations. In one of Caudle’s first interviews as CNO, he told USNI News he is crafting a plan for formations beyond",
+      "link": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
+      "source": "USNI News",
+      "source_type": "news",
+      "category": "Naval & Maritime",
+      "military_score": 6,
+      "matched_terms": [
+        "military",
+        "pentagon",
+        "navy"
+      ],
+      "published": "2026-12-25T14:54:28+00:00"
+    },
+    {
+      "title": "USNI News Western Pacific Pulse: Dec. 25, 2026",
+      "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit. The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4), amphibious transport dock USS Portland (LPD-27) and amphibious dock landing ship USS Comstock (LSD-45), and the embarked 11th Marine Expeditionary Unit. The Boxer ARG and 11th MEU",
+      "link": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
+      "source": "USNI News",
+      "source_type": "news",
+      "category": "Naval & Maritime",
+      "military_score": 4,
+      "matched_terms": [
+        "naval",
+        "malacca strait"
+      ],
+      "published": "2026-12-25T14:44:39+00:00"
+    },
+    {
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+      "summary": "Japan's FY2027 draft defense budget reaches a record ¥13.39T ($82.7B), funding VLS submarine plans, hypersonic missile R&D, and three new JMSDF ships. The post Japan Approves Record Draft Defense Budget with VLS Submarine Plans appeared first on Naval News .",
+      "link": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+      "source": "Naval News",
+      "source_type": "news",
+      "category": "Naval & Maritime",
+      "military_score": 10,
+      "matched_terms": [
+        "defense",
+        "naval",
+        "submarine",
+        "missile"
+      ],
+      "published": "2026-12-25T10:36:14+00:00"
+    },
     {
       "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
       "summary": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
@@ -18,6 +63,88 @@
         "defence"
       ],
       "published": "2026-12-25T04:03:00+00:00"
+    },
+    {
+      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+      "summary": "The announcement comes the day before the first of three holiday ceasefires.",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "source": "Defense News",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 3,
+      "matched_terms": [
+        "missile"
+      ],
+      "published": "2026-12-23T22:54:56+00:00"
+    },
+    {
+      "title": "A major weapons buildup and a blue wave: 2026 in review",
+      "summary": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
+      "link": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
+      "source": "Breaking Defense",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 3,
+      "matched_terms": [
+        "defense",
+        "weapons"
+      ],
+      "published": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+      "summary": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+      "source": "Defense News",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 5,
+      "matched_terms": [
+        "military",
+        "drone"
+      ],
+      "published": "2026-12-23T19:12:10+00:00"
+    },
+    {
+      "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+      "summary": "The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare.",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+      "source": "Defense News",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 6,
+      "matched_terms": [
+        "military",
+        "drone"
+      ],
+      "published": "2026-12-23T17:43:52+00:00"
+    },
+    {
+      "title": "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
+      "summary": "Japan’s Cabinet approved revisions to its national security and defense strategies and the introduction of a defense industrial base strategy on Friday. Three security documents introduced in 2022 – the National Security Strategy, the National Defense Strategy and the Defense Buildup Program – were scheduled for revision in 2027 but Japanese Prime Minister Sanae Takaichi in October of 2025 announced that she intended for her government to complete the revision by the end of 2026. In a Friday pre",
+      "link": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+      "source": "USNI News",
+      "source_type": "news",
+      "category": "Naval & Maritime",
+      "military_score": 3,
+      "matched_terms": [
+        "defense",
+        "base"
+      ],
+      "published": "2026-12-23T17:36:02+00:00"
+    },
+    {
+      "title": "Analysis: 2027, the year of unfinished wars?",
+      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "source": "Defense News",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 2,
+      "matched_terms": [
+        "military"
+      ],
+      "published": "2026-12-23T16:47:15+00:00"
     }
   ]
 }
