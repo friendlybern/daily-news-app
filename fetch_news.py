@@ -220,7 +220,7 @@ STRONG_MILITARY_TERMS = [
     "keris strike", "super garuda shield", "patrol", "freedom of navigation",
     "south china sea", "natuna", "spratly", "paracel", "malacca strait",
     "ceasefire", "insurgency", "militia", "coup", "junta", "tatmadaw",
-    "mindef", "tni", "maf", "afp", "rta", "rmn", "rsn", "aukus",
+    "mindef", "tni", "maf", "afp", "rta", "rmn", "rsn", "aukus", "bernama", "antara", "tentera", "angkatan tentera", "tni", "maf", "pertahanan", "kapal perang"
 ]
 
 WEAK_MILITARY_TERMS = [
