@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T08:58:20.558582+00:00",
-  "count": 4,
+  "updated_at": "2026-12-27T09:18:51.869578+00:00",
+  "count": 5,
   "articles": [
     {
       "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
@@ -28,6 +28,17 @@
         "s:south china sea",
         "W:patrol",
         "w:deployment"
+      ]
+    },
+    {
+      "title": "Ada Putusan Baru MK Soal Impor Pangan, Ini Respons Bos Pengusaha",
+      "summary": "Kadin Indonesia minta pemerintah benahi data pangan nasional pasca putusan MK soal ketentuan baru impor pangan. Begini penjelasannya.",
+      "link": "https://www.cnbcindonesia.com/news/20261226130908-4-797311/ada-putusan-baru-mk-soal-impor-pangan-ini-respons-bos-pengusaha",
+      "source": "CNBC Indonesia",
+      "published": "Sat, 26 Dec 2026 19:15:08 +0700",
+      "score": 4.0,
+      "matched": [
+        "S:ada"
       ]
     },
     {
