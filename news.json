@@ -1,20 +1,424 @@
 {
-  "updated_at": "2026-12-27T09:18:51.869578+00:00",
-  "count": 5,
+  "updated_at": "2026-12-27T10:55:15.295836+00:00",
+  "count": 46,
   "articles": [
     {
-      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
-      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the w",
-      "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
-      "source": "USNI News",
-      "published": "Tue, 15 Dec 2026 21:25:36 +0000",
+      "title": "Russian Pacific Fleet conducts new anti-submarine warfare drills in the South China Sea - Zona Militar",
+      "summary": "Russian Pacific Fleet conducts new anti-submarine warfare drills in the South China Sea Zona Militar",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzlNaFlGTkxRdm84QjM2VFdnaDVNQk9pQVFlNlhmVGtwOVRDR2NpOGxaaUxMSmxvM3FHZW45ZktmNFhha1dFMThXd3pDT2owbGJrU0FTaC1wNjBxRUh2YkpvWERudGtrMkxXZ2ZQaUlxZ1k2bExtX2lQaWJhWG81NDliQ25WU1paY0NaNjByY1JKUQ?oc=5",
+      "source": "Zona Militar",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Wed, 23 Dec 2026 23:15:00 GMT",
+      "score": 9.0,
+      "matched": [
+        "S:south china sea",
+        "S:submarine",
+        "W:fleet"
+      ]
+    },
+    {
+      "title": "Russia's Pacific Fleet Holds Anti-Submarine Drills in South China Sea - www.nampa.org",
+      "summary": "Russia's Pacific Fleet Holds Anti-Submarine Drills in South China Sea www.nampa.org",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52bDF0SnBkaDQ3YnBrNEc2NkZkYTdlWnVmSVlOZTVOOWpjWUVPNWsydXY1ekpySzR2X0V6QVVERFdEQWVWYkx5Wl9iTQ?oc=5",
+      "source": "www.nampa.org",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Wed, 23 Dec 2026 08:17:55 GMT",
+      "score": 9.0,
+      "matched": [
+        "S:south china sea",
+        "S:submarine",
+        "W:fleet"
+      ]
+    },
+    {
+      "title": "Japanese submarine conducts first drills in South China Sea - Yeni Safak English",
+      "summary": "Japanese submarine conducts first drills in South China Sea Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDRkUXJ4R0ZaUDZFVlFsY0Q2WU9hanhPblRXaXcyN2pHamxXMmJvOTdreFRxUE5lS1ctVFlsVDI5M3VMRGFyRkt1VGx1blZKU1FwX3hEemk3aVRYNkY5d1prN3I5XzVnU0h2VVJYbVFzVDA1eE9NcFJDQ3NtUDhUdzRJU2VjSDV5SGFHcFd4OFNONDdVVTRrdkFfZHo4UWs?oc=5",
+      "source": "Yeni Safak English",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Thu, 24 Dec 2026 07:37:41 GMT",
+      "score": 8.0,
+      "matched": [
+        "S:south china sea",
+        "S:submarine"
+      ]
+    },
+    {
+      "title": "Vietnam’s 1,000-Km Missile Claim Raises South China Sea Questions - Defence Security Asia",
+      "summary": "Vietnam’s 1,000-Km Missile Claim Raises South China Sea Questions Defence Security Asia",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjVhT05ZXzRuUGhoX3dFeENKclYyV3JJMk1hNGRncUVYa0JYamhoSDFYX013WEVpc2wwLWNjclUxNENLTFFuR3A2MDFTRXQ1dlRMWEJ1VkhleHE4djBfVHlxbnloa3JJeDFLNFU5VmlKV0xtRGI3U3ZEWm5yaWhYYlQxOGU0WjR6?oc=5",
+      "source": "Defence Security Asia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sat, 26 Dec 2026 01:35:08 GMT",
       "score": 6.0,
       "matched": [
         "S:south china sea",
-        "w:maritime",
-        "W:exercise",
-        "w:drill",
-        "w:coast guard"
+        "W:security",
+        "W:missile"
+      ]
+    },
+    {
+      "title": "Too early to demand resignations over RMAF security breach: Anwar - The Sun Malaysia",
+      "summary": "Too early to demand resignations over RMAF security breach: Anwar The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0ZUd3o3dGFrclVnMHBlZm5QVk9weWVPOTVwdjVNVktVNFVxRThiVnlLNFpQSzNOOHVENUw5cEh5cGFOTWd1NjdER0VWRDF3SkdacE03S2E1Z1VleE4wMjNOWnoyQjRyYVFwUHhRaG9DcXRqOWJWel9RXzQ1dm5sd3V3bHBkYzFQcWthcXcyU0l2Zw?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Thu, 24 Dec 2026 19:18:18 GMT",
+      "score": 5.0,
+      "matched": [
+        "S:rmaf",
+        "W:security"
+      ]
+    },
+    {
+      "title": "LCS 1 may be handed over without missile capabilities in April 2027 - The Sun Malaysia",
+      "summary": "LCS 1 may be handed over without missile capabilities in April 2027 The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2dTaEVGa2V3S3JmU19ldHpyVWgweUNueE45VHIwdWxMOXB0YlYycGpTTHg3V2hjWHphZE43R3JCWkVxOVp6Tk8tSmpjQ2s4REE1enRDQzI1TDNYNHRsNFFoSEhibE81bHRWWHNzWFlYNEZ2NlcwRjlfSTFKVkwxQ1dqNnVaQllpSU1fanZ2MDd2VTFVd2h2cEFaTTB3Z1laWXh6c1dNY3A?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 16 Dec 2026 14:34:42 GMT",
+      "score": 5.0,
+      "matched": [
+        "S:lcs",
+        "W:missile"
+      ]
+    },
+    {
+      "title": "No VIP exemptions as ATM weighs K9 deployment at military bases - The Sun Malaysia",
+      "summary": "No VIP exemptions as ATM weighs K9 deployment at military bases The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTY2kxUHNtT2Y1X1ZfekJSbGh4ek02WDJKYlRfcnNiazI0RHR4dVhlSmlhUzZjZ0NpaG9fdUlKZTdVR2tWUlNodmVPWW40SkQ0NV9tTzAzZ1FhWlc3REZvZ01fUlBtMGdSZ0ZFVllfY3NHa2dwWnlmcFF2YU84R0k?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 23 Dec 2026 15:42:46 GMT",
+      "score": 5.0,
+      "matched": [
+        "S:atm",
+        "W:deployment"
+      ]
+    },
+    {
+      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint - USNI News",
+      "summary": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint USNI News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1l1MklrdFJnTFAyMnM3RWVnWGFkdnpMWnBrM1dBWkliT0s1cUVNeEJDcDQ4QWYzQkpMOWdCWVRIUzliLWdoSjNlRDJySE81VkFkWjNXQ3dZanlUanB2S2VNdF94ZW9kTFRkRVZaVmFRREttRGs4U1lvVzNWZWwyT1NXOGt0SlNGSjA2NWZDY2c5TlVqQ0k5ek1LMGJ1ODVxeDk5M1REUFV2Qm5pbHpN?oc=5",
+      "source": "USNI News",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "score": 5.0,
+      "matched": [
+        "S:south china sea",
+        "W:exercise"
+      ]
+    },
+    {
+      "title": "PASKAU commando stable after fast-rope mishap at Penang military carnival - Malay Mail",
+      "summary": "PASKAU commando stable after fast-rope mishap at Penang military carnival Malay Mail",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY19GemxvNTE4RlB0Wk1FZzlpeTBJN0pldUZWSzhic3Z2OUhDTUF3M0Q4cWVialJaOWgzRENvWVlLU2VqQWw4bEp5RWdqbzdRMnhJVzJxazFsZGlnQ0JNZEVsemlGUGxiUElnOEpXSTdSS3c2dFVmRDktWTlLcXBlQndtSWJZZTBZRUQzVDZ2elo4aEdnaDNNaklXejM1dHVaZFZuTngxMTR0cnBBNXNXWWRFcGIxWEV5LVNBYWpHUzB1aU5aeVdQTGZOSdIB0AFBVV95cUxNdWdNOWNWNDlsNzhiYmRQcXJHUzZnTGNrRzFpLXpMZG5jaWJRSWRLN3dLQ09mTnlOaWd5NGFVNFdHeGlkdmpaMW9rdEg3OTc0bkVJQm9sQ0l2M0xrNmpSbEFvT0c1Q2ZZekNjb09GZ2pONk56Q05ZR21Vc1ZWV04teEN4NXc2ejZudW51NjBhcmVLaHpFZkhRcHphVmNaanNzTVgwYmk5aUdacjBmUG1JQ3c2SU9GYUR3ejZKZEgtc3VhdHNGNjdrZFpQRV9HTVNy?oc=5",
+      "source": "Malay Mail",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:paskau"
+      ]
+    },
+    {
+      "title": "Injured PASKAU commando in stable condition after Penang air show mishap - Malay Mail",
+      "summary": "Injured PASKAU commando in stable condition after Penang air show mishap Malay Mail",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmhQUDd2Z2NPZ1BiQkNVT1NIeG5PSTdlMDlrUkYwZjhGSTlXRFktWFo1SU5HemxwRUptWFR3V0EyZVZCWElVamJiQzlKME9rNlZvZDdROFk2WEtkX3dHV2w1YVFUT240bHRkMk00aFFNZ1RweVhvd3pXY2hLaThYUEcySUR0RWRWN3FVOUY1ZTJEMmgyUjZqcUJKZThtQmhCbl9uM3RiN1U4dHl5M3hSdzRmNXFnNzhieC1NbldLV0sxNWxRenRXY1F30gHPAUFVX3lxTE8xVWZ1aDY1TmJCVzlNM3lveHB3VHVZanNRcVRFajc5ZjhyVWZqdmwwci11ZEtMWEJDQkg4b3VEVFJEWXhhMzFoa0x1aHVUU18tWGRwTHVfaDVvN3BFVVdDQUMzcGFNR2R0YUxfbFd0WURfZ092RHdkU3kwa0JqMDBlaXp2M1p2ZmtaQ2xpaWtaZkhDbFpoVlY1M2ZDTktkc1hsSFdUaWhpWERQNGtveG1xZHBDYllGeGc2enVuQkVOOUdFZ2hTZFJ3NzV1LXNJMA?oc=5",
+      "source": "Malay Mail",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:paskau"
+      ]
+    },
+    {
+      "title": "Four more held in drug smuggling case using RMAF assets - The Sun Malaysia",
+      "summary": "Four more held in drug smuggling case using RMAF assets The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDRFNTFOeXNZNVBJTzRBVlYxRDlyNmxLb21BcU9WR3lsTk9oeHJib0pCTVRVYjk4a2NfeWJNQVZaS1Y4aWFuTFhWbUhreGV5Qzg4cGs1TVdIN3NOVmtrS3dfNXVmQUM0emo2N29XcV9jcTlUQVRCSDF2ckVjQVFrM2lIMA?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sat, 19 Dec 2026 15:33:11 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Wanted RMAF drug suspect Devid Udin handed over to PDRM - The Sun Malaysia",
+      "summary": "Wanted RMAF drug suspect Devid Udin handed over to PDRM The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2dCdjU2amlMeDVWSFlrMmo5WUpydFhLWWZXQ1NZV3RwdWphZDNvLUJmNjByd2F4MlZrSkdQNnYxNmJXdEdXVlNPLThLSnF2U3lOQm9oWURpRlhsTm5neVpmRlRTal92S3QwSFhoYnZ1WFFGUjdQUWo1YnIxVEFqUVZaRkVwRlJObXBORHAtSUJPbXVTaFZFQ2VBMlpFaktK?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 23 Dec 2026 20:20:06 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "RMAF-linked drug case: Devid Udin expected back in Malaysia tomorrow - Malay Mail",
+      "summary": "RMAF-linked drug case: Devid Udin expected back in Malaysia tomorrow Malay Mail",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbk5vbkcwZldWLTVtUW9yb0E4UHlUbXE5SkU4NjRGMHhrOVk5bDY5RzZCZHlOcVpJeEVzM3BHQ1dNbkY2TFRUaThYeC11Q1NmcHV5c1BIcVRKbmhiZHM3aUwxU1FnaUNVclFsTmZjMTRrYzMtZkpCclpMOUpvdDQtTXFuZFJSQWstLThZbDRhdnN5RUhvSWhyc0d0ZE1maDlpNTgzLVk3SldIVFkyekE3MkF2eVFRa3NDbGVxTmhEbWkzczTSAcgBQVVfeXFMT2VBSjh0SWloMm9wazdfTWt0aGUxc1ZEVmllVjJlbzFaNzU4enRVVWw5UGNXTGRNc2RiOGQ1UHhhVGZCZTZGNklQOVh0d1ZIWWkwakR2QUJmNmR0M0tZZEQ4OWhBMWItbk5oQUtGSFNpZzlvdll4OWpXaDhfVThxcFgzWU5vM3Zhc2hnRHpqdEhyTWJ3ek9YUm9meDBuQ21PYWdhUTdDQ3Z0Z3ZMVVJLZlVqWUNVcDlkVVg5S2dBVXZfYWl4a3BDNUg?oc=5",
+      "source": "Malay Mail",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Devid Udin’s remand extended as RMAF drug smuggling probe widens - The Sun Malaysia",
+      "summary": "Devid Udin’s remand extended as RMAF drug smuggling probe widens The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGJmblI1NmV6MHM1NHdUZGYybDZiU25XeXhlVURsLUpRUlYzMTg0c2Z6ZDlwOUFrLXhUVk83bng0eDhDM1FSb0k4bWdLUVhhZzEtMWpZSUM1S1c1cnZxZFFMSTFtTjU1SlhJblhvdWViU1dNWEVWQmVGMlQxUlZ1MHl1TnZnTjBZNEhNM3JnODE?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Tue, 22 Dec 2026 03:44:49 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Injured PASKAU personnel stable, receiving treatment and undergoing monitoring - The Sun Malaysia",
+      "summary": "Injured PASKAU personnel stable, receiving treatment and undergoing monitoring The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkNKa1RNeWE5MzNGZWRxSnZwdXVHcDBIeDJjdXJEQW5KVW5SRmp1M0V3UUFXaWRFZWZsZlpfc2pFTk9yZWU3VmFCMGxhakpBaEY0dy00cUNWaWVUdm42ZWprV04yODR6Yk5NNUZrMklJZVJJQ3lnT1dtb0hYaTdPR0lNY2xtajl5RjkyMVJWTU82SVhZMEVnZEFxcDl6NDI0X0xQblp0S2VjME1fRmZEZzR5UmZ5WWh5ejBkSzNWcWtIOFlCZjBpdA?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sun, 20 Dec 2026 23:19:06 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:paskau"
+      ]
+    },
+    {
+      "title": "Drug smuggling using RMAF assets: Another suspect remanded for seven days - The Sun Malaysia",
+      "summary": "Drug smuggling using RMAF assets: Another suspect remanded for seven days The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTdvUEI3VURFRHVWVjNvMW5VS3RrR19UcUM0dTB2Nm8zT1JZX2Z0aXpiU25hTW43dW9wUHppWmQ0NkxiVzVPS2RIUGpzMnJoTUh2UkFOdTcwaXdkT0xtR3hEMk9naG5aUzVQNFpaanJucUlpVDdielRhaEFqZ1A0OQ?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Tue, 22 Dec 2026 08:11:52 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Malaysia to receive all 18 FA-50M fighter jets by March 2028 - The Sun Malaysia",
+      "summary": "Malaysia to receive all 18 FA-50M fighter jets by March 2028 The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkZXTjhyMC12aUFabER0Q1BOYVR3cHdoTWZ1NnU1Z2s3Z1dJLUhvYkFBRll2dHowc3pjU3ZBVVA0alhydko4bF9QdlEzZWNuTFNWdlg4aHNQTmI0T0pmVTZaeks2eXJmWjgyRUliOS12ZENqNUJ3TTJlcmIwSmEwUXoxVU05WEJqS0NUaw?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Thu, 17 Dec 2026 01:31:35 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:fa-50m"
+      ]
+    },
+    {
+      "title": "‘Yeye’ scandal: 16 RMAF officers plead guilty, five claim trial - The Sun Malaysia",
+      "summary": "‘Yeye’ scandal: 16 RMAF officers plead guilty, five claim trial The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkcwOGhPMVJ4VnlDOXdEZV9DUHVDbzh2Wl9zQWxHUWNNSzQxbXVOZjF5bkZGYWM3X1phSkN2U2MweTlkRnZqUlZYb0luZlhkSDRhTTlEdXRNZ3RsaWtqMXQ3QmpKcFl4ZEM2dEtjUVFNZ2UtUFJuWlhHWG5qTUJreQ?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Fri, 18 Dec 2026 20:07:30 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Police to make further arrests in drug smuggling case involving RMAF assets - The Sun Malaysia",
+      "summary": "Police to make further arrests in drug smuggling case involving RMAF assets The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjJkTnNNSzZsSzRVU0NxUTJkN3o2eVE0TlpDemVRXzFRTklfamRybXdLT204RmVmNWgtTEZhSnRwcHRYRjFYQm9nZXdxQUVQejZ4RF9GQjczZGxpSGRQbWxzMDVmYW1BY05OcHV1bm1QVmlHa3lWc21fT2dxVlA0V2p3dm5JaFpMZzdLM1FwZkRSRU5obzFTZVlhbW9fcldzcGJNUktGRGY2UV9yTmREUzlNVVIzUmFXUGNz?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Mon, 14 Dec 2026 04:33:35 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "RMAF drug smuggling: Three officers to be charged tomorrow - The Sun Malaysia",
+      "summary": "RMAF drug smuggling: Three officers to be charged tomorrow The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck1YUFRQZkJoQWk0NXZJdU5hUzgxbHY3ZXNFYXNHdWhKSFk0U1JYcElpR25tOEpFRGZqeUZHWm5RMFU1MEVmaWE2bUIwT2Fva0xhNWxxZWJoejVXZ1RTWmVGcEI1ZF9pbXN2YVB1WEZDaXU5TWJscUF3cUhLbjhfQw?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Thu, 17 Dec 2026 22:02:26 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "PAS backs transparent probe into drug ring exploiting RMAF assets - The Sun Malaysia",
+      "summary": "PAS backs transparent probe into drug ring exploiting RMAF assets The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQm5XUXBpWlY1ZHdfVGsxYzZKLVZHLUlXME9RWGpLakwyRFVGVU8yZkhfVmhBVVFFbFNmamNaa3RBMkNZT0g3YmtWT1hBSUpOMjZvX0pTS0NVWlF1OFN1ejdxRGxCN2ZxdkFpV3BpVlRzUGlFdnM0WUNUMWtjOGRYdklwLUxSQ1BXdDBySDB1MEYyTW1JaWF6czZaUno2QnhiSTduanZVSGZoMDNBMnI3U2E0WXBPSVNv?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Mon, 21 Dec 2026 04:25:17 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "LCS will retain combat capabilities without ATMACA missiles upon delivery: Khaled - The Sun Malaysia",
+      "summary": "LCS will retain combat capabilities without ATMACA missiles upon delivery: Khaled The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdThLRS1HM09zbnQ3ZGtNWVFUSlNaNnRMZnV6ZVJES0QyMjJ4Tm55OE41X2tZSGM4YXYtSWRpcy1zNF90V0lUQmdTSjg5OUZ1RWhLMDdCNmdLNUJ3S3ktaHVhTEppdEo1emNjNzFXa0k3UGZvNTY2TnQtM1gzUmJFQnI0dzRRQ2dxRmNsNWZRb0x1VnhGeTFIUEhuZzVxcHFSdGw3MzBDUQ?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 16 Dec 2026 04:47:16 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:lcs"
+      ]
+    },
+    {
+      "title": "Drug smuggling using RMAF assets: Another four individuals, officer arrested - The Sun Malaysia",
+      "summary": "Drug smuggling using RMAF assets: Another four individuals, officer arrested The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VWWN0U1ZYaE9jSXZmN0p5aUxuNVItUjE5SzkyMUkyZDRKV3ZsN2hqMWZRaU1mbTEzUTFQV3NINk9GQUNwclJ1SUhrNTBYcG5mMkE2anVXYjJHOFZIOE9BZFFURnVSM2tlUnJGcUNzeVZ0dTR4VkRKTHZhRHA?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Mon, 14 Dec 2026 13:00:10 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Police seize RM52m in drugs, uncover cargo smuggling network linked to RMAF probe - The Sun Malaysia",
+      "summary": "Police seize RM52m in drugs, uncover cargo smuggling network linked to RMAF probe The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVozYkRfS1pHUXRtUHNhMU1uZEdMUEJiWW1tTXJIcEs1ajQwdGF4RXFxRW1wTU1vRU5IMmhLelNOd2NZRE5GR1ZHdDBvX0RGNEpHSEYzcEdnZ19iLU1KTnlpVUo3MkNQX3h2V0FXbUFJVkdLV0xlVFUtd0gzcmdBbTN6bTJZdWgzZXo2YlpQdkZ6Y0JQcl9fMnBENWpSVzF3WG1TNWh4aw?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 23 Dec 2026 12:07:45 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "No senior RMAF officers implicated in drug smuggling case – Air Force Chief - The Sun Malaysia",
+      "summary": "No senior RMAF officers implicated in drug smuggling case – Air Force Chief The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YRHhLWlhsUDhwdUlZZ1l2NHNkMlR3Tld4UHdNZXpiM1daVHRtbi1ZUllOMllGNjl1MWFGVGlrSi1EWHdmU3lpQjBTTUdIalgtNlhsc2VJdUJnY3VEY3FvSlNxSnV1dXZLMUV3a0dsd1hHS0J5QklTaFdIVQ?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 16 Dec 2026 01:36:23 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police - The Sun Malaysia",
+      "summary": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmVlZThVZWlmSVdBcW8xUEhpM0JCLXRvZ21sM0ZFbm1NRjRScFpYT25lY3oyZlpxTDlLZGhrN1o4YUp2UUVrOG8xelJ3b3pVb2RTbzBIZktvT0puQjkxWmxrMXJwcjQ2RndFZm1QM2JJV3ZKbmJfeENwTkZLOUlrbmFkM1haZ2h2OVhkVzhyTVZTdXZfRHhLXzNHUl8tWndZd3YxcThTazJhb3dtdk5QajlaSVdsZnE3MmhB?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sun, 13 Dec 2026 13:55:05 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "MAF to assist police in tracking down three suspected military aircraft drug masterminds - The Sun Malaysia",
+      "summary": "MAF to assist police in tracking down three suspected military aircraft drug masterminds The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzhnQkcwUHl3ekRTbG1CNWg5M2ZXLU11VUlkcWhlWFZ6Yk5GUWNGS0Y0emI5bkxUVFpjUXdoWGd1MUFMMnRoc2xjUUtpNzR5eWpud2dZZHBGZ2d1clJDd1JHWmRzRkdMWk1iMzRKQ3pqRG9wSE1DSEE2NFBzTVFDZTVzaWsyQ3VjeGVMUko4UUZ5WUVnTnFCeVNNQjVUYUVycFRiVWc0NW1UV215U1d5WWlJVEU3Y3RvU2lvRG1SUFhFRk5ZNjhmNlZ5bDQ?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 23 Dec 2026 15:46:12 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:maf"
+      ]
+    },
+    {
+      "title": "Manhunt for RMAF drug case suspects up to police – Khaled Nordin - The Sun Malaysia",
+      "summary": "Manhunt for RMAF drug case suspects up to police – Khaled Nordin The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kT1VFSmZ6REg5aFhHWFFsZm5CazhaQzd1UVZrUVl6MkcxbGRxOGdEQ19YUTNidFZXakQxYjJSWDlHdE9VZnZMX0dLaHNDaExfeWxuU2g3alFrNzlaTENPMnkwVDlKSklkRVdDd3FvNlVCWmxCMHI4bGdFSlc?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Fri, 25 Dec 2026 13:13:23 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
+    {
+      "title": "Indonesia and China chart a new course in the South China Sea - https://thepoint.com.au/",
+      "summary": "Indonesia and China chart a new course in the South China Sea https://thepoint.com.au/",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3gySi00ZE9pZGFOTzc4dm9OV0hKYkxBU05JOTJtQV9HdEVyNU9JV3NnWGVzRzFwcDl0UW1PYmdmbG1WTFNlNWxzMXBNNlFYSXBPcGdtem9tNUN6eXpDdFJqeTBUM3E2VDZFX3I5dnBhR3VDQTVDd2lYc0hiaXNKYlZOZDJHbFpnMGVwdVN6MkFONTZkU09kZk9NVktEeDBSaXBR?oc=5",
+      "source": "https://thepoint.com.au/",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Wed, 16 Dec 2026 14:01:48 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills - ClashReport",
+      "summary": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills ClashReport",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdF9sbWRVbFNWVWUxaWxaWDN2emliNC1CYm5xVjhvWFBwcHFzbVhPT2FmNDZHSmtDaUt3MnlWV0FlTmhWSXJ5UFNTbW9EUEROZWlicW94dWhPYWZFOGJKUV9ZcDV0N3JlM0djTFR6VHRfcXRSYWNjaHFRS3VmdGtpYXNlb2dxSHJuZzg4LWN5WnVXSmpBM3cza1p1TDRCVXRzLUpESndqY2FlenRWRHRQX1YzaXFTbmZHLThDRTdLR1RnWWF0cmhHSQ?oc=5",
+      "source": "ClashReport",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Fri, 18 Dec 2026 16:30:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions - economy.ac",
+      "summary": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions economy.ac",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40TFFPbl9zQ1FlSnpQWEJ1cm9fLS1EX01uSzdNU1FIUktmbzhoeHo1SEhMQVhiaXhfWm9USFhld3hEVmk5eTV2ZXBwTTBPUWl2TzF5LW00bw?oc=5",
+      "source": "economy.ac",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Thu, 24 Dec 2026 08:45:27 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "Labuan temple earns Malaysia Book of Records recognition for tallest vel structure - The Sun Malaysia",
+      "summary": "Labuan temple earns Malaysia Book of Records recognition for tallest vel structure The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNzF4aDVQaGdwZ0dSOG5LaUhfTW1rcjRGa0VzVjdSbGY1RWhIdVB1VTRsSDBTcUd0YV9PQzFUODR3bng4bTVVbnRfakpIYXN1MWF0WnpXS1MtZk5ULUZubEduQjJadjl6WmJlRjU4OUdQWmpMOFB4cjVIbTlOTTVubG1wYkJ6TzN4ZW94SnNFRHZ3NXpaZXVCTWRMM1JOVW4yWkIyLWhnSi1MTHoxS2ZkMlhVZVFiUjR3SlBhbkVROUlicGhUOUVmdDcwek95cEk?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Tue, 15 Dec 2026 20:25:40 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:labuan"
+      ]
+    },
+    {
+      "title": "J-20 Air Superiority Fighters Delivered to Key Chinese Air Brigade Guarding the South China Sea - Military Watch Magazine",
+      "summary": "J-20 Air Superiority Fighters Delivered to Key Chinese Air Brigade Guarding the South China Sea Military Watch Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmxGRDIzLVhENE5NNmlGckxXV2hQRXBWLTJ5dUoweTJzODYtT2p1SWRFQjRET0YxN004UVhrNlJIZXh0UE91aXJwWXB2R1VBMEMxd3BvdzBfTWV6eWR0Q1BzdC1sWk82LTRDR1Q1VFpLYVBuZ3RtdFBPZHdWaEVyeldScnVkTFhH?oc=5",
+      "source": "Military Watch Magazine",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Thu, 24 Dec 2026 23:38:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "Philippine Defense Secretary Sounds Alarm on Chinese Moves in South China Sea - The Japan News",
+      "summary": "Philippine Defense Secretary Sounds Alarm on Chinese Moves in South China Sea The Japan News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45RXN4dXVkVlhVVWtZVkdMaXJFRVBXaDF3YnAzb0dMVDY0Y1pOM2hmX2FETzRydkZlU0lNalFCQld6TDJoNkdCVDRpcDJRUEpXMnR2cGtyMkZSd1IxeEZsZTIyMmdQcGw4Nl9ZWFk3WDFCeTl5V3c?oc=5",
+      "source": "The Japan News",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Wed, 23 Dec 2026 07:27:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
       ]
     },
     {
@@ -22,6 +426,7 @@
       "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-month deployment, announced the PLA’s official social media account China Military Bugle that day. “China’s Liaoning aircraft carrier group returned to",
       "link": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
       "source": "USNI News",
+      "feed": "USNI News",
       "published": "Mon, 21 Dec 2026 18:47:47 +0000",
       "score": 4.0,
       "matched": [
@@ -35,6 +440,7 @@
       "summary": "Kadin Indonesia minta pemerintah benahi data pangan nasional pasca putusan MK soal ketentuan baru impor pangan. Begini penjelasannya.",
       "link": "https://www.cnbcindonesia.com/news/20261226130908-4-797311/ada-putusan-baru-mk-soal-impor-pangan-ini-respons-bos-pengusaha",
       "source": "CNBC Indonesia",
+      "feed": "CNBC Indonesia",
       "published": "Sat, 26 Dec 2026 19:15:08 +0700",
       "score": 4.0,
       "matched": [
@@ -46,6 +452,7 @@
       "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit. The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4),",
       "link": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
       "source": "USNI News",
+      "feed": "USNI News",
       "published": "Fri, 25 Dec 2026 14:44:39 +0000",
       "score": 2.5,
       "matched": [
@@ -53,16 +460,117 @@
       ]
     },
     {
+      "title": "China, Singapore Launch Joint Maritime Exercise - Cambodianess",
+      "summary": "China, Singapore Launch Joint Maritime Exercise Cambodianess",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnY0RHhxQ3dKSV9fYkpORjdHbTlodTkwamg3TWd0RW9RbTlZOXcta3FBWVBadGZxUXIyc1I0ZUNCelVtdkM4TS0yUU9QODY3TTJ0amdIOUFzZFU0ZDNIY0QyZl83UWJra2hIRm5YR0tWSWZ0b3pWSVZDeG5nODlYeVdmUXp3bDV4WGxvaTZLbnI4SHc?oc=5",
+      "source": "Cambodianess",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "score": 2.0,
+      "matched": [
+        "W:maritime",
+        "W:exercise"
+      ]
+    },
+    {
+      "title": "Malaysia Trains Maritime Officers in Australia to Expand Drone Surveillance at Sea - Defence Security Asia",
+      "summary": "Malaysia Trains Maritime Officers in Australia to Expand Drone Surveillance at Sea Defence Security Asia",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWtTRTNmWHVlN21UeVpZdHFQNDVrdGdZbVRiaDh4UVZJajVtS0p0b1hGZjA3enJFUDlDb1ZSb1hHODVxSUVUelVLZ0kxV3lRdjF3MVVSM3V2SjdOX0JYSzFIWnU1MFZSZFhnSWo4Z0xSZzE0Z05pWHI0cEZDcm1kdFVWY283OVFDMmJYZlkzUGoxdHlJa3c?oc=5",
+      "source": "Defence Security Asia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sat, 19 Dec 2026 10:30:57 GMT",
+      "score": 2.0,
+      "matched": [
+        "W:maritime",
+        "W:security",
+        "W:surveillance",
+        "W:drone"
+      ]
+    },
+    {
       "title": "Philippines, U.S. build maritime interoperability in Exercise Sama Sama",
       "summary": "Multinational forces enhanced maritime interoperability and readiness during Exercise Sama Sama 2026 in the Philippines. How can your nation work with the U.S. and its Allies and Partners to ensure security in the Indo-Pacific?",
       "link": "https://ipdefenseforum.com/2026/12/philippines-us-build-maritime-interoperability-in-exercise-sama-sama/?utm_source=rss&utm_medium=rss&utm_campaign=philippines-us-build-maritime-interoperability-in-exercise-sama-sama",
       "source": "Indo-Pacific Defense FORUM",
+      "feed": "Indo-Pacific Defense FORUM",
       "published": "Fri, 25 Dec 2026 14:00:56 +0000",
       "score": 2.0,
       "matched": [
         "W:maritime",
         "W:exercise",
         "w:security"
+      ]
+    },
+    {
+      "title": "Malaysia close to securing full refund for cancelled Norwegian missile deal, says Khaled Nordin - Malay Mail",
+      "summary": "Malaysia close to securing full refund for cancelled Norwegian missile deal, says Khaled Nordin Malay Mail",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS3pvU3ZIb29YZ0diSXdVRHpFRk9nWmZEelk2blVCMzAzTDNrcE1xbS1NYmc5UXVhVUlOZW9sM1d6enoyYlNyaXRFdkVkYlAxS1F6Vi1oYzA4d2RzWlhnczJ1aUpSWmMtcWFobEFDQXNjVFB3dUlIVHBwaVpTUmRoYnhPbGlPUXZMRmRfNmgtT2o0dHJtR3Bvb2JvOUFqcHFtamw3Rk9ibk82dHlmeDFIU2UtSFBFVEV0WGF0Z2RNR3prUkhYcHEwaUtiU05ETHA0MUdjbDJDZWRqd3FUTmszOWQyMEVQOTDSAewBQVVfeXFMTzJoX3JMeFRFcUVBNUlUWjltcklBU3ZnTmI5ZjhTRnVmVHB3ckN0QmJLWllKRGNqTDZOYXRJRXNtMk05X19qUm9wUGIxelVFY3JZU1N2WVozY0pvNUR4VXRPOXN0QWp6bWw4NlRoS1Y0cW1HWmVPeTlFOUZvZmw5R1NRYnZ6WVNqb2NFNmRtdDIwSWxqYXpBcXNLUmNSMFVIOENZc2xIQVJBMXFTUTd6UUYyOVlrLWZ1MWg4a3Q3bHBKZXJNT0lCTS1ZYkI3MGtRRDdIVldmeEhZdnJEWVFXQ3dzdzhKdGdhSlZTMUc?oc=5",
+      "source": "Malay Mail",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Wed, 23 Dec 2026 11:00:29 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:missile"
+      ]
+    },
+    {
+      "title": "Malaysia to recover full amount paid for cancelled NSM missile deal, says Khaled - The Sun Malaysia",
+      "summary": "Malaysia to recover full amount paid for cancelled NSM missile deal, says Khaled The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGpFMXNFamZGdy1DZGppMFlqRDM4TUczUEJwcDk5aGI3NElRRC1kaElLejJjOFpyOXpCZGZ5ZDRORkV2SWJaYjlVMF9maUtKRGlocUFRVUdCcE9HaktsMXJVMjI0NEJMbkU1T3RoV0wxMDRqTV9mTVdTNGlBNXAzQ2pRYUlvMXBCREFrQTlqYndabklLVzMtcU1YUGFGS1BWamU4THlvX1g2V3hDNjFuaUxoSEF0QzY0?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sun, 27 Dec 2026 07:59:54 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:missile"
+      ]
+    },
+    {
+      "title": "‘Sarawak’s defence is Malaysia’s defence’: Bersatu man urges Putrajaya to fast-track Bintulu naval HQ, air force base - DayakDaily",
+      "summary": "‘Sarawak’s defence is Malaysia’s defence’: Bersatu man urges Putrajaya to fast-track Bintulu naval HQ, air force base DayakDaily",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVGxJSXpTTGlkeXJ2REdiaTdFckx4aXBZUnRFX2hlSGJDdXFZanFad2JfaFlsenk5SjhQdWoyajhsM0ZfUWZ0bDlaN2Q4YUd5WURIaUFUM2FybmROalFtZmtEYXVSenpOdDRGdHRQSkVuQ1ZQdmFyNUxlZ2R4dnVOVnZFT0NTbGZxa0huYjBOVWw1TVNkeU9ycE9oNVFXazByM2tvVTRJYS1hMnFwend2dkh5dmhHMzVVRDY1R0Q2X19lblYtRlNuZkVhZkxWSnVZ?oc=5",
+      "source": "DayakDaily",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sun, 27 Dec 2026 07:57:54 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:base"
+      ]
+    },
+    {
+      "title": "Türkiye’s S-400 Exit Could Unlock F-35 Deal and Reshape Indonesia’s Air Defences - Defence Security Asia",
+      "summary": "Türkiye’s S-400 Exit Could Unlock F-35 Deal and Reshape Indonesia’s Air Defences Defence Security Asia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0gwckUxeVhsUUFvNXBVYjNncUtObE9jTXBPLWljTmVWSHBNYi1LNkpURTFvenhtYUMyZXkxU3oxeWQ0NkNCTFJLU0o4ZDlxUVFELU5tQlJmUHkxcEd3UTZYRjN5eVhSVWRranJVeXVydFhyU0lGbVp0WUVrWUcycE5FXzQ?oc=5",
+      "source": "Defence Security Asia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Fri, 25 Dec 2026 09:45:56 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:security"
+      ]
+    },
+    {
+      "title": "Malaysia Rejects Philippines’ Sabah Claim as US Military Access Expands Just 50km Away - Defence Security Asia",
+      "summary": "Malaysia Rejects Philippines’ Sabah Claim as US Military Access Expands Just 50km Away Defence Security Asia",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUVScTlqZUEzSGtQWk5ZbWkzQklPUUhnbnJtMjVpd1VEdGRJbXdzQkFhYklUdGpWa3dIU3REMWNIM2hOMHBkYXZnamQzdGhUVVVoLU1SS1hNc3BHYmNKcS0zamR0UGdXd0ptWjNkM1ROYmg1c29vZGVqREVMNjBkMzVDQ0pYM0NkSFllT0tGc2MwQQ?oc=5",
+      "source": "Defence Security Asia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Fri, 25 Dec 2026 13:51:41 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:security"
+      ]
+    },
+    {
+      "title": "Philippines Targets 2027 for Eight Upgraded FA-50PH Jets - Defence Security Asia",
+      "summary": "Philippines Targets 2027 for Eight Upgraded FA-50PH Jets Defence Security Asia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWRZeWY3RmNNVDAtenRKYmFUeDh0NVFSeFhtc1ZBZmRhT0licEZmQVV3ZTYyUzJWQ1owX21VdzFiS0ZpQk9LVnN4bUpMTXJqVG01MHZvLUFXdmZWalhvOS1kV3d2Wks4Q043TVhLdE10TVVDWHRDSnhYbEFncC1Ba2pLaVpqQ3hJb0E?oc=5",
+      "source": "Defence Security Asia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sat, 26 Dec 2026 14:39:24 GMT",
+      "score": 1.0,
+      "matched": [
+        "W:security"
       ]
     }
   ]
