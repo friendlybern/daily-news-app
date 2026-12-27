@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resilient regional defense news fetcher for GitHub Actions -> news.json."""
+"""Zero-dependency regional defense news fetcher for GitHub Actions -> news.json."""
 
 from __future__ import annotations
 
@@ -9,10 +9,9 @@ import json
 import logging
 import re
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
-
-import feedparser
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
@@ -24,14 +23,13 @@ HEADERS = {
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
-# Verified / resilient sources (remove feeds that persistently 403/404/HTML-block GitHub runners)
 SOURCES: list[dict[str, Any]] = [
-    # Official & regional wires (verified RSS paths)
+    # Official & regional wires
     {"name": "ANTARA News (Latest)", "url": "https://en.antaranews.com/rss/latest-news.xml", "type": "news"},
     {"name": "ANTARA News (World)", "url": "https://en.antaranews.com/rss/world.xml", "type": "news"},
     {"name": "ANTARA ID (ASEAN)", "url": "https://www.antaranews.com/rss/dunia-asean.xml", "type": "news"},
     {"name": "BERNAMA (EN)", "url": "https://www.bernama.com/en/rssfeed.php", "type": "news"},
-    # Trusted defense feeds (keep two-gate SEA filter active)
+    # Trusted defense feeds (two-gate SEA filter stays active)
     {"name": "Indo-Pacific Defense FORUM", "url": "https://ipdefenseforum.com/feed/", "type": "trusted_defense"},
     {"name": "Naval News", "url": "https://www.navalnews.com/feed/", "type": "trusted_defense"},
     {"name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "type": "trusted_defense"},
@@ -77,7 +75,6 @@ NOISE_PENALTY_TERMS = [
     "traffic jam", "scam ring",
 ]
 
-# Short acronyms that should only count if a regional/defense anchor is also present
 AMBIGUOUS_ACRONYMS = {"ada", "rac", "pac", "lcs", "ssg", "rar", "mlrs", "mrls"}
 
 
@@ -87,7 +84,77 @@ def clean_text(raw: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
-def fetch_entries(source: dict[str, Any], timeout: int = 15) -> list[dict[str, Any]]:
+def sanitize_xml(raw: bytes) -> str:
+    text = raw.decode("utf-8", errors="replace")
+    # Strip control characters that break XML parsers
+    text = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", text)
+    # Escape bare '&' that are not valid XML entities
+    text = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", text)
+    return text
+
+
+def parse_entries(xml_text: str) -> list[dict[str, str]]:
+    root = ET.fromstring(xml_text)
+    entries: list[dict[str, str]] = []
+
+    # RSS 2.0 / RDF items
+    for item in root.findall(".//item"):
+        link_el = item.find("link")
+        link = (link_el.text or "" if link_el is not None else "").strip()
+        if not link and link_el is not None:
+            link = (link_el.attrib.get("href") or "").strip()
+
+        pub = (
+            item.findtext("pubDate")
+            or item.findtext("{http://purl.org/dc/elements/1.1/}date")
+            or ""
+        ).strip()
+
+        entries.append({
+            "title": (item.findtext("title") or "").strip(),
+            "summary": (
+                item.findtext("description")
+                or item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded")
+                or ""
+            ).strip(),
+            "link": link,
+            "published": pub,
+        })
+
+    # Atom entries
+    atom_ns = "http://www.w3.org/2005/Atom"
+    for entry in root.findall(f".//{{{atom_ns}}}entry"):
+        link = ""
+        for link_el in entry.findall(f"{{{atom_ns}}}link"):
+            rel = (link_el.attrib.get("rel") or "alternate").lower()
+            href = (link_el.attrib.get("href") or "").strip()
+            if href and rel in ("alternate", ""):
+                link = href
+                break
+            if href and not link:
+                link = href
+
+        pub = (
+            entry.findtext(f"{{{atom_ns}}}updated")
+            or entry.findtext(f"{{{atom_ns}}}published")
+            or ""
+        ).strip()
+
+        entries.append({
+            "title": (entry.findtext(f"{{{atom_ns}}}title") or "").strip(),
+            "summary": (
+                entry.findtext(f"{{{atom_ns}}}summary")
+                or entry.findtext(f"{{{atom_ns}}}content")
+                or ""
+            ).strip(),
+            "link": link,
+            "published": pub,
+        })
+
+    return entries
+
+
+def fetch_entries(source: dict[str, Any], timeout: int = 15) -> list[dict[str, str]]:
     name = source["name"]
     url = source["url"]
     req = urllib.request.Request(url, headers=HEADERS)
@@ -104,22 +171,18 @@ def fetch_entries(source: dict[str, Any], timeout: int = 15) -> list[dict[str, A
     looks_like_html = (
         head.startswith(b"<!doctype html")
         or head.startswith(b"<html")
-        or ("text/html" in ctype and b"<rss" not in head and b"<feed" not in head)
+        or ("text/html" in ctype and b"<rss" not in head and b"<feed" not in head and b"<rdf" not in head)
     )
     if looks_like_html:
         logging.warning("Skipped HTML/challenge response: %s", name)
         return []
 
-    # Repair bare '&' entities commonly found in regional XML feeds
-    sanitized = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", raw.decode("utf-8", errors="replace"))
-    parsed = feedparser.parse(sanitized)
-
-    if not parsed.entries:
-        if parsed.bozo:
-            logging.warning("Unusable feed: %s (%s)", name, parsed.bozo_exception)
+    sanitized = sanitize_xml(raw)
+    try:
+        return parse_entries(sanitized)
+    except ET.ParseError as exc:
+        logging.warning("Feed XML parse error: %s (%s)", name, exc)
         return []
-
-    return list(parsed.entries)
 
 
 def score_article(title: str, summary: str, source_type: str) -> tuple[float, int, list[str]]:
@@ -180,14 +243,14 @@ def main() -> None:
 
         try:
             entries = fetch_entries(source)
-        except Exception as exc:  # Never let one source crash the workflow
+        except Exception as exc:
             logging.warning("Unexpected error on %s: %s", name, exc)
             continue
 
         kept = 0
         for entry in entries:
             title = clean_text(entry.get("title", ""))
-            summary = clean_text(entry.get("summary", entry.get("description", "")))
+            summary = clean_text(entry.get("summary", ""))
             link = (entry.get("link") or "").strip()
             if not title or not link or link in seen_links:
                 continue
@@ -196,7 +259,11 @@ def main() -> None:
             has_sea = any(re.search(rf"\b{re.escape(g)}\b", combined) for g in SEA_GEO_TERMS)
             score, strong_hits, matched = score_article(title, summary, stype)
 
-            passed = (has_sea and score >= 1.0) if stype == "trusted_defense" else (has_sea and score >= 4.0 and strong_hits >= 1)
+            passed = (
+                (has_sea and score >= 1.0)
+                if stype == "trusted_defense"
+                else (has_sea and score >= 4.0 and strong_hits >= 1)
+            )
             if not passed:
                 continue
 
@@ -207,7 +274,7 @@ def main() -> None:
                 "summary": summary[:320],
                 "link": link,
                 "source": name,
-                "published": entry.get("published") or entry.get("updated") or "",
+                "published": entry.get("published") or "",
                 "score": score,
                 "matched": matched[:8],
             })
