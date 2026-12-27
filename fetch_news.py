@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency regional defense news fetcher for GitHub Actions -> news.json."""
+"""Zero-dependency regional defense news fetcher (Direct RSS + Google News RSS -> news.json)."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote_plus
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
@@ -23,7 +24,40 @@ HEADERS = {
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
+
+def gnews_url(query: str, hl: str = "en-MY", gl: str = "MY", ceid: str = "MY:en") -> str:
+    return (
+        "https://news.google.com/rss/search"
+        f"?q={quote_plus(query)}&hl={hl}&gl={gl}&ceid={ceid}"
+    )
+
+
 SOURCES: list[dict[str, Any]] = [
+    # Google News RSS search feeds (bypasses direct WAF/403 XML blocks for MY/ID/regional outlets)
+    {
+        "name": "GNews: MY/ID Defense Wires",
+        "url": gnews_url(
+            '(site:nst.com.my OR site:bernama.com OR site:antaranews.com OR site:thestar.com.my) '
+            '("RMAF" OR "TUDM" OR "TLDM" OR "ATM" OR "TNI" OR "ANKA-S" OR "MINDEF") when:14d'
+        ),
+        "type": "news",
+    },
+    {
+        "name": "GNews: Regional Defense Portals",
+        "url": gnews_url(
+            '(site:defencesecurityasia.com OR site:malaysiandefence.com OR site:thesun.my OR site:malaymail.com) '
+            '("RMAF" OR "ANKA" OR "LCS" OR "FA-50M" OR "MINDEF" OR "PASKAL" OR "GGK") when:14d'
+        ),
+        "type": "trusted_defense",
+    },
+    {
+        "name": "GNews: SEA Maritime & EW",
+        "url": gnews_url(
+            '("South China Sea" OR "Natuna" OR "Labuan" OR "Lumut" OR "Sepanggar") '
+            '("radar" OR "surveillance" OR "UAV" OR "frigate" OR "electronic warfare" OR "submarine") when:14d'
+        ),
+        "type": "trusted_defense",
+    },
     # Official & regional wires
     {"name": "ANTARA News (Latest)", "url": "https://en.antaranews.com/rss/latest-news.xml", "type": "news"},
     {"name": "ANTARA News (World)", "url": "https://en.antaranews.com/rss/world.xml", "type": "news"},
@@ -60,7 +94,7 @@ SOURCES: list[dict[str, Any]] = [
     {"name": "Bangkok Post", "url": "https://www.bangkokpost.com/rss/data/topstories.xml", "type": "news"},
     {"name": "VnExpress International", "url": "https://vnexpress.net/rss/news.rss", "type": "news"},
     {"name": "Rappler", "url": "https://www.rappler.com/feed/", "type": "news"},
-    {"name": "Philippine Daily Inquirer", "url": "https://www.inquirer.net/fullfeed/", "type": "news"}
+    {"name": "Philippine Daily Inquirer", "url": "https://www.inquirer.net/fullfeed/", "type": "news"},
 ]
 
 STRONG_TERMS = [
@@ -73,19 +107,19 @@ STRONG_TERMS = [
     "tldm", "rmn", "tentera laut diraja malaysia", "paskal", "scorpene",
     "maharaja lela", "lcs", "lms", "lumut", "sepanggar", "mmea", "apmm",
     "tudm", "rmaf", "tentera udara diraja malaysia", "paskau", "su-30mkm",
-    "f/a-18d", "fa-50m", "a400m", "anka-s", "atr 72 mpa", "gm400", "tps-77",
+    "f/a-18d", "fa-50m", "a400m", "anka-s", "anka", "atr 72 mpa", "gm400", "tps-77",
     # Regional defense & flashpoints
-    "maf", "rmaf", "rmn", "tni", "tni-al", "tni-au", "tni-ad", "bakamla", "kemhan", "alutsista",
+    "tni", "tni-al", "tni-au", "tni-ad", "bakamla", "kemhan", "alutsista",
     "saf", "rsn", "rsaf", "afp", "rta", "rtn", "south china sea", "natuna",
     "spratly", "malacca strait", "bashi channel", "fpda", "malindo",
     "keris strike", "cobra gold", "balikatan", "super garuda shield",
-    "electronic warfare", "air defence", "air defense", "submarine", "frigate",
+    "electronic warfare", "air defence", "air defense", "submarine", "frigate", "labuan",
 ]
 
 WEAK_TERMS = [
     "radar", "patrol", "maritime", "exercise", "drill", "deployment",
     "procurement", "contract", "base", "command", "security", "coast guard",
-    "surveillance", "drone", "uav", "missile", "vessel", "fleet",
+    "surveillance", "drone", "uav", "missile", "vessel", "fleet", "uas", "male uas",
 ]
 
 SEA_GEO_TERMS = [
@@ -111,6 +145,12 @@ def clean_text(raw: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
+def normalize_title_key(title: str) -> str:
+    # Strip trailing Google News publisher suffix like " - New Straits Times"
+    base = re.sub(r"\s+-\s+[^-]{2,50}$", "", title.lower())
+    return re.sub(r"[^a-z0-9]+", " ", base).strip()
+
+
 def sanitize_xml(raw: bytes) -> str:
     text = raw.decode("utf-8", errors="replace")
     # Strip control characters that break XML parsers
@@ -120,7 +160,7 @@ def sanitize_xml(raw: bytes) -> str:
     return text
 
 
-def parse_entries(xml_text: str) -> list[dict[str, str]]:
+def parse_entries(xml_text: str, fallback_source: str) -> list[dict[str, str]]:
     root = ET.fromstring(xml_text)
     entries: list[dict[str, str]] = []
 
@@ -137,6 +177,9 @@ def parse_entries(xml_text: str) -> list[dict[str, str]]:
             or ""
         ).strip()
 
+        source_el = item.find("source")
+        publisher = (source_el.text or "").strip() if source_el is not None else ""
+
         entries.append({
             "title": (item.findtext("title") or "").strip(),
             "summary": (
@@ -146,6 +189,7 @@ def parse_entries(xml_text: str) -> list[dict[str, str]]:
             ).strip(),
             "link": link,
             "published": pub,
+            "publisher": publisher or fallback_source,
         })
 
     # Atom entries
@@ -176,12 +220,13 @@ def parse_entries(xml_text: str) -> list[dict[str, str]]:
             ).strip(),
             "link": link,
             "published": pub,
+            "publisher": fallback_source,
         })
 
     return entries
 
 
-def fetch_entries(source: dict[str, Any], timeout: int = 15) -> list[dict[str, str]]:
+def fetch_entries(source: dict[str, Any], timeout: int = 20) -> list[dict[str, str]]:
     name = source["name"]
     url = source["url"]
     req = urllib.request.Request(url, headers=HEADERS)
@@ -206,7 +251,7 @@ def fetch_entries(source: dict[str, Any], timeout: int = 15) -> list[dict[str, s
 
     sanitized = sanitize_xml(raw)
     try:
-        return parse_entries(sanitized)
+        return parse_entries(sanitized, fallback_source=name)
     except ET.ParseError as exc:
         logging.warning("Feed XML parse error: %s (%s)", name, exc)
         return []
@@ -262,6 +307,7 @@ def score_article(title: str, summary: str, source_type: str) -> tuple[float, in
 def main() -> None:
     items: list[dict[str, Any]] = []
     seen_links: set[str] = set()
+    seen_titles: set[str] = set()
 
     for source in SOURCES:
         name = source["name"]
@@ -279,7 +325,9 @@ def main() -> None:
             title = clean_text(entry.get("title", ""))
             summary = clean_text(entry.get("summary", ""))
             link = (entry.get("link") or "").strip()
-            if not title or not link or link in seen_links:
+            title_key = normalize_title_key(title)
+
+            if not title or not link or link in seen_links or (title_key and title_key in seen_titles):
                 continue
 
             combined = f"{title} {summary}".lower()
@@ -295,12 +343,15 @@ def main() -> None:
                 continue
 
             seen_links.add(link)
+            if title_key:
+                seen_titles.add(title_key)
             kept += 1
             items.append({
                 "title": title,
                 "summary": summary[:320],
                 "link": link,
-                "source": name,
+                "source": entry.get("publisher") or name,
+                "feed": name,
                 "published": entry.get("published") or "",
                 "score": score,
                 "matched": matched[:8],
