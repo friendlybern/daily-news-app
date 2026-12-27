@@ -17,43 +17,6 @@ from pathlib import Path
 # =====================================
 
 SOURCES = [
-    # --- Dedicated Defense & Indo-Pacific Feeds ---
-    {
-        "name": "The Diplomat (Security)",
-        "type": "news",
-        "category": "Indo-Pacific Security",
-        "url": "https://thediplomat.com/category/security/feed/",
-        "trusted_defense": True,
-    },
-    {
-        "name": "Naval News",
-        "type": "news",
-        "category": "Naval & Maritime",
-        "url": "https://www.navalnews.com/feed/",
-        "trusted_defense": True,
-    },
-    {
-        "name": "Defense News",
-        "type": "news",
-        "category": "Defense",
-        "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
-        "trusted_defense": True,
-    },
-    {
-        "name": "USNI News",
-        "type": "news",
-        "category": "Naval & Maritime",
-        "url": "https://news.usni.org/feed",
-        "trusted_defense": True,
-    },
-    {
-        "name": "Breaking Defense",
-        "type": "news",
-        "category": "Defense",
-        "url": "https://breakingdefense.com/feed/",
-        "trusted_defense": True,
-    },
-
     # --- Regional & Singapore ---
     {
         "name": "CNA Asia",
