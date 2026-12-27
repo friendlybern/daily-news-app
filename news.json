@@ -1,52 +1,58 @@
 {
-  "generated_at": "2026-12-27T08:17:23.109922+00:00",
-  "total_articles": 3,
-  "filter": {
-    "min_score": 2,
-    "focus": "Southeast Asia military & defense"
-  },
+  "updated_at": "2026-12-27T08:58:20.558582+00:00",
+  "count": 4,
   "articles": [
     {
-      "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
-      "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s most intensive at-sea sustainment demonstration to date. According to U.S. Army Western Hemisphere Command, the mission marks the service’s first-ever use of a USV for theater-level resupply tasks. “The mission supports ",
-      "link": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the w",
+      "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
       "source": "USNI News",
-      "source_type": "news",
-      "category": "Naval & Maritime",
-      "military_score": 2,
-      "matched_terms": [
-        "vessel",
-        "maritime"
-      ],
-      "published": "2026-12-18T19:50:53+00:00"
+      "published": "Tue, 15 Dec 2026 21:25:36 +0000",
+      "score": 6.0,
+      "matched": [
+        "S:south china sea",
+        "w:maritime",
+        "W:exercise",
+        "w:drill",
+        "w:coast guard"
+      ]
     },
     {
-      "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
-      "summary": "Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning. Under the deal, Fincantieri Marinette Marine shipyard in Wisconsin “will build the first ship of the class and set the program’s production baseline,” reads a statement from TOTE. “That work includes finalizing the construction approach, supporting lead-yard procurement activities, establishing the f",
-      "link": "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal",
+      "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+      "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-month deployment, announced the PLA’s official social media account China Military Bugle that day. “China’s Liaoning aircraft carrier group returned to",
+      "link": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
       "source": "USNI News",
-      "source_type": "news",
-      "category": "Naval & Maritime",
-      "military_score": 2,
-      "matched_terms": [
-        "vessel",
-        "procurement"
-      ],
-      "published": "2026-12-18T13:26:08+00:00"
+      "published": "Mon, 21 Dec 2026 18:47:47 +0000",
+      "score": 4.0,
+      "matched": [
+        "s:south china sea",
+        "W:patrol",
+        "w:deployment"
+      ]
     },
     {
-      "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
-      "summary": "Fleet replenishment oiler USNS Henry J. Kaiser (T-AO-187) was presented the Presidential Unit Citation award on Tuesday for supporting the Abraham Lincoln Carrier Strike Group’s historic Middle East deployment. The crew of the 41-year-old Military Sealift Command oiler kept the Abraham Carrier Strike Group going with 270 at-sea replenishments during Operation Epic Fury. “As we confront an increasingly complex and contested maritime environment, the enduring lesson of Henry J. Kaiser’s deployment",
-      "link": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
+      "title": "USNI News Western Pacific Pulse: Dec. 25, 2026",
+      "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit. The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4),",
+      "link": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
       "source": "USNI News",
-      "source_type": "news",
-      "category": "Naval & Maritime",
-      "military_score": 2,
-      "matched_terms": [
-        "fleet",
-        "maritime"
-      ],
-      "published": "2026-12-16T16:31:42+00:00"
+      "published": "Fri, 25 Dec 2026 14:44:39 +0000",
+      "score": 2.5,
+      "matched": [
+        "s:malacca strait"
+      ]
+    },
+    {
+      "title": "Philippines, U.S. build maritime interoperability in Exercise Sama Sama",
+      "summary": "Multinational forces enhanced maritime interoperability and readiness during Exercise Sama Sama 2026 in the Philippines. How can your nation work with the U.S. and its Allies and Partners to ensure security in the Indo-Pacific?",
+      "link": "https://ipdefenseforum.com/2026/12/philippines-us-build-maritime-interoperability-in-exercise-sama-sama/?utm_source=rss&utm_medium=rss&utm_campaign=philippines-us-build-maritime-interoperability-in-exercise-sama-sama",
+      "source": "Indo-Pacific Defense FORUM",
+      "published": "Fri, 25 Dec 2026 14:00:56 +0000",
+      "score": 2.0,
+      "matched": [
+        "W:maritime",
+        "W:exercise",
+        "w:security"
+      ]
     }
   ]
 }
