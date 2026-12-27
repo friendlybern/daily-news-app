@@ -133,7 +133,7 @@ SEA_GEO_TERMS = [
 NOISE_PENALTY_TERMS = [
     "super league", "sea games", "concert", "bts", "tourism", "palm oil",
     "halal", "haze", "remission", "box office", "crypto", "stock market",
-    "traffic jam", "scam ring",
+    "traffic jam", "scam ring", "drug", "scandal", "guilty", "smuggling", "arrests", "smuggling", "manhunt"
 ]
 
 AMBIGUOUS_ACRONYMS = {"ada", "rac", "pac", "lcs", "ssg", "rar", "mlrs", "mrls"}
