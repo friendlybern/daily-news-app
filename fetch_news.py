@@ -210,17 +210,66 @@ logging.basicConfig(
 # =====================================
 
 STRONG_MILITARY_TERMS = [
-    "military", "armed forces", "defense", "defence", "ministry of defence",
-    "pentagon", "indo-pacific", "asean defence", "admm", "shangri-la",
-    "navy", "naval", "air force", "army", "marines", "coast guard",
-    "submarine", "frigate", "destroyer", "corvette", "aircraft carrier",
-    "fighter jet", "f-35", "f-16", "rafale", "su-30", "drone", "uav", "ucav",
-    "missile", "artillery", "radar", "air defense", "air defence",
-    "joint exercise", "military exercise", "cobra gold", "baliksatan",
-    "keris strike", "super garuda shield", "patrol", "freedom of navigation",
-    "south china sea", "natuna", "spratly", "paracel", "malacca strait",
-    "ceasefire", "insurgency", "militia", "coup", "junta", "tatmadaw",
-    "mindef", "tni", "maf", "afp", "rta", "rmn", "rsn", "aukus", "bernama", "antara", "tentera", "angkatan tentera", "tni", "maf", "pertahanan", "kapal perang"
+   # --- Top-Level Commands & Joint Forces ---
+    "maf", "atm", "angkatan tentera malaysia", "markas angkatan tentera",
+    "mk ab", "markas angkatan bersama", "joint forces command",
+    "mindef malaysia", "kementerian pertahanan",
+
+    # --- Army (TDM / Tentera Darat Malaysia) ---
+    "tdm", "tentera darat malaysia", "malaysian army",
+    "1st division", "2nd division", "3rd division", "4th division", "5th division",
+    "10th parachute brigade", "10 briged para", "briged para", "pac", "rapid deployment force",
+    "ggk", "grup gerak khas", "special service group", "ssg", "komando",
+    "ramd", "rejimn askar melayu diraja", "rejimen askar melayu diraja",
+    "rmr", "royal malay regiment",
+    "rr", "rejimen renjer diraja", "royal ranger regiment", "rrr", "rar",
+    "kad", "kor armor diraja", "royal armoured corps", "rac",
+    "rad", "rejimen artileri diraja", "royal artillery regiment", "ada",
+    "rsr", "rejimen semboyan diraja", "royal signals regiment",
+    "rajd", "rejimen askar jurutera diraja", "royal engineers regiment",
+    "kor polis tentera diraja", "kptd", "kor kesihatan diraja", "kor ordnans diraja",
+    "kor perkhidmatan diraja", "putd", "pasukan udara tentera darat",
+    "army aviation", "border regiment", "rejimen sempadan",
+    "rejimen askar wataniah", "wataniah",
+
+    # --- Army Hardware & Weapons Systems ---
+    "pt-91m", "pendekar", "av8", "gempita", "adnan", "acv-300", "sibmas", "condor",
+    "astros ii", "astros", "mlrs", "mrls", "multiple launch rocket",
+    "g5 howitzer", "105mm lg1", "lg1", "nexter", "denel",
+    "starstreak", "igla", "anza", "jernas", "rapier",
+    "agusta a109", "a109 luh", "md530g", "black hawk",
+
+    # --- Navy (TLDM / RMN) ---
+    "tldm", "rmn", "tentera laut diraja malaysia", "royal malaysian navy",
+    "paskal", "pasukan khas laut", "naval special forces",
+    "mawill", "mawilla", "markas wilayah laut",
+    "lumut naval base", "sepanggar naval base", "kota kinabalu naval base",
+    "eastern fleet", "western fleet", "armada timur", "armada barat",
+    "scorpene", "perdana menteri-class", "kd tunku abdul rahman", "kd tun razak",
+    "maharaja lela", "lcs", "littoral combat ship", "lms", "littoral mission ship",
+    "kedah-class", "lekiu-class", "kasturi-class", "laksamana-class",
+    "mmea", "apmm", "maritime enforcement agency", "pengawal pantai",
+
+    # --- Air Force (TUDM / RMAF) ---
+    "tudm", "rmaf", "tentera udara diraja malaysia", "royal malaysian air force",
+    "paskau", "pasukan khas udara", "air force special forces",
+    "su-30mkm", "flanker", "f/a-18d", "hornet", "fa-50", "fa-50m",
+    "hawk 208", "hawk 108", "a400m", "c-130h", "cn-235", "ec725", "h225m",
+    "atr 72", "mpa", "maritime patrol aircraft", "anka", "uav",
+    "gong kedak", "butterworth", "subang air base", "kuantan air base", "labuan air base",
+
+    # --- Key Exercises & Bilateral Ops ---
+    "eks keris strike", "keris strike", "eks malindo", "malindo",
+    "bersama lima", "bersama shield", "fpda", "five power defence",
+    "eks pahlawan", "eks satria perkasa", "eks parang terbang",
+    "ops daulat", "esscom", "esszone", "lima langkawi",
+]
+
+MAF_RADAR_SURVEILLANCE_TERMS = [
+    "gm400", "gm400a", "ground master 400", "tps-77", "an/tps-77",
+    "anka-s", "tai anka", "scaneagle", "atr 72 mpa", "cn235 msa",
+    "maritime domain awareness", "bintulu radar", "bukit jugra",
+    "iads", "integrated area defence", "five power defence", "fpda",
 ]
 
 WEAK_MILITARY_TERMS = [
