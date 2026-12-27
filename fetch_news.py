@@ -34,6 +34,33 @@ SOURCES: list[dict[str, Any]] = [
     {"name": "Naval News", "url": "https://www.navalnews.com/feed/", "type": "trusted_defense"},
     {"name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "type": "trusted_defense"},
     {"name": "USNI News", "url": "https://news.usni.org/feed", "type": "trusted_defense"},
+    {"name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "type": "trusted_defense"},
+
+    # Outlets to verify in-browser before enabling (often 404/403 or HTML-challenged on GitHub runners)
+    {"name": "The Straits Times", "url": "https://www.straitstimes.com/RSS-Feeds", "type": "news"},
+    {"name": "Channel NewsAsia", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", "type": "news"},
+    {"name": "The Star", "url": "https://www.thestar.com.my/RSS", "type": "news"},
+    {"name": "New Straits Times", "url": "https://www.nst.com.my/rss", "type": "news"},
+    {"name": "Berita Harian", "url": "https://www.bharian.com.my/rss", "type": "news"},
+    {"name": "Harian Metro", "url": "https://www.hmetro.com.my/rss", "type": "news"},
+    {"name": "Sinar Harian", "url": "https://www.sinarharian.com.my/rss", "type": "news"},
+    {"name": "Kosmo!", "url": "https://www.kosmo.com.my/feed/", "type": "news"},
+    {"name": "Malay Mail", "url": "https://www.malaymail.com/feed/rss", "type": "news"},
+    {"name": "Malaysiakini", "url": "https://www.malaysiakini.com/rss/en/news.xml", "type": "news"},
+    {"name": "Free Malaysia Today", "url": "https://www.freemalaysiatoday.com/category/nation/feed/", "type": "news"},
+    {"name": "The Sun", "url": "https://thesun.my/rss", "type": "news"},
+    {"name": "The Edge Malaysia", "url": "https://theedgemalaysia.com/rss.xml", "type": "news"},
+    {"name": "Astro AWANI", "url": "https://www.astroawani.com/rss", "type": "news"},
+    {"name": "The Borneo Post", "url": "https://www.theborneopost.com/feed/", "type": "news"},
+    {"name": "The Jakarta Post", "url": "https://www.thejakartapost.com/rss", "type": "news"},
+    {"name": "Kompas (Nasional)", "url": "https://rss.kompas.com/api/feed/nasional", "type": "news"},
+    {"name": "Kompas (Internasional)", "url": "https://rss.kompas.com/api/feed/internasional", "type": "news"},
+    {"name": "SINDOnews", "url": "https://rss.sindonews.com/feed/", "type": "news"},
+    {"name": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/rss", "type": "news"},
+    {"name": "Bangkok Post", "url": "https://www.bangkokpost.com/rss/data/topstories.xml", "type": "news"},
+    {"name": "VnExpress International", "url": "https://vnexpress.net/rss/news.rss", "type": "news"},
+    {"name": "Rappler", "url": "https://www.rappler.com/feed/", "type": "news"},
+    {"name": "Philippine Daily Inquirer", "url": "https://www.inquirer.net/fullfeed/", "type": "news"}
 ]
 
 STRONG_TERMS = [
@@ -48,7 +75,7 @@ STRONG_TERMS = [
     "tudm", "rmaf", "tentera udara diraja malaysia", "paskau", "su-30mkm",
     "f/a-18d", "fa-50m", "a400m", "anka-s", "atr 72 mpa", "gm400", "tps-77",
     # Regional defense & flashpoints
-    "tni", "tni-al", "tni-au", "tni-ad", "bakamla", "kemhan", "alutsista",
+    "maf", "rmaf", "rmn", "tni", "tni-al", "tni-au", "tni-ad", "bakamla", "kemhan", "alutsista",
     "saf", "rsn", "rsaf", "afp", "rta", "rtn", "south china sea", "natuna",
     "spratly", "malacca strait", "bashi channel", "fpda", "malindo",
     "keris strike", "cobra gold", "balikatan", "super garuda shield",
