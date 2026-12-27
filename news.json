@@ -1,11 +1,40 @@
 {
-  "generated_at": "2026-12-26T07:20:36.781166+00:00",
+  "generated_at": "2026-12-27T02:20:21.820447+00:00",
   "total_articles": 10,
   "filter": {
     "min_score": 2,
     "focus": "Southeast Asia military & defense"
   },
   "articles": [
+    {
+      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+      "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+      "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "source": "Defense News",
+      "source_type": "news",
+      "category": "Defense",
+      "military_score": 7,
+      "matched_terms": [
+        "military",
+        "navy",
+        "base"
+      ],
+      "published": "2026-12-26T18:58:15+00:00"
+    },
+    {
+      "title": "Indonesia denies planning to buy S-400 air defence from Türkiye",
+      "summary": "",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
+      "source": "CNA Asia",
+      "source_type": "news",
+      "category": "Southeast Asia",
+      "military_score": 6,
+      "matched_terms": [
+        "defence",
+        "air defence"
+      ],
+      "published": "2026-12-26T08:06:59+00:00"
+    },
     {
       "title": "USNI News 2026 Dateline Tracker",
       "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026. At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was weighing moving ships through the Strait of Hormuz and Caudle’s ideas for new ship formations. In one of Caudle’s first interviews as CNO, he told USNI News he is crafting a plan for formations beyond",
@@ -118,33 +147,6 @@
         "drone"
       ],
       "published": "2026-12-23T17:43:52+00:00"
-    },
-    {
-      "title": "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
-      "summary": "Japan’s Cabinet approved revisions to its national security and defense strategies and the introduction of a defense industrial base strategy on Friday. Three security documents introduced in 2022 – the National Security Strategy, the National Defense Strategy and the Defense Buildup Program – were scheduled for revision in 2027 but Japanese Prime Minister Sanae Takaichi in October of 2025 announced that she intended for her government to complete the revision by the end of 2026. In a Friday pre",
-      "link": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
-      "source": "USNI News",
-      "source_type": "news",
-      "category": "Naval & Maritime",
-      "military_score": 3,
-      "matched_terms": [
-        "defense",
-        "base"
-      ],
-      "published": "2026-12-23T17:36:02+00:00"
-    },
-    {
-      "title": "Analysis: 2027, the year of unfinished wars?",
-      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
-      "link": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-      "source": "Defense News",
-      "source_type": "news",
-      "category": "Defense",
-      "military_score": 2,
-      "matched_terms": [
-        "military"
-      ],
-      "published": "2026-12-23T16:47:15+00:00"
     }
   ]
 }
