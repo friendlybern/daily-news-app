@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T01:22:05.544523+00:00",
-  "count": 37,
+  "updated_at": "2026-12-28T02:06:46.120950+00:00",
+  "count": 38,
   "articles": [
     {
       "title": "Russian Pacific Fleet conducts new anti-submarine warfare drills in the South China Sea - Zona Militar",
@@ -390,6 +390,19 @@
       "source": "The Sun Malaysia",
       "feed": "GNews: Regional Defense Portals",
       "published": "Mon, 21 Dec 2026 04:25:17 GMT",
+      "score": 1.0,
+      "matched": [
+        "S:rmaf",
+        "-N:drug"
+      ]
+    },
+    {
+      "title": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police - The Sun Malaysia",
+      "summary": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmVlZThVZWlmSVdBcW8xUEhpM0JCLXRvZ21sM0ZFbm1NRjRScFpYT25lY3oyZlpxTDlLZGhrN1o4YUp2UUVrOG8xelJ3b3pVb2RTbzBIZktvT0puQjkxWmxrMXJwcjQ2RndFZm1QM2JJV3ZKbmJfeENwTkZLOUlrbmFkM1haZ2h2OVhkVzhyTVZTdXZfRHhLXzNHUl8tWndZd3YxcThTazJhb3dtdk5QajlaSVdsZnE3MmhB?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Mon, 28 Dec 2026 01:07:55 GMT",
       "score": 1.0,
       "matched": [
         "S:rmaf",
