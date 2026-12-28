@@ -1,14 +1,28 @@
 {
-  "updated_at": "2026-12-28T08:09:59.819989+00:00",
-  "count": 32,
+  "updated_at": "2026-12-28T11:02:05.935637+00:00",
+  "count": 34,
   "articles": [
+    {
+      "title": "Russia's Pacific Fleet Holds Anti-Submarine Drills in South China Sea - www.nampa.org",
+      "summary": "Russia's Pacific Fleet Holds Anti-Submarine Drills in South China Sea www.nampa.org",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52bDF0SnBkaDQ3YnBrNEc2NkZkYTdlWnVmSVlOZTVOOWpjWUVPNWsydXY1ekpySzR2X0V6QVVERFdEQWVWYkx5Wl9iTQ?oc=5",
+      "source": "www.nampa.org",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Wed, 23 Dec 2026 08:17:55 GMT",
+      "score": 9.0,
+      "matched": [
+        "S:south china sea",
+        "S:submarine",
+        "W:fleet"
+      ]
+    },
     {
       "title": "Japanese submarine conducts first drills in South China Sea - Yeni Safak English",
       "summary": "Japanese submarine conducts first drills in South China Sea Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDRkUXJ4R0ZaUDZFVlFsY0Q2WU9hanhPblRXaXcyN2pHamxXMmJvOTdreFRxUE5lS1ctVFlsVDI5M3VMRGFyRkt1VGx1blZKU1FwX3hEemk3aVRYNkY5d1prN3I5XzVnU0h2VVJYbVFzVDA1eE9NcFJDQ3NtUDhUdzRJU2VjSDV5SGFHcFd4OFNONDdVVTRrdkFfZHo4UWs?oc=5",
       "source": "Yeni Safak English",
       "feed": "GNews: SEA Maritime & EW",
-      "published": "Sun, 20 Dec 2026 16:37:21 GMT",
+      "published": "Thu, 24 Dec 2026 07:37:41 GMT",
       "score": 8.0,
       "matched": [
         "S:south china sea",
@@ -82,18 +96,6 @@
       ]
     },
     {
-      "title": "PASKAU commando stable after fast-rope mishap at Penang military carnival - Malay Mail",
-      "summary": "PASKAU commando stable after fast-rope mishap at Penang military carnival Malay Mail",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY19GemxvNTE4RlB0Wk1FZzlpeTBJN0pldUZWSzhic3Z2OUhDTUF3M0Q4cWVialJaOWgzRENvWVlLU2VqQWw4bEp5RWdqbzdRMnhJVzJxazFsZGlnQ0JNZEVsemlGUGxiUElnOEpXSTdSS3c2dFVmRDktWTlLcXBlQndtSWJZZTBZRUQzVDZ2elo4aEdnaDNNaklXejM1dHVaZFZuTngxMTR0cnBBNXNXWWRFcGIxWEV5LVNBYWpHUzB1aU5aeVdQTGZOSdIB0AFBVV95cUxNdWdNOWNWNDlsNzhiYmRQcXJHUzZnTGNrRzFpLXpMZG5jaWJRSWRLN3dLQ09mTnlOaWd5NGFVNFdHeGlkdmpaMW9rdEg3OTc0bkVJQm9sQ0l2M0xrNmpSbEFvT0c1Q2ZZekNjb09GZ2pONk56Q05ZR21Vc1ZWV04teEN4NXc2ejZudW51NjBhcmVLaHpFZkhRcHphVmNaanNzTVgwYmk5aUdacjBmUG1JQ3c2SU9GYUR3ejZKZEgtc3VhdHNGNjdrZFpQRV9HTVNy?oc=5",
-      "source": "Malay Mail",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
-      "score": 4.0,
-      "matched": [
-        "S:paskau"
-      ]
-    },
-    {
       "title": "Injured PASKAU commando in stable condition after Penang air show mishap - Malay Mail",
       "summary": "Injured PASKAU commando in stable condition after Penang air show mishap Malay Mail",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmhQUDd2Z2NPZ1BiQkNVT1NIeG5PSTdlMDlrUkYwZjhGSTlXRFktWFo1SU5HemxwRUptWFR3V0EyZVZCWElVamJiQzlKME9rNlZvZDdROFk2WEtkX3dHV2w1YVFUT240bHRkMk00aFFNZ1RweVhvd3pXY2hLaThYUEcySUR0RWRWN3FVOUY1ZTJEMmgyUjZqcUJKZThtQmhCbl9uM3RiN1U4dHl5M3hSdzRmNXFnNzhieC1NbldLV0sxNWxRenRXY1F30gHPAUFVX3lxTE8xVWZ1aDY1TmJCVzlNM3lveHB3VHVZanNRcVRFajc5ZjhyVWZqdmwwci11ZEtMWEJDQkg4b3VEVFJEWXhhMzFoa0x1aHVUU18tWGRwTHVfaDVvN3BFVVdDQUMzcGFNR2R0YUxfbFd0WURfZ092RHdkU3kwa0JqMDBlaXp2M1p2ZmtaQ2xpaWtaZkhDbFpoVlY1M2ZDTktkc1hsSFdUaWhpWERQNGtveG1xZHBDYllGeGc2enVuQkVOOUdFZ2hTZFJ3NzV1LXNJMA?oc=5",
@@ -118,18 +120,6 @@
       ]
     },
     {
-      "title": "Malaysia to receive all 18 FA-50M fighter jets by March 2028 - The Sun Malaysia",
-      "summary": "Malaysia to receive all 18 FA-50M fighter jets by March 2028 The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkZXTjhyMC12aUFabER0Q1BOYVR3cHdoTWZ1NnU1Z2s3Z1dJLUhvYkFBRll2dHowc3pjU3ZBVVA0alhydko4bF9QdlEzZWNuTFNWdlg4aHNQTmI0T0pmVTZaeks2eXJmWjgyRUliOS12ZENqNUJ3TTJlcmIwSmEwUXoxVU05WEJqS0NUaw?oc=5",
-      "source": "The Sun Malaysia",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Thu, 17 Dec 2026 01:31:35 GMT",
-      "score": 4.0,
-      "matched": [
-        "S:fa-50m"
-      ]
-    },
-    {
       "title": "LCS will retain combat capabilities without ATMACA missiles upon delivery: Khaled - The Sun Malaysia",
       "summary": "LCS will retain combat capabilities without ATMACA missiles upon delivery: Khaled The Sun Malaysia",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdThLRS1HM09zbnQ3ZGtNWVFUSlNaNnRMZnV6ZVJES0QyMjJ4Tm55OE41X2tZSGM4YXYtSWRpcy1zNF90V0lUQmdTSjg5OUZ1RWhLMDdCNmdLNUJ3S3ktaHVhTEppdEo1emNjNzFXa0k3UGZvNTY2TnQtM1gzUmJFQnI0dzRRQ2dxRmNsNWZRb0x1VnhGeTFIUEhuZzVxcHFSdGw3MzBDUQ?oc=5",
@@ -142,12 +132,36 @@
       ]
     },
     {
+      "title": "PASKAU commando stable after fast-rope mishap at Penang military carnival - Malay Mail",
+      "summary": "PASKAU commando stable after fast-rope mishap at Penang military carnival Malay Mail",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY19GemxvNTE4RlB0Wk1FZzlpeTBJN0pldUZWSzhic3Z2OUhDTUF3M0Q4cWVialJaOWgzRENvWVlLU2VqQWw4bEp5RWdqbzdRMnhJVzJxazFsZGlnQ0JNZEVsemlGUGxiUElnOEpXSTdSS3c2dFVmRDktWTlLcXBlQndtSWJZZTBZRUQzVDZ2elo4aEdnaDNNaklXejM1dHVaZFZuTngxMTR0cnBBNXNXWWRFcGIxWEV5LVNBYWpHUzB1aU5aeVdQTGZOSdIB0AFBVV95cUxNdWdNOWNWNDlsNzhiYmRQcXJHUzZnTGNrRzFpLXpMZG5jaWJRSWRLN3dLQ09mTnlOaWd5NGFVNFdHeGlkdmpaMW9rdEg3OTc0bkVJQm9sQ0l2M0xrNmpSbEFvT0c1Q2ZZekNjb09GZ2pONk56Q05ZR21Vc1ZWV04teEN4NXc2ejZudW51NjBhcmVLaHpFZkhRcHphVmNaanNzTVgwYmk5aUdacjBmUG1JQ3c2SU9GYUR3ejZKZEgtc3VhdHNGNjdrZFpQRV9HTVNy?oc=5",
+      "source": "Malay Mail",
+      "feed": "GNews: Regional Defense Portals",
+      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:paskau"
+      ]
+    },
+    {
       "title": "Indonesia and China chart a new course in the South China Sea - https://thepoint.com.au/",
       "summary": "Indonesia and China chart a new course in the South China Sea https://thepoint.com.au/",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3gySi00ZE9pZGFOTzc4dm9OV0hKYkxBU05JOTJtQV9HdEVyNU9JV3NnWGVzRzFwcDl0UW1PYmdmbG1WTFNlNWxzMXBNNlFYSXBPcGdtem9tNUN6eXpDdFJqeTBUM3E2VDZFX3I5dnBhR3VDQTVDd2lYc0hiaXNKYlZOZDJHbFpnMGVwdVN6MkFONTZkU09kZk9NVktEeDBSaXBR?oc=5",
       "source": "https://thepoint.com.au/",
       "feed": "GNews: SEA Maritime & EW",
       "published": "Wed, 16 Dec 2026 14:01:48 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions - economy.ac",
+      "summary": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions economy.ac",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40TFFPbl9zQ1FlSnpQWEJ1cm9fLS1EX01uSzdNU1FIUktmbzhoeHo1SEhMQVhiaXhfWm9USFhld3hEVmk5eTV2ZXBwTTBPUWl2TzF5LW00bw?oc=5",
+      "source": "economy.ac",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Thu, 24 Dec 2026 08:45:27 GMT",
       "score": 4.0,
       "matched": [
         "S:south china sea"
@@ -166,6 +180,18 @@
       ]
     },
     {
+      "title": "Labuan temple earns Malaysia Book of Records recognition for tallest vel structure - The Sun Malaysia",
+      "summary": "Labuan temple earns Malaysia Book of Records recognition for tallest vel structure The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNzF4aDVQaGdwZ0dSOG5LaUhfTW1rcjRGa0VzVjdSbGY1RWhIdVB1VTRsSDBTcUd0YV9PQzFUODR3bng4bTVVbnRfakpIYXN1MWF0WnpXS1MtZk5ULUZubEduQjJadjl6WmJlRjU4OUdQWmpMOFB4cjVIbTlOTTVubG1wYkJ6TzN4ZW94SnNFRHZ3NXpaZXVCTWRMM1JOVW4yWkIyLWhnSi1MTHoxS2ZkMlhVZVFiUjR3SlBhbkVROUlicGhUOUVmdDcwek95cEk?oc=5",
+      "source": "The Sun Malaysia",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Tue, 15 Dec 2026 20:25:40 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:labuan"
+      ]
+    },
+    {
       "title": "J-20 Air Superiority Fighters Delivered to Key Chinese Air Brigade Guarding the South China Sea - Military Watch Magazine",
       "summary": "J-20 Air Superiority Fighters Delivered to Key Chinese Air Brigade Guarding the South China Sea Military Watch Magazine",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmxGRDIzLVhENE5NNmlGckxXV2hQRXBWLTJ5dUoweTJzODYtT2p1SWRFQjRET0YxN004UVhrNlJIZXh0UE91aXJwWXB2R1VBMEMxd3BvdzBfTWV6eWR0Q1BzdC1sWk82LTRDR1Q1VFpLYVBuZ3RtdFBPZHdWaEVyeldScnVkTFhH?oc=5",
@@ -178,24 +204,24 @@
       ]
     },
     {
-      "title": "I'm flying to Labuan. Track my flight on Flightradar24 - Flightradar24",
-      "summary": "I'm flying to Labuan. Track my flight on Flightradar24 Flightradar24",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4cTUwVXVFRFFkRjlYV1ZWcERvQmdVZFl0UUtYOWVVUW1wZC1Zd1NpRXF2T0g1NDgwSkJzWktKYWNxQjFLWkU1S3VQUkpSdXNNc3RjOVFJUlMzZGx1VmRrZkxqQjh5RHUtYlpGOEJCUF9RUDJncVBPeXhR?oc=5",
-      "source": "Flightradar24",
-      "feed": "GNews: SEA Maritime & EW",
-      "published": "Sat, 19 Dec 2026 00:34:23 GMT",
-      "score": 4.0,
-      "matched": [
-        "S:labuan"
-      ]
-    },
-    {
       "title": "Philippine Defense Secretary Sounds Alarm on Chinese Moves in South China Sea - The Japan News",
       "summary": "Philippine Defense Secretary Sounds Alarm on Chinese Moves in South China Sea The Japan News",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45RXN4dXVkVlhVVWtZVkdMaXJFRVBXaDF3YnAzb0dMVDY0Y1pOM2hmX2FETzRydkZlU0lNalFCQld6TDJoNkdCVDRpcDJRUEpXMnR2cGtyMkZSd1IxeEZsZTIyMmdQcGw4Nl9ZWFk3WDFCeTl5V3c?oc=5",
       "source": "The Japan News",
       "feed": "GNews: SEA Maritime & EW",
       "published": "Wed, 23 Dec 2026 07:27:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "China Attacks Philippine's Ships in West Philippines Sea (South China Sea) - NewsBreak: Local News & Alerts",
+      "summary": "China Attacks Philippine's Ships in West Philippines Sea (South China Sea) NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORy1HaWR0cG93czZjdGk2NUFld2dYNmFYeVdKVktVcjhjNUM3UXdiTGF4ZDVSd0h2TE0xWGZoZTJrT1FXU19TbmZjRjllQ1JXQmVhSV9GdzdoVkYwelpPUDYzR3JWVGlJTlotMWNPSWFHdUx3NGVUWEdIMnZJbkNBMlBKT2VOeXRIaHdzSzlxTUZNREdicGFYQWxPTW5aZHFQak56RHlZdmZXM2gwRWdPbmU0aUEyWTJ0VFhCLVdqMWZqeHh2Ung5ZnREMWdhalU4NVZmQw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sat, 26 Dec 2026 02:33:38 GMT",
       "score": 4.0,
       "matched": [
         "S:south china sea"
@@ -213,6 +239,18 @@
         "s:south china sea",
         "W:patrol",
         "w:deployment"
+      ]
+    },
+    {
+      "title": "Agong perkenan semua menteri kekal, ada rombakan kecil Kabinet",
+      "summary": "JOHOR BAHRU – Yang di-Pertuan Agong, Sultan Ibrahim berkenan supaya semua Menteri dan Timbalan Menteri kembali bertugas dalam Kabinet selain bersetuju terhadap nasihat Perdana Menteri, Datuk Seri Anwar Ibrahim untuk melakukan rombakan kecil. Istana Negara dalam satu kenyataan hari ini memaklumkan, keputusan itu dicapai",
+      "link": "https://www.kosmo.com.my/2026/12/28/agong-perkenan-semua-menteri-kekal-ada-rombakan-kecil-kabinet/?utm_source=rss&utm_medium=rss&utm_campaign=agong-perkenan-semua-menteri-kekal-ada-rombakan-kecil-kabinet",
+      "source": "Kosmo!",
+      "feed": "Kosmo!",
+      "published": "Mon, 28 Dec 2026 05:46:44 +0000",
+      "score": 4.0,
+      "matched": [
+        "S:ada"
       ]
     },
     {
@@ -344,18 +382,6 @@
       "matched": [
         "S:maf",
         "-N:drug"
-      ]
-    },
-    {
-      "title": "Malaysia to recover full amount paid for cancelled NSM missile deal, says Khaled - The Sun Malaysia",
-      "summary": "Malaysia to recover full amount paid for cancelled NSM missile deal, says Khaled The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGpFMXNFamZGdy1DZGppMFlqRDM4TUczUEJwcDk5aGI3NElRRC1kaElLejJjOFpyOXpCZGZ5ZDRORkV2SWJaYjlVMF9maUtKRGlocUFRVUdCcE9HaktsMXJVMjI0NEJMbkU1T3RoV0wxMDRqTV9mTVdTNGlBNXAzQ2pRYUlvMXBCREFrQTlqYndabklLVzMtcU1YUGFGS1BWamU4THlvX1g2V3hDNjFuaUxoSEF0QzY0?oc=5",
-      "source": "The Sun Malaysia",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Sun, 27 Dec 2026 07:59:54 GMT",
-      "score": 1.0,
-      "matched": [
-        "W:missile"
       ]
     },
     {
