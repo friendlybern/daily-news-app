@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T11:36:15.482558+00:00",
-  "count": 36,
+  "updated_at": "2026-12-28T01:22:05.544523+00:00",
+  "count": 37,
   "articles": [
     {
       "title": "Russian Pacific Fleet conducts new anti-submarine warfare drills in the South China Sea - Zona Militar",
@@ -110,6 +110,18 @@
       ]
     },
     {
+      "title": "China rescues four Malaysian sailors from distressed yacht in South China Sea - NST Online",
+      "summary": "China rescues four Malaysian sailors from distressed yacht in South China Sea NST Online",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkZmekxVdS02X01zMWhhd2JjQ2FMQUhRVi1rRXZSX24tOWRLUFNSbmRZUkxkQUQ2d0hzUFcxd2JqUGU4cDhQQUdOSnRLcUZfRURJc0IyY1l1Tm4zUG9uYzZuNEV6eE5UM2V3UDhLcHpRZU1NLWJFSW5wUHY2S2FKWExVSXpWZ0V5ZHRkTHV2NXh0U3B1cFU5WFdlZmh4UElJeGRhM1N3SDllaEdjVi1saXBaTktVRmp6Q2s2RWoxdE5SQdIBwgFBVV95cUxQTkZmekxVdS02X01zMWhhd2JjQ2FMQUhRVi1rRXZSX24tOWRLUFNSbmRZUkxkQUQ2d0hzUFcxd2JqUGU4cDhQQUdOSnRLcUZfRURJc0IyY1l1Tm4zUG9uYzZuNEV6eE5UM2V3UDhLcHpRZU1NLWJFSW5wUHY2S2FKWExVSXpWZ0V5ZHRkTHV2NXh0U3B1cFU5WFdlZmh4UElJeGRhM1N3SDllaEdjVi1saXBaTktVRmp6Q2s2RWoxdE5SQQ?oc=5",
+      "source": "NST Online",
+      "feed": "GNews: MY/ID Defense Wires",
+      "published": "Thu, 24 Dec 2026 15:47:56 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
       "title": "PASKAU commando stable after fast-rope mishap at Penang military carnival - Malay Mail",
       "summary": "PASKAU commando stable after fast-rope mishap at Penang military carnival Malay Mail",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY19GemxvNTE4RlB0Wk1FZzlpeTBJN0pldUZWSzhic3Z2OUhDTUF3M0Q4cWVialJaOWgzRENvWVlLU2VqQWw4bEp5RWdqbzdRMnhJVzJxazFsZGlnQ0JNZEVsemlGUGxiUElnOEpXSTdSS3c2dFVmRDktWTlLcXBlQndtSWJZZTBZRUQzVDZ2elo4aEdnaDNNaklXejM1dHVaZFZuTngxMTR0cnBBNXNXWWRFcGIxWEV5LVNBYWpHUzB1aU5aeVdQTGZOSdIB0AFBVV95cUxNdWdNOWNWNDlsNzhiYmRQcXJHUzZnTGNrRzFpLXpMZG5jaWJRSWRLN3dLQ09mTnlOaWd5NGFVNFdHeGlkdmpaMW9rdEg3OTc0bkVJQm9sQ0l2M0xrNmpSbEFvT0c1Q2ZZekNjb09GZ2pONk56Q05ZR21Vc1ZWV04teEN4NXc2ejZudW51NjBhcmVLaHpFZkhRcHphVmNaanNzTVgwYmk5aUdacjBmUG1JQ3c2SU9GYUR3ejZKZEgtc3VhdHNGNjdrZFpQRV9HTVNy?oc=5",
@@ -182,24 +194,24 @@
       ]
     },
     {
-      "title": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills - ClashReport",
-      "summary": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills ClashReport",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdF9sbWRVbFNWVWUxaWxaWDN2emliNC1CYm5xVjhvWFBwcHFzbVhPT2FmNDZHSmtDaUt3MnlWV0FlTmhWSXJ5UFNTbW9EUEROZWlicW94dWhPYWZFOGJKUV9ZcDV0N3JlM0djTFR6VHRfcXRSYWNjaHFRS3VmdGtpYXNlb2dxSHJuZzg4LWN5WnVXSmpBM3cza1p1TDRCVXRzLUpESndqY2FlenRWRHRQX1YzaXFTbmZHLThDRTdLR1RnWWF0cmhHSQ?oc=5",
-      "source": "ClashReport",
-      "feed": "GNews: SEA Maritime & EW",
-      "published": "Fri, 18 Dec 2026 16:30:00 GMT",
-      "score": 4.0,
-      "matched": [
-        "S:south china sea"
-      ]
-    },
-    {
       "title": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions - economy.ac",
       "summary": "Submarines for the Philippines, frigates for Thailand: Southeast Asia builds naval strength amid South China Sea tensions economy.ac",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40TFFPbl9zQ1FlSnpQWEJ1cm9fLS1EX01uSzdNU1FIUktmbzhoeHo1SEhMQVhiaXhfWm9USFhld3hEVmk5eTV2ZXBwTTBPUWl2TzF5LW00bw?oc=5",
       "source": "economy.ac",
       "feed": "GNews: SEA Maritime & EW",
       "published": "Thu, 24 Dec 2026 08:45:27 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills - ClashReport",
+      "summary": "South China Sea: Iran War Leaves U.S. Destroyers Out of Allied Drills ClashReport",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdF9sbWRVbFNWVWUxaWxaWDN2emliNC1CYm5xVjhvWFBwcHFzbVhPT2FmNDZHSmtDaUt3MnlWV0FlTmhWSXJ5UFNTbW9EUEROZWlicW94dWhPYWZFOGJKUV9ZcDV0N3JlM0djTFR6VHRfcXRSYWNjaHFRS3VmdGtpYXNlb2dxSHJuZzg4LWN5WnVXSmpBM3cza1p1TDRCVXRzLUpESndqY2FlenRWRHRQX1YzaXFTbmZHLThDRTdLR1RnWWF0cmhHSQ?oc=5",
+      "source": "ClashReport",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Fri, 18 Dec 2026 16:35:44 GMT",
       "score": 4.0,
       "matched": [
         "S:south china sea"
@@ -236,6 +248,18 @@
       "source": "The Japan News",
       "feed": "GNews: SEA Maritime & EW",
       "published": "Wed, 23 Dec 2026 07:27:00 GMT",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
+    {
+      "title": "China Attacks Philippine's Ships in West Philippines Sea (South China Sea) - NewsBreak: Local News & Alerts",
+      "summary": "China Attacks Philippine's Ships in West Philippines Sea (South China Sea) NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORy1HaWR0cG93czZjdGk2NUFld2dYNmFYeVdKVktVcjhjNUM3UXdiTGF4ZDVSd0h2TE0xWGZoZTJrT1FXU19TbmZjRjllQ1JXQmVhSV9GdzdoVkYwelpPUDYzR3JWVGlJTlotMWNPSWFHdUx3NGVUWEdIMnZJbkNBMlBKT2VOeXRIaHdzSzlxTUZNREdicGFYQWxPTW5aZHFQak56RHlZdmZXM2gwRWdPbmU0aUEyWTJ0VFhCLVdqMWZqeHh2Ung5ZnREMWdhalU4NVZmQw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "feed": "GNews: SEA Maritime & EW",
+      "published": "Sat, 26 Dec 2026 02:33:38 GMT",
       "score": 4.0,
       "matched": [
         "S:south china sea"
@@ -373,19 +397,6 @@
       ]
     },
     {
-      "title": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police - The Sun Malaysia",
-      "summary": "Devid Udin, two others wanted over RMAF-linked drug syndicate believed to be in Indonesia – Police The Sun Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmVlZThVZWlmSVdBcW8xUEhpM0JCLXRvZ21sM0ZFbm1NRjRScFpYT25lY3oyZlpxTDlLZGhrN1o4YUp2UUVrOG8xelJ3b3pVb2RTbzBIZktvT0puQjkxWmxrMXJwcjQ2RndFZm1QM2JJV3ZKbmJfeENwTkZLOUlrbmFkM1haZ2h2OVhkVzhyTVZTdXZfRHhLXzNHUl8tWndZd3YxcThTazJhb3dtdk5QajlaSVdsZnE3MmhB?oc=5",
-      "source": "The Sun Malaysia",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Sun, 13 Dec 2026 13:55:05 GMT",
-      "score": 1.0,
-      "matched": [
-        "S:rmaf",
-        "-N:drug"
-      ]
-    },
-    {
       "title": "MAF to assist police in tracking down three suspected military aircraft drug masterminds - The Sun Malaysia",
       "summary": "MAF to assist police in tracking down three suspected military aircraft drug masterminds The Sun Malaysia",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzhnQkcwUHl3ekRTbG1CNWg5M2ZXLU11VUlkcWhlWFZ6Yk5GUWNGS0Y0emI5bkxUVFpjUXdoWGd1MUFMMnRoc2xjUUtpNzR5eWpud2dZZHBGZ2d1clJDd1JHWmRzRkdMWk1iMzRKQ3pqRG9wSE1DSEE2NFBzTVFDZTVzaWsyQ3VjeGVMUko4UUZ5WUVnTnFCeVNNQjVUYUVycFRiVWc0NW1UV215U1d5WWlJVEU3Y3RvU2lvRG1SUFhFRk5ZNjhmNlZ5bDQ?oc=5",
@@ -408,18 +419,6 @@
       "score": 1.0,
       "matched": [
         "W:missile"
-      ]
-    },
-    {
-      "title": "‘Sarawak’s defence is Malaysia’s defence’: Bersatu man urges Putrajaya to fast-track Bintulu naval HQ, air force base - DayakDaily",
-      "summary": "‘Sarawak’s defence is Malaysia’s defence’: Bersatu man urges Putrajaya to fast-track Bintulu naval HQ, air force base DayakDaily",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVGxJSXpTTGlkeXJ2REdiaTdFckx4aXBZUnRFX2hlSGJDdXFZanFad2JfaFlsenk5SjhQdWoyajhsM0ZfUWZ0bDlaN2Q4YUd5WURIaUFUM2FybmROalFtZmtEYXVSenpOdDRGdHRQSkVuQ1ZQdmFyNUxlZ2R4dnVOVnZFT0NTbGZxa0huYjBOVWw1TVNkeU9ycE9oNVFXazByM2tvVTRJYS1hMnFwend2dkh5dmhHMzVVRDY1R0Q2X19lblYtRlNuZkVhZkxWSnVZ?oc=5",
-      "source": "DayakDaily",
-      "feed": "GNews: SEA Maritime & EW",
-      "published": "Sun, 27 Dec 2026 07:57:54 GMT",
-      "score": 1.0,
-      "matched": [
-        "W:base"
       ]
     },
     {
@@ -456,6 +455,18 @@
       "score": 1.0,
       "matched": [
         "W:security"
+      ]
+    },
+    {
+      "title": "Indo-Pacific host nations ask U.S. Army to leave missile systems in place longer",
+      "summary": "At the request of longtime allies Japan and the Philippines, the U.S. Army is extending deployments of missile systems after exercises. How can your nation work with the U.S. to strengthen deterrence in the Pacific region?",
+      "link": "https://ipdefenseforum.com/2026/12/indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer/?utm_source=rss&utm_medium=rss&utm_campaign=indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer",
+      "source": "Indo-Pacific Defense FORUM",
+      "feed": "Indo-Pacific Defense FORUM",
+      "published": "Sun, 27 Dec 2026 14:00:29 +0000",
+      "score": 1.0,
+      "matched": [
+        "W:missile"
       ]
     }
   ]
