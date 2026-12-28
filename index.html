@@ -240,7 +240,7 @@ async function loadNews() {
       throw new Error("Invalid news data");
     }
 
-    document.getElementById("updated").textContent =
+    document.getElementById("updated_at").textContent =
       data.generated_at
         ? new Intl.DateTimeFormat("en-SG", {
             dateStyle: "medium",
