@@ -4,9 +4,9 @@ name: Update Daily Brief
 on:
   schedule:
     # 7 AM Singapore time (UTC+8)
-    - cron: "0 23 * * *"
+    - cron: "05 */3 * * *"
 
-  workflow_dispatch:
+  workflow_dispatch: null
 
 permissions:
   contents: write
