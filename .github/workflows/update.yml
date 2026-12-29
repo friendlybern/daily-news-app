@@ -3,7 +3,7 @@ name: Update Daily Brief
 on:
   schedule:
     # Runs every 3 hours at minute 05 in UTC
-      cron: */10 * * * *
+      - cron: "5 */3 * * *"
   workflow_dispatch: null
 
 permissions:
