@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-29T07:42:10.461783+00:00",
+  "updated_at": "2026-12-29T17:03:07.847897+00:00",
   "cutoff_days": 5,
-  "count": 3,
+  "count": 4,
   "articles": [
+    {
+      "title": "Top 2026 USNI News Stories",
+      "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026. The year’s most notable coverage includes the capture of Venezuelan President Nicolás Maduro, historic d",
+      "link": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+      "source": "USNI News",
+      "feed": "USNI News",
+      "published": "2026-12-29T16:07:04+00:00",
+      "score": 5.5,
+      "matched": [
+        "s:south china sea",
+        "s:frigate",
+        "w:command"
+      ]
+    },
+    {
+      "title": "The South China Sea cauldron threatens to boil over",
+      "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.",
+      "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+      "source": "Defense News",
+      "feed": "Defense News",
+      "published": "2026-12-29T14:08:08+00:00",
+      "score": 4.0,
+      "matched": [
+        "S:south china sea"
+      ]
+    },
     {
       "title": "Indo-Pacific host nations ask U.S. Army to leave missile systems in place longer",
       "summary": "At the request of longtime allies Japan and the Philippines, the U.S. Army is extending deployments of missile systems after exercises. How can your nation work with the U.S. to strengthen deterrence in the Pacific region?",
@@ -25,20 +51,6 @@
       "score": 2.5,
       "matched": [
         "s:malacca strait"
-      ]
-    },
-    {
-      "title": "Philippines, U.S. build maritime interoperability in Exercise Sama Sama",
-      "summary": "Multinational forces enhanced maritime interoperability and readiness during Exercise Sama Sama 2026 in the Philippines. How can your nation work with the U.S. and its Allies and Partners to ensure security in the Indo-Pacific?",
-      "link": "https://ipdefenseforum.com/2026/12/philippines-us-build-maritime-interoperability-in-exercise-sama-sama/?utm_source=rss&utm_medium=rss&utm_campaign=philippines-us-build-maritime-interoperability-in-exercise-sama-sama",
-      "source": "Indo-Pacific Defense FORUM",
-      "feed": "Indo-Pacific Defense FORUM",
-      "published": "2026-12-25T14:00:56+00:00",
-      "score": 2.0,
-      "matched": [
-        "W:maritime",
-        "W:exercise",
-        "w:security"
       ]
     }
   ]
