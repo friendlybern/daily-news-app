@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency regional defense news fetcher (Direct RSS + Google News RSS -> news.json)."""
+"""Zero-dependency regional defense news fetcher (Google News RSS + Direct Feeds -> news.json)."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ import re
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus
@@ -30,81 +31,76 @@ HEADERS = {
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
+DEFENSE_QUERY_TERMS = (
+    '("RMAF" OR "TUDM" OR "TLDM" OR "ATM" OR "MINDEF" OR "TNI" OR "TNI-AL" OR "TNI-AU" '
+    'OR "TNI-AD" OR "BAKAMLA" OR "SAF" OR "RSN" OR "RSAF" OR "AFP" OR "ANKA-S" OR "ANKA" '
+    'OR "LCS" OR "FA-50M" OR "PASKAL" OR "GGK" OR "South China Sea" OR "Natuna" '
+    'OR "submarine" OR "frigate" OR "radar" OR "surveillance" OR "UAV" OR "electronic warfare")'
+)
+
 
 def gnews_url(query: str, hl: str = "en-MY", gl: str = "MY", ceid: str = "MY:en") -> str:
     return f"https://news.google.com/rss/search?q={quote_plus(query)}&hl={hl}&gl={gl}&ceid={ceid}"
 
 
 SOURCES: list[dict[str, str]] = [
-    # Google News RSS search feeds (bypasses direct WAF/403 XML blocks for MY/ID/regional outlets)
+    # Grouped Google News RSS feeds covering all regional outlets (5-day window)
     {
-        "name": "GNews: MY/ID Defense Wires",
+        "name": "GNews: MY English & Business Outlets",
         "url": gnews_url(
-            '(site:nst.com.my OR site:bernama.com OR site:antaranews.com OR site:thestar.com.my) '
-            '("RMAF" OR "MAF" OR "RMN" OR "MMEA" OR "MINDEF" OR "ATM") when:14d'
+            f"(site:nst.com.my OR site:thestar.com.my OR site:malaymail.com OR site:malaysiakini.com "
+            f"OR site:freemalaysiatoday.com OR site:thesun.my OR site:theedgemalaysia.com OR site:theborneopost.com) "
+            f"{DEFENSE_QUERY_TERMS} when:5d"
         ),
         "type": "news",
     },
     {
-        "name": "GNews: ID & Regional Forces",
+        "name": "GNews: MY Malay & Broadcast Outlets",
         "url": gnews_url(
-            '(site:antaranews.com OR site:thejakartapost.com OR site:straitstimes.com) '
-            '("TNI" OR "TNI AL" OR "TNI AU" OR "TNI AD" OR "BAKAMLA") when:14d'
+            f"(site:bernama.com OR site:bharian.com.my OR site:hmetro.com.my OR site:sinarharian.com.my "
+            f"OR site:kosmo.com.my OR site:astroawani.com) {DEFENSE_QUERY_TERMS} when:5d"
         ),
         "type": "news",
     },
     {
-        "name": "GNews: Regional Defense Portals",
+        "name": "GNews: SG & Global Wires",
         "url": gnews_url(
-            '(site:defencesecurityasia.com OR site:malaysiandefence.com OR site:thesun.my OR site:malaymail.com) '
-            '("RMAF" OR "ANKA-S" OR "LCS" OR "FA-50M" OR "MINDEF" OR "PASKAL" OR "GGK" OR "MRS" OR "MLRS") when:14d'
+            f"(site:straitstimes.com OR site:channelnewsasia.com OR site:reuters.com) "
+            f"{DEFENSE_QUERY_TERMS} when:5d",
+            hl="en-SG",
+            gl="SG",
+            ceid="SG:en",
         ),
-        "type": "trusted_defense",
+        "type": "news",
     },
     {
-        "name": "GNews: SEA Maritime & EW",
+        "name": "GNews: Indonesia Outlets",
         "url": gnews_url(
-            '("ABMB" OR "Natuna" OR "Labuan" OR "Lumut" OR "Kuantan" OR "Johor") '
-            '("radar" OR "surveillance" OR "UAV" OR "frigate" OR "electronic warfare" OR "submarine") when:14d'
+            f"(site:antaranews.com OR site:thejakartapost.com OR site:kompas.com "
+            f"OR site:sindonews.com OR site:cnbcindonesia.com) {DEFENSE_QUERY_TERMS} when:5d",
+            hl="en-ID",
+            gl="ID",
+            ceid="ID:en",
         ),
-        "type": "trusted_defense",
+        "type": "news",
     },
-    # Official & regional wires
-    {"name": "ANTARA News (Latest)", "url": "https://en.antaranews.com/rss/latest-news.xml", "type": "news"},
-    {"name": "ANTARA News (World)", "url": "https://en.antaranews.com/rss/world.xml", "type": "news"},
-    {"name": "ANTARA ID (ASEAN)", "url": "https://www.antaranews.com/rss/dunia-asean.xml", "type": "news"},
-    {"name": "BERNAMA (EN)", "url": "https://www.bernama.com/en/rssfeed.php", "type": "news"},
-    # Trusted defense feeds
+    {
+        "name": "GNews: TH, VN & PH Outlets",
+        "url": gnews_url(
+            f"(site:bangkokpost.com OR site:vnexpress.net OR site:rappler.com OR site:inquirer.net) "
+            f"{DEFENSE_QUERY_TERMS} when:5d",
+            hl="en-SG",
+            gl="SG",
+            ceid="SG:en",
+        ),
+        "type": "news",
+    },
+    # Trusted defense feeds (two-gate SEA filter stays active)
     {"name": "Indo-Pacific Defense FORUM", "url": "https://ipdefenseforum.com/feed/", "type": "trusted_defense"},
     {"name": "Naval News", "url": "https://www.navalnews.com/feed/", "type": "trusted_defense"},
     {"name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "type": "trusted_defense"},
     {"name": "USNI News", "url": "https://news.usni.org/feed", "type": "trusted_defense"},
     {"name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "type": "trusted_defense"},
-    # Regional outlets (may return 403/404 or HTML challenge pages on CI runners)
-    {"name": "The Straits Times", "url": "https://www.straitstimes.com/RSS-Feeds", "type": "news"},
-    {"name": "Channel NewsAsia", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", "type": "news"},
-    {"name": "The Star", "url": "https://www.thestar.com.my/RSS", "type": "news"},
-    {"name": "New Straits Times", "url": "https://www.nst.com.my/rss", "type": "news"},
-    {"name": "Berita Harian", "url": "https://www.bharian.com.my/rss", "type": "news"},
-    {"name": "Harian Metro", "url": "https://www.hmetro.com.my/rss", "type": "news"},
-    {"name": "Sinar Harian", "url": "https://www.sinarharian.com.my/rss", "type": "news"},
-    {"name": "Kosmo!", "url": "https://www.kosmo.com.my/feed/", "type": "news"},
-    {"name": "Malay Mail", "url": "https://www.malaymail.com/feed/rss", "type": "news"},
-    {"name": "Malaysiakini", "url": "https://www.malaysiakini.com/rss/en/news.xml", "type": "news"},
-    {"name": "Free Malaysia Today", "url": "https://www.freemalaysiatoday.com/category/nation/feed/", "type": "news"},
-    {"name": "The Sun", "url": "https://thesun.my/rss", "type": "news"},
-    {"name": "The Edge Malaysia", "url": "https://theedgemalaysia.com/rss.xml", "type": "news"},
-    {"name": "Astro AWANI", "url": "https://www.astroawani.com/rss", "type": "news"},
-    {"name": "The Borneo Post", "url": "https://www.theborneopost.com/feed/", "type": "news"},
-    {"name": "The Jakarta Post", "url": "https://www.thejakartapost.com/rss", "type": "news"},
-    {"name": "Kompas (Nasional)", "url": "https://rss.kompas.com/api/feed/nasional", "type": "news"},
-    {"name": "Kompas (Internasional)", "url": "https://rss.kompas.com/api/feed/internasional", "type": "news"},
-    {"name": "SINDOnews", "url": "https://rss.sindonews.com/feed/", "type": "news"},
-    {"name": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/news/rss", "type": "news"},
-    {"name": "Bangkok Post", "url": "https://www.bangkokpost.com/rss/data/topstories.xml", "type": "news"},
-    {"name": "VnExpress International", "url": "https://vnexpress.net/rss/news.rss", "type": "news"},
-    {"name": "Rappler", "url": "https://www.rappler.com/feed/", "type": "news"},
-    {"name": "Philippine Daily Inquirer", "url": "https://www.inquirer.net/fullfeed/", "type": "news"},
 ]
 
 STRONG_TERMS: tuple[str, ...] = (
@@ -117,7 +113,7 @@ STRONG_TERMS: tuple[str, ...] = (
     "tldm", "rmn", "tentera laut diraja malaysia", "paskal", "scorpene",
     "maharaja lela", "lcs", "lms", "lumut", "sepanggar", "mmea", "apmm",
     "tudm", "rmaf", "tentera udara diraja malaysia", "paskau", "su-30mkm",
-    "f/a-18d", "fa-50m", "a400m", "anka-s", "anka", "atr 72 mpa", "gm400", "tps-77", "radar",
+    "f/a-18d", "fa-50m", "a400m", "anka-s", "anka", "atr 72 mpa", "gm400", "tps-77",
     # Regional defense & flashpoints
     "tni", "tni-al", "tni-au", "tni-ad", "bakamla", "kemhan", "alutsista",
     "saf", "rsn", "rsaf", "afp", "rta", "rtn", "south china sea", "natuna",
@@ -127,7 +123,7 @@ STRONG_TERMS: tuple[str, ...] = (
 )
 
 WEAK_TERMS: tuple[str, ...] = (
-    "patrol", "maritime", "exercise", "drill", "deployment",
+    "radar", "patrol", "maritime", "exercise", "drill", "deployment",
     "procurement", "contract", "base", "command", "security", "coast guard",
     "surveillance", "drone", "uav", "missile", "vessel", "fleet", "uas", "male uas",
 )
@@ -180,6 +176,29 @@ def clean_text(raw: str) -> str:
 def normalize_title_key(title: str) -> str:
     base = SUFFIX_RE.sub("", title.lower())
     return NON_ALNUM_RE.sub(" ", base).strip()
+
+
+def parse_published_utc(raw_date: str) -> dt.datetime | None:
+    text = (raw_date or "").strip()
+    if not text:
+        return None
+
+    parsed: dt.datetime | None = None
+    try:
+        parsed = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        pass
+
+    if parsed is None:
+        iso_candidate = text[:-1] + "+00:00" if text.endswith("Z") else text
+        try:
+            parsed = dt.datetime.fromisoformat(iso_candidate)
+        except ValueError:
+            return None
+
+    if parsed.tzinfo is None:
+        return parsed.replace(tzinfo=dt.timezone.utc)
+    return parsed.astimezone(dt.timezone.utc)
 
 
 def sanitize_xml(raw: bytes) -> str:
@@ -335,8 +354,15 @@ def passes_filter(source_type: str, has_sea: bool, score: float, strong_hits: in
     return score >= 4.0 and strong_hits >= 1
 
 
-def collect_articles(sources: list[dict[str, str]]) -> list[dict[str, Any]]:
-    items: list[dict[str, Any]] = []
+def collect_articles(
+    sources: list[dict[str, str]],
+    max_age_days: int = 5,
+    now_utc: dt.datetime | None = None,
+) -> list[dict[str, Any]]:
+    reference_now = now_utc or dt.datetime.now(dt.timezone.utc)
+    cutoff = reference_now - dt.timedelta(days=max_age_days)
+
+    records: list[tuple[dt.datetime, dict[str, Any]]] = []
     seen_links: set[str] = set()
     seen_titles: set[str] = set()
 
@@ -357,6 +383,10 @@ def collect_articles(sources: list[dict[str, str]]) -> list[dict[str, Any]]:
             if not title or not link or link in seen_links or (title_key and title_key in seen_titles):
                 continue
 
+            pub_dt = parse_published_utc(entry.get("published") or "")
+            if pub_dt is None or pub_dt < cutoff:
+                continue
+
             combined = f"{title} {summary}".lower()
             has_sea = any(pat.search(combined) for pat in SEA_GEO_PATTERNS)
             score, strong_hits, matched = score_article(title, summary, stype, has_sea)
@@ -368,35 +398,47 @@ def collect_articles(sources: list[dict[str, str]]) -> list[dict[str, Any]]:
             if title_key:
                 seen_titles.add(title_key)
             kept += 1
-            items.append({
-                "title": title,
-                "summary": summary[:320],
-                "link": link,
-                "source": entry.get("publisher") or name,
-                "feed": name,
-                "published": entry.get("published") or "",
-                "score": score,
-                "matched": matched[:8],
-            })
+            records.append((
+                pub_dt,
+                {
+                    "title": title,
+                    "summary": summary[:320],
+                    "link": link,
+                    "source": entry.get("publisher") or name,
+                    "feed": name,
+                    "published": pub_dt.isoformat(),
+                    "score": score,
+                    "matched": matched[:8],
+                },
+            ))
 
         logging.info("%s: %d military items kept", name, kept)
 
-    items.sort(key=lambda x: x["score"], reverse=True)
-    return items
+    records.sort(key=lambda pair: (pair[0], pair[1]["score"]), reverse=True)
+    return [article for _, article in records]
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Fetch and rank regional defense RSS news.")
     parser.add_argument("-o", "--output", type=Path, default=Path("news.json"), help="Output JSON path")
     parser.add_argument("-n", "--limit", type=int, default=80, help="Max articles to write")
+    parser.add_argument(
+        "-d",
+        "--days",
+        type=int,
+        default=5,
+        help="Only include articles published within the last N days",
+    )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    items = collect_articles(SOURCES)
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    items = collect_articles(SOURCES, max_age_days=max(0, args.days), now_utc=now_utc)
     payload = {
-        "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "updated_at": now_utc.isoformat(),
+        "cutoff_days": max(0, args.days),
         "count": len(items),
         "articles": items[: max(0, args.limit)],
     }
