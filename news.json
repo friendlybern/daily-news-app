@@ -1,35 +1,18 @@
 {
-  "updated_at": "2026-12-29T07:16:00.914911+00:00",
-  "count": 8,
+  "updated_at": "2026-12-29T07:39:52.569061+00:00",
+  "cutoff_days": 5,
+  "count": 3,
   "articles": [
     {
-      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
-      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the w",
-      "link": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
-      "source": "USNI News",
-      "feed": "USNI News",
-      "published": "Tue, 15 Dec 2026 21:25:36 +0000",
-      "score": 6.0,
+      "title": "Indo-Pacific host nations ask U.S. Army to leave missile systems in place longer",
+      "summary": "At the request of longtime allies Japan and the Philippines, the U.S. Army is extending deployments of missile systems after exercises. How can your nation work with the U.S. to strengthen deterrence in the Pacific region?",
+      "link": "https://ipdefenseforum.com/2026/12/indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer/?utm_source=rss&utm_medium=rss&utm_campaign=indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer",
+      "source": "Indo-Pacific Defense FORUM",
+      "feed": "Indo-Pacific Defense FORUM",
+      "published": "2026-12-27T14:00:29+00:00",
+      "score": 1.0,
       "matched": [
-        "S:south china sea",
-        "w:maritime",
-        "W:exercise",
-        "w:drill",
-        "w:coast guard"
-      ]
-    },
-    {
-      "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
-      "summary": "The People’s Liberation Army Navy (PLAN) Liaoning Carrier Strike Group (CSG) returned to its homeport of Qingdao, China on Monday after conducting a record-breaking two-month deployment, announced the PLA’s official social media account China Military Bugle that day. “China’s Liaoning aircraft carrier group returned to",
-      "link": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
-      "source": "USNI News",
-      "feed": "USNI News",
-      "published": "Mon, 21 Dec 2026 18:47:47 +0000",
-      "score": 4.0,
-      "matched": [
-        "s:south china sea",
-        "W:patrol",
-        "w:deployment"
+        "W:missile"
       ]
     },
     {
@@ -38,7 +21,7 @@
       "link": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
       "source": "USNI News",
       "feed": "USNI News",
-      "published": "Fri, 25 Dec 2026 14:44:39 +0000",
+      "published": "2026-12-25T14:44:39+00:00",
       "score": 2.5,
       "matched": [
         "s:malacca strait"
@@ -50,62 +33,12 @@
       "link": "https://ipdefenseforum.com/2026/12/philippines-us-build-maritime-interoperability-in-exercise-sama-sama/?utm_source=rss&utm_medium=rss&utm_campaign=philippines-us-build-maritime-interoperability-in-exercise-sama-sama",
       "source": "Indo-Pacific Defense FORUM",
       "feed": "Indo-Pacific Defense FORUM",
-      "published": "Fri, 25 Dec 2026 14:00:56 +0000",
+      "published": "2026-12-25T14:00:56+00:00",
       "score": 2.0,
       "matched": [
         "W:maritime",
         "W:exercise",
         "w:security"
-      ]
-    },
-    {
-      "title": "Police believe three wanted suspects in RMAF-linked drug case have fled to Indonesia - Malay Mail",
-      "summary": "Police believe three wanted suspects in RMAF-linked drug case have fled to Indonesia Malay Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOampRMW1TRXJTTUR5WFlyS0ttUzdPYVZ2eXlBdWlOVFQzOF9XVXUyM2EtNGkyY05FY25EX0tpbVJLUnlrR2lWUk5QcjBTM3dRbkhndFVXM0JJd2tCeFRSemcwWlQ4LTJCcFVjX21RRnhWRjBTYlNZbDlGT3FaR0dSRG9HQ0w2QWg2cTRjMDBMcEszMHM4MV9wTExSRkp5RDBoOTVhSHdweFNqaWwwR0E0UGEzaE9NUlh5dmRLUWpBbmFPVUNralBhUkY0WmVBU0c5b2JtM3R6NHA1QdIB3wFBVV95cUxPaFpIWGppbmo5LUVTdVlYbXVMWlRFMkt2TnZ6WTZKZVh0QU5KMWVKQ29mRllfbHpuVDRBZWEwdW42MWpFbS0ydlF4QVdVR18zSWhpS2hLOElJZEJaOXpCY2RUWTBuX3YyZHl6Q3RlTk5qN1Qtd29IZDFjOXVOQk1RUUtXNnhIOWQyQndzcUYzWDdqWThKVDlZZDlEV3AwZ1NJMWtZMkhkc01FQUd4VmhOdW9EelNOWmliem1mQlBubHRUZk1Uc3d2Y3ZYdGM3T0VkdVFZRDJlcmNBYlpkUGNr?oc=5",
-      "source": "Malay Mail",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "score": 1.0,
-      "matched": [
-        "S:rmaf",
-        "-N:drug"
-      ]
-    },
-    {
-      "title": "Drug trafficking suspect Devid Udin fled Sabah with friend’s help, police reveal in RMAF probe - Malay Mail",
-      "summary": "Drug trafficking suspect Devid Udin fled Sabah with friend’s help, police reveal in RMAF probe Malay Mail",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxvcnJYb3pGdEczMjRfVmluYUZHVldrVjl4bW1GaTJGQzI3UE02dVJkbXZEWXhsNDFhbTl4MkFFM01aSXBrcktRcnBhQW54Q1R5QXBsNEV0czVxNV9nZWJxMHF6b1JSWXdQVUUzRG8zYWFtTFU4WFJSZm5GYmNSZWxTMGhieENqREQxNEpzNWdseGJmengwNmpZdHduTzgtSTNEeER0b3F6RXdMS3ZLQUhoSGRMYmE0RlMtU28ybW9sNmRBNE9Uc0lKWHltMEk4RWRubVN5NVNoc2NJWWozVEg2eVrSAeoBQVVfeXFMTWhIZkFleTVVZnIxMjh3aHZaSnBZbUZVbld2WjdPVmxlZmo0Sld5S2VwWmpvWDhmNy1GV3ZRNE82V2tuZ08ybjJqb2toTm5EZ2RVUmRkUzdpYldaSlVYRk5nQWthT1ZqZW8zQkk1WE5KcTRzZXBlemVuRTBHck0xM3dXc2FnREtlN1Y5LTNlWGNPTkUzOE52RTBZZXVJWnZQM0VIRWx1T2UyWHRUVFdXeDVOSDZLXzBIV29EbXRERGViN3JsSEhhX3BUWTFpamc2RnJsRHRnd3lvejd1eGVEM0RIMXEteUZIM3N3?oc=5",
-      "source": "Malay Mail",
-      "feed": "GNews: Regional Defense Portals",
-      "published": "Thu, 17 Dec 2026 06:46:48 GMT",
-      "score": 1.0,
-      "matched": [
-        "S:rmaf",
-        "-N:drug"
-      ]
-    },
-    {
-      "title": "Türkiye’s S-400 Exit Could Unlock F-35 Deal and Reshape Indonesia’s Air Defences - Defence Security Asia",
-      "summary": "Türkiye’s S-400 Exit Could Unlock F-35 Deal and Reshape Indonesia’s Air Defences Defence Security Asia",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0gwckUxeVhsUUFvNXBVYjNncUtObE9jTXBPLWljTmVWSHBNYi1LNkpURTFvenhtYUMyZXkxU3oxeWQ0NkNCTFJLU0o4ZDlxUVFELU5tQlJmUHkxcEd3UTZYRjN5eVhSVWRranJVeXVydFhyU0lGbVp0WUVrWUcycE5FXzQ?oc=5",
-      "source": "Defence Security Asia",
-      "feed": "GNews: SEA Maritime & EW",
-      "published": "Fri, 25 Dec 2026 09:45:56 GMT",
-      "score": 1.0,
-      "matched": [
-        "W:security"
-      ]
-    },
-    {
-      "title": "Indo-Pacific host nations ask U.S. Army to leave missile systems in place longer",
-      "summary": "At the request of longtime allies Japan and the Philippines, the U.S. Army is extending deployments of missile systems after exercises. How can your nation work with the U.S. to strengthen deterrence in the Pacific region?",
-      "link": "https://ipdefenseforum.com/2026/12/indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer/?utm_source=rss&utm_medium=rss&utm_campaign=indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer",
-      "source": "Indo-Pacific Defense FORUM",
-      "feed": "Indo-Pacific Defense FORUM",
-      "published": "Sun, 27 Dec 2026 14:00:29 +0000",
-      "score": 1.0,
-      "matched": [
-        "W:missile"
       ]
     }
   ]
