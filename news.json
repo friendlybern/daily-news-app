@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-29T23:20:20.853888+00:00",
+  "updated_at": "2026-12-30T05:48:10.905205+00:00",
   "cutoff_days": 5,
-  "count": 4,
+  "count": 5,
   "articles": [
+    {
+      "title": "The royal flight that put an RMAF crew to the test - Free Malaysia Today",
+      "summary": "The royal flight that put an RMAF crew to the test Free Malaysia Today",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1R4UDQyUHB3Qi1zMFpJMTlMQW02aFJNMDduUlVidWNQNTNMNlZXYVl6M1pEbnBpdzFBU2FMbnJzRXp2dVc4eklhYnhSLW44al93SWRfYldnaXNMSW1udUVCeDdrTEVUYXFzaENiQTZXSmhnc3lqdGhrQU15NmpxNXFnZFZDYnUteDVQekpWZWNpWGN6Q2dZZWNVWjRaUGY2UlNsbEtCMy04NWNadkhOZU1n?oc=5",
+      "source": "Free Malaysia Today",
+      "feed": "GNews: MY English & Business Outlets",
+      "published": "2026-12-29T23:00:00+00:00",
+      "score": 4.0,
+      "matched": [
+        "S:rmaf"
+      ]
+    },
     {
       "title": "Top 2026 USNI News Stories",
       "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026. The year’s most notable coverage includes the capture of Venezuelan President Nicolás Maduro, historic d",
