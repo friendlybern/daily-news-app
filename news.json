@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:12:18.613942+00:00",
+  "updated_at": "2026-12-31T21:17:10.168296+00:00",
   "cutoff_days": 5,
-  "count": 4,
+  "count": 2,
   "articles": [
     {
       "title": "The royal flight that put an RMAF crew to the test - Free Malaysia Today",
@@ -9,7 +9,7 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1R4UDQyUHB3Qi1zMFpJMTlMQW02aFJNMDduUlVidWNQNTNMNlZXYVl6M1pEbnBpdzFBU2FMbnJzRXp2dVc4eklhYnhSLW44al93SWRfYldnaXNMSW1udUVCeDdrTEVUYXFzaENiQTZXSmhnc3lqdGhrQU15NmpxNXFnZFZDYnUteDVQekpWZWNpWGN6Q2dZZWNVWjRaUGY2UlNsbEtCMy04NWNadkhOZU1n?oc=5",
       "source": "Free Malaysia Today",
       "feed": "GNews: MY English & Business Outlets",
-      "published": "2026-12-29T23:00:00+00:00",
+      "published": "2026-12-30T07:00:00+00:00",
       "score": 4.0,
       "matched": [
         "S:rmaf"
@@ -27,30 +27,6 @@
         "s:south china sea",
         "s:frigate",
         "w:command"
-      ]
-    },
-    {
-      "title": "The South China Sea cauldron threatens to boil over",
-      "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.",
-      "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
-      "source": "Defense News",
-      "feed": "Defense News",
-      "published": "2026-12-29T14:08:08+00:00",
-      "score": 4.0,
-      "matched": [
-        "S:south china sea"
-      ]
-    },
-    {
-      "title": "Indo-Pacific host nations ask U.S. Army to leave missile systems in place longer",
-      "summary": "At the request of longtime allies Japan and the Philippines, the U.S. Army is extending deployments of missile systems after exercises. How can your nation work with the U.S. to strengthen deterrence in the Pacific region?",
-      "link": "https://ipdefenseforum.com/2026/12/indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer/?utm_source=rss&utm_medium=rss&utm_campaign=indo-pacific-host-nations-ask-us-army-to-leave-missile-systems-in-place-longer",
-      "source": "Indo-Pacific Defense FORUM",
-      "feed": "Indo-Pacific Defense FORUM",
-      "published": "2026-12-27T14:00:29+00:00",
-      "score": 1.0,
-      "matched": [
-        "W:missile"
       ]
     }
   ]
