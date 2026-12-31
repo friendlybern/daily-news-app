@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T13:56:51.035937+00:00",
+  "updated_at": "2026-12-31T00:01:46.446589+00:00",
   "cutoff_days": 5,
-  "count": 5,
+  "count": 4,
   "articles": [
     {
       "title": "The royal flight that put an RMAF crew to the test - Free Malaysia Today",
@@ -51,18 +51,6 @@
       "score": 1.0,
       "matched": [
         "W:missile"
-      ]
-    },
-    {
-      "title": "USNI News Western Pacific Pulse: Dec. 25, 2026",
-      "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit. The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4),",
-      "link": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
-      "source": "USNI News",
-      "feed": "USNI News",
-      "published": "2026-12-25T14:44:39+00:00",
-      "score": 2.5,
-      "matched": [
-        "s:malacca strait"
       ]
     }
   ]
