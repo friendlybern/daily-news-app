@@ -1,8 +1,20 @@
 {
-  "updated_at": "2027-01-01T17:14:04.814805+00:00",
+  "updated_at": "2027-01-01T23:26:51.254330+00:00",
   "cutoff_days": 5,
-  "count": 2,
+  "count": 3,
   "articles": [
+    {
+      "title": "USNI News Western Pacific Pulse: Jan. 1, 2027",
+      "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In the South China Sea The Boxer Amphibious Ready Group is transiting the South China Sea. The Boxer ARG, which includes amphibious assault ship USS Boxer (LHD 4) alongside amphibious transport dock USS Portlan",
+      "link": "https://news.usni.org/2027/01/01/usni-news-western-pacific-pulse-jan-1-2027",
+      "source": "USNI News",
+      "feed": "USNI News",
+      "published": "2027-01-01T18:01:07+00:00",
+      "score": 2.5,
+      "matched": [
+        "s:south china sea"
+      ]
+    },
     {
       "title": "The royal flight that put an RMAF crew to the test - Free Malaysia Today",
       "summary": "The royal flight that put an RMAF crew to the test Free Malaysia Today",
