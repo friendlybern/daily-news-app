@@ -39,7 +39,7 @@
       Regional military headlines, 3-minute daily lessons, and EW primer.
     </p>
 
-    <nav class="flex gap-2 mt-5" aria-label="Sections">
+    <nav class="flex flex-wrap gap-2 mt-5" aria-label="Sections">
       <button
         id="tab-news"
         onclick="switchTab('news')"
@@ -57,6 +57,12 @@
         onclick="switchTab('ebook')"
         class="px-4 py-1.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-300 hover:text-white">
         EW Ebook
+      </button>
+      <button
+        id="tab-quiz"
+        onclick="switchTab('quiz')"
+        class="px-4 py-1.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-300 hover:text-white">
+        Quiz
       </button>
     </nav>
   </div>
@@ -183,6 +189,50 @@
     </div>
   </section>
 
+  <!-- QUIZ SECTION -->
+  <section id="section-quiz" class="hidden">
+    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm mb-5">
+      <div class="flex flex-wrap justify-between items-center gap-3">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-blue-700 font-semibold">
+            Knowledge Check
+          </p>
+          <h2 class="text-xl font-bold mt-1">EW Ebook Quiz</h2>
+        </div>
+        <div id="quiz-score" class="text-sm font-semibold bg-slate-100 px-3.5 py-1.5 rounded-full text-slate-700">
+          Score: 0 / 0
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mt-4">
+        <select
+          id="quiz-chapter-filter"
+          onchange="onQuizFilterChange()"
+          class="flex-1 min-w-[180px] bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-sm">
+          <option value="all">All Chapters</option>
+        </select>
+        <button
+          id="quiz-retry-missed"
+          onclick="toggleRetryMissed()"
+          class="px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50">
+          Retry missed
+        </button>
+        <button
+          onclick="resetQuizAnswers()"
+          class="px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50">
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <div id="quiz-error"
+         class="hidden bg-red-50 text-red-700 p-4 rounded-xl mb-4">
+      Unable to build quiz from <code>ew_quiz.json</code> or <code>ew_ebook.json</code>.
+    </div>
+
+    <div id="quiz-list" class="space-y-4"></div>
+  </section>
+
   <footer class="text-center py-10 text-xs text-slate-400">
     Regional Brief &middot; Headlines belong to their publishers.
   </footer>
@@ -190,13 +240,38 @@
 </main>
 
 <script>
-const TABS = ["news", "lesson", "ebook"];
+const TABS = ["news", "lesson", "ebook", "quiz"];
+const QUIZ_STORAGE_KEY = "ravens_claw_ew_quiz_v1";
+
 let lessonsData = [];
 let lessonIndex = 0;
 let ebookData = null;
 let chapterIndex = 0;
 let lessonsLoaded = false;
 let ebookLoaded = false;
+let quizLoaded = false;
+let quizQuestions = [];
+let quizFilter = "all";
+let retryMissedOnly = false;
+let quizAnswers = loadSavedQuizAnswers();
+
+function loadSavedQuizAnswers() {
+  try {
+    const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveQuizAnswers() {
+  try {
+    localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(quizAnswers));
+  } catch {
+    // Ignore storage quota / private-mode errors
+  }
+}
 
 function switchTab(tab) {
   TABS.forEach(name => {
@@ -212,6 +287,7 @@ function switchTab(tab) {
 
   if (tab === "lesson" && !lessonsLoaded) loadLessons();
   if (tab === "ebook" && !ebookLoaded) loadEbook();
+  if (tab === "quiz" && !quizLoaded) loadQuiz();
 }
 
 async function loadNews() {
@@ -474,6 +550,222 @@ function toggleGlossary() {
   const arrow = document.getElementById("glossary-arrow");
   const isHidden = list.classList.toggle("hidden");
   arrow.textContent = isHidden ? "+" : "-";
+}
+
+function buildFallbackQuizFromEbook(book) {
+  const chapters = Array.isArray(book?.chapters) ? book.chapters : [];
+  const distractors = [
+    "Eliminating the need for spectrum deconfliction or threat libraries",
+    "Replacing all RF and EO/IR sensors with passive acoustic hydrophones",
+    "Assuming atmospheric ducting and multipath never affect link budgets"
+  ];
+
+  const questions = [];
+  chapters.forEach((ch, idx) => {
+    const chId = ch.id || `ch-${idx + 1}`;
+    const chNum = ch.number || idx + 1;
+    const label = `Ch. ${chNum}: ${ch.title}`;
+
+    if (ch.key_takeaway) {
+      questions.push({
+        id: `${chId}-takeaway`,
+        chapterId: chId,
+        chapterLabel: label,
+        question: `What is the core takeaway of ${label}?`,
+        options: [ch.key_takeaway, ...distractors],
+        answer: 0,
+        explanation: ch.key_takeaway
+      });
+    }
+
+    if (Array.isArray(ch.content) && ch.content[0]) {
+      questions.push({
+        id: `${chId}-opening`,
+        chapterId: chId,
+        chapterLabel: label,
+        question: `Which statement best matches the opening concept of ${label}?`,
+        options: [
+          ch.content[0],
+          "Free-space path loss decreases as frequency approaches infinity",
+          "Passive receivers always require active high-power illumination"
+        ],
+        answer: 0,
+        explanation: ch.content[0]
+      });
+    }
+  });
+  return questions;
+}
+
+async function loadQuiz() {
+  const errEl = document.getElementById("quiz-error");
+  errEl.classList.add("hidden");
+
+  try {
+    if (!ebookData) {
+      const bookRes = await fetch("ew_ebook.json", { cache: "no-store" });
+      if (bookRes.ok) ebookData = await bookRes.json();
+    }
+
+    let customQuestions = null;
+    try {
+      const quizRes = await fetch("ew_quiz.json", { cache: "no-store" });
+      if (quizRes.ok) {
+        const quizJson = await quizRes.json();
+        if (Array.isArray(quizJson.questions) && quizJson.questions.length) {
+          customQuestions = quizJson.questions;
+        }
+      }
+    } catch {
+      // Optional file; fall back to ebook-derived questions
+    }
+
+    quizQuestions = customQuestions || buildFallbackQuizFromEbook(ebookData);
+    if (!quizQuestions.length) {
+      throw new Error("No quiz questions available");
+    }
+
+    populateQuizFilter();
+    renderQuiz();
+    quizLoaded = true;
+  } catch (err) {
+    console.error(err);
+    errEl.classList.remove("hidden");
+  }
+}
+
+function populateQuizFilter() {
+  const select = document.getElementById("quiz-chapter-filter");
+  const seen = new Map();
+  quizQuestions.forEach(q => {
+    if (!seen.has(q.chapterId)) {
+      seen.set(q.chapterId, q.chapterLabel || q.chapterId);
+    }
+  });
+
+  select.replaceChildren();
+  const allOpt = document.createElement("option");
+  allOpt.value = "all";
+  allOpt.textContent = `All Chapters (${quizQuestions.length} Qs)`;
+  select.appendChild(allOpt);
+
+  seen.forEach((label, id) => {
+    const opt = document.createElement("option");
+    opt.value = id;
+    opt.textContent = label;
+    select.appendChild(opt);
+  });
+  select.value = quizFilter;
+}
+
+function onQuizFilterChange() {
+  quizFilter = document.getElementById("quiz-chapter-filter").value;
+  retryMissedOnly = false;
+  updateRetryButtonStyle();
+  renderQuiz();
+}
+
+function toggleRetryMissed() {
+  retryMissedOnly = !retryMissedOnly;
+  updateRetryButtonStyle();
+  renderQuiz();
+}
+
+function updateRetryButtonStyle() {
+  const btn = document.getElementById("quiz-retry-missed");
+  btn.className = retryMissedOnly
+    ? "px-3.5 py-2 rounded-xl text-sm font-semibold bg-amber-100 text-amber-900 border border-amber-300"
+    : "px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50";
+}
+
+function resetQuizAnswers() {
+  quizAnswers = {};
+  retryMissedOnly = false;
+  saveQuizAnswers();
+  updateRetryButtonStyle();
+  renderQuiz();
+}
+
+function renderQuiz() {
+  const list = document.getElementById("quiz-list");
+  const scoreEl = document.getElementById("quiz-score");
+  list.replaceChildren();
+
+  const correctTotal = quizQuestions.filter(q => quizAnswers[q.id] === q.answer).length;
+  const answeredTotal = quizQuestions.filter(q => quizAnswers[q.id] !== undefined).length;
+  scoreEl.textContent = `Score: ${correctTotal} / ${quizQuestions.length} (${answeredTotal} answered)`;
+
+  let visible = quizQuestions.filter(q => quizFilter === "all" || q.chapterId === quizFilter);
+  if (retryMissedOnly) {
+    visible = visible.filter(q => quizAnswers[q.id] !== undefined && quizAnswers[q.id] !== q.answer);
+  }
+
+  if (!visible.length) {
+    const empty = document.createElement("div");
+    empty.className = "bg-white rounded-2xl border border-slate-200 p-5 text-sm text-slate-600";
+    empty.textContent = retryMissedOnly
+      ? "No missed questions in this filter."
+      : "No questions available.";
+    list.appendChild(empty);
+    return;
+  }
+
+  visible.forEach((q, idx) => {
+    const picked = quizAnswers[q.id];
+    const hasPicked = picked !== undefined;
+    const isCorrect = picked === q.answer;
+
+    const card = document.createElement("article");
+    card.className = "bg-white rounded-2xl border border-slate-200 p-5 shadow-sm";
+
+    const meta = document.createElement("p");
+    meta.className = "text-xs font-semibold uppercase tracking-wider text-blue-700";
+    meta.textContent = `${q.chapterLabel || "EW"} · Q${idx + 1}`;
+
+    const prompt = document.createElement("h3");
+    prompt.className = "text-base font-bold mt-2 leading-snug";
+    prompt.textContent = q.question;
+
+    const opts = document.createElement("div");
+    opts.className = "mt-3 space-y-2";
+
+    (q.options || []).forEach((optText, oi) => {
+      const btn = document.createElement("button");
+      let cls = "w-full text-left text-sm px-4 py-2.5 rounded-xl border transition ";
+      if (hasPicked) {
+        if (oi === q.answer) {
+          cls += "bg-emerald-50 border-emerald-500 text-emerald-950 font-medium";
+        } else if (oi === picked) {
+          cls += "bg-rose-50 border-rose-500 text-rose-950";
+        } else {
+          cls += "bg-slate-50 border-slate-200 text-slate-500";
+        }
+      } else {
+        cls += "bg-slate-50 border-slate-200 text-slate-800 hover:bg-blue-50 hover:border-blue-300";
+      }
+      btn.className = cls;
+      btn.textContent = optText;
+      btn.onclick = () => {
+        quizAnswers[q.id] = oi;
+        saveQuizAnswers();
+        renderQuiz();
+      };
+      opts.appendChild(btn);
+    });
+
+    card.append(meta, prompt, opts);
+
+    if (hasPicked && q.explanation) {
+      const fb = document.createElement("div");
+      fb.className = isCorrect
+        ? "mt-3 p-3 rounded-xl bg-emerald-50 text-emerald-800 text-xs leading-relaxed"
+        : "mt-3 p-3 rounded-xl bg-rose-50 text-rose-800 text-xs leading-relaxed";
+      fb.textContent = (isCorrect ? "Correct: " : "Not quite: ") + q.explanation;
+      card.appendChild(fb);
+    }
+
+    list.appendChild(card);
+  });
 }
 
 loadNews();
