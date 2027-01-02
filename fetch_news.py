@@ -33,6 +33,7 @@ HEADERS = {
 
 DEFENSE_QUERY_TERMS = (
     '("RMAF" OR "TUDM" OR "TLDM" OR "ATM" OR "MINDEF" OR "TNI" OR "TNI-AL" OR "TNI-AU" '
+    '("MAF" OR "RMN" OR "MMEA" OR "MLEA" OR OR "MALAYSIA" OR "INDONESIA"  '
     'OR "TNI-AD" OR "BAKAMLA" OR "SAF" OR "RSN" OR "RSAF" OR "AFP" OR "ANKA-S" OR "ANKA" '
     'OR "LCS" OR "FA-50M" OR "PASKAL" OR "GGK" OR "South China Sea" OR "Natuna" '
     'OR "submarine" OR "frigate" OR "radar" OR "surveillance" OR "UAV" OR "electronic warfare")'
@@ -105,9 +106,13 @@ SOURCES: list[dict[str, str]] = [
 
 STRONG_TERMS: tuple[str, ...] = (
     # MAF / ATM & units
-    "maf", "atm", "angkatan tentera malaysia", "mindef", "kementerian pertahanan",
+    "maf", "angkatan tentera malaysia", "mindef", "kementerian pertahanan",
+    "51 RAD", "Rejimen ke-51 Artileri Diraja", "52 RAD", "Rejimen ke-52 Artileri Diraja", "ASTROS", "AVIBRAS ASTROS", 
+    "61 RAD", "ARTHUR", "53 RAD", "NAVAL STRIKE MISSILE COASTAL DEFENCE SYSTEM",
     "tdm", "tentera darat malaysia", "10 briged para", "10th parachute brigade",
+    "air defence radar", "gm400a", "gm403", "3D AESA radar", "TPS-77 MMR", "RAT-31DL" "SKYGUARD",  
     "ggk", "grup gerak khas", "ssg", "ramd", "rmr", "rr", "rar", "kad", "rac",
+    "rmn", "atmaca", "K-SAAM",
     "rad", "ada", "putd", "wataniah", "pt-91m", "pendekar", "av8", "gempita",
     "adnan", "astros ii", "mlrs", "mrls", "starstreak", "igla", "jernas",
     "tldm", "rmn", "tentera laut diraja malaysia", "paskal", "scorpene",
